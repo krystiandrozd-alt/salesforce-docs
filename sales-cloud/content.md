@@ -13,7 +13,6 @@ Section breakdown:
 
 *Source: [`llms-sales-cloud.txt`](https://developer.salesforce.com/docs/llms-sales-cloud.txt) — official aggregated index (developer doc page), overview section.*
 
-
 *Last refreshed 2026-11-06: 127 pages in 5 sections (counts from the live source).*
 
 ## Extraction notes

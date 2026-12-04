@@ -59,7 +59,7 @@ This is the authoritative index of all 54 product-specific `llms.txt` sections p
 | 48 | ✅ | Sales Cloud | [folder](sales-cloud/) | Sales Engagement API (cadences/targets), Enablement developer guide (Lightning/Experience Cloud sites), Spiff APIs (incentive compensation/commissions). |
 | 49 | ✅ | Salesforce Functions | [folder](salesforce-functions/) | Salesforce Functions (retired) — JS/TypeScript/Java Functions-as-a-Service, kept for migration reference. |
 | 50 | ✅ | Salesforce Slack Sdk | [folder](salesforce-slack-sdk/) | Apex SDK for Slack (Beta): building Slack apps with Apex, Slack surfaces, events/interactions, Salesforce data/workflow integration. |
-| 51 | ✅ | Salesforcedx | [folder](salesforcedx/) | Salesforce Extensions for VS Code, Agentforce Vibes developer guide/IDE, Salesforce CLI plugin development, Web Console browser-based IDE. **857 links.** |
-| 52 | ✅ | Security | [folder](security/) | Named Credentials for secure callouts/authentication; Salesforce Connect adapter for GraphQL to access Amazon RDS as external objects. **165 links across 9 sections.** |
+| 51 | ✅ | Salesforcedx | [folder](salesforcedx/) | Salesforce Extensions for VS Code, Agentforce Vibes developer guide/IDE, Salesforce CLI plugin development, Web Console browser-based IDE. |
+| 52 | ✅ | Security | [folder](security/) | Named Credentials for secure callouts/authentication; Salesforce Connect adapter for GraphQL to access Amazon RDS as external objects. |
 | 53 | ✅ | Service Cloud | [folder](service-cloud/) | Enhanced In-App Chat (iOS/Android SDK), Enhanced Web Chat, Messaging Object Model API and ConversationEntry schema. **2,586 links.** |
 | 54 | ✅ | Salesforce Product Documentation (Apex, Metadata API, Object Reference, and more) | [folder](product-docs/) | Apex, Metadata API, Object Reference, and more. **12,977 links** (6,533 unique pages), about 1.87 MB. Search `product-docs/index.md` for one title. Do not open the file whole. |

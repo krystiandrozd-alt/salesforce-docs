@@ -9,7 +9,6 @@ Section breakdown:
 
 *Source: [`llms-event-bus.txt`](https://developer.salesforce.com/docs/llms-event-bus.txt) — official aggregated index (developer doc page), overview section.*
 
-
 *Last refreshed 2026-11-06: 49 pages in 1 sections (counts from the live source).*
 
 ## Extraction notes

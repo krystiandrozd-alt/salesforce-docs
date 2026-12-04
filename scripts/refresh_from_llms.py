@@ -14,7 +14,8 @@ What it does:
 - regenerates salesforce-platform-docs-content-list.md (keeps existing row
   descriptions, uses the official description for new rows) and the status,
   count and top-ten parts of README.md;
-- reports areas that disappeared from llms.txt (folders are left untouched).
+- reports areas that disappeared from llms.txt (folders are left untouched);
+- adds a dated entry to CHANGELOG.md listing the pages added and removed per area.
 """
 from __future__ import annotations
 
@@ -159,10 +160,12 @@ def write_content(slug: str, title: str, overview: str, sections, today: str, n:
     new_bd = breakdown(sections)
     if re.search(r"Section breakdown:\n(?:- .*\n?)+", text):
         text = re.sub(r"Section breakdown:\n(?:- .*\n?)+", new_bd, text, count=1)
-    text = re.sub(r"\n\*Last refreshed [^\n]*\*\n", "\n", text)
+    # remove the old stamp together with the blank lines around it, so repeated
+    # refreshes do not add one more blank line each time
+    text = re.sub(r"\n+\*Last refreshed [^\n]*\*\n+", "\n\n", text)
     # keep the page count in the hand-written "Extraction notes" in step with the index
     text = re.sub(r"full [\d,]+-(?:page|link) link list", f"full {n}-page link list", text)
-    text = re.sub(r"(\n## Extraction notes)", "\n" + stamp + "\n\\1", text, count=1) if "## Extraction notes" in text \
+    text = re.sub(r"\n+## Extraction notes", "\n\n" + stamp + "\n\n## Extraction notes", text, count=1) if "## Extraction notes" in text \
         else text.rstrip() + "\n\n" + stamp + "\n"
     path.write_text(text, encoding="utf-8")
     return False
@@ -178,6 +181,55 @@ def old_descriptions() -> dict[str, str]:
     return d
 
 
+CHANGELOG = ROOT / "CHANGELOG.md"
+ROW = re.compile(r"^\| (.+) \| (https?://\S+) \|$")
+MAX_LISTED = 40
+
+
+def index_pages(slug: str) -> dict[str, str]:
+    """URL -> title for the index.md currently on disk (empty if the area is new)."""
+    path = ROOT / slug / "index.md"
+    if not path.exists():
+        return {}
+    pages = {}
+    for line in path.read_text(encoding="utf-8").splitlines():
+        m = ROW.match(line)
+        if m:
+            pages.setdefault(m.group(2), m.group(1))
+    return pages
+
+
+def changelog_entry(today: str, changes: dict[str, tuple[dict[str, str], dict[str, str]]], gone: list[str]) -> str:
+    """One dated entry: pages added and removed per area since the previous refresh."""
+    added = sum(len(a) for a, _ in changes.values())
+    removed = sum(len(r) for _, r in changes.values())
+    out = [f"## {today}", "", f"{added:,} pages added, {removed:,} pages removed, in {len(changes)} areas."]
+    if gone:
+        out.append(f"Areas no longer listed in llms.txt: {', '.join(gone)}.")
+    out.append("")
+    for slug in sorted(changes):
+        add, rem = changes[slug]
+        out += [f"### {slug} (+{len(add)} / -{len(rem)})", ""]
+        for sign, pages in (("+", add), ("-", rem)):
+            items = sorted(pages.items(), key=lambda kv: kv[1].lower())
+            out += [f"- {sign} [{t}]({u})" for u, t in items[:MAX_LISTED]]
+            if len(items) > MAX_LISTED:
+                out.append(f"- {sign} ... and {len(items) - MAX_LISTED} more")
+        out.append("")
+    return "\n".join(out)
+
+
+def write_changelog(entry: str) -> None:
+    head = ("# Changelog\n\nPages added to and removed from the catalog at each refresh. "
+            "Written by `scripts/refresh_from_llms.py`; newest first. "
+            "A removed page that a curated view links to is reported by `scripts/check_views.py`.\n\n")
+    old = CHANGELOG.read_text(encoding="utf-8") if CHANGELOG.exists() else head
+    if not old.startswith("# Changelog"):
+        old = head + old
+    top, sep, rest = old.partition("\n## ")
+    CHANGELOG.write_text(top.rstrip("\n") + "\n\n" + entry.rstrip("\n") + "\n" + (sep + rest if sep else ""), encoding="utf-8")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--date", default=date.today().isoformat())
@@ -186,9 +238,16 @@ def main() -> int:
     descs = old_descriptions()
     areas, texts = fetch_all()
     rows, sizes, created = [], [], []
+    changes: dict[str, tuple[dict[str, str], dict[str, str]]] = {}
     for i, (slug, title, desc) in enumerate(areas, 1):
         overview, sections = parse(texts[slug])
+        before = index_pages(slug)
         n = write_index(slug, title, sections, today)
+        after = index_pages(slug)
+        add = {u: t for u, t in after.items() if u not in before}
+        rem = {u: t for u, t in before.items() if u not in after}
+        if add or rem:
+            changes[slug] = (add, rem)
         if write_content(slug, title, overview, sections, today, n):
             created.append(slug)
         d = clean(descs.get(slug, "")) or desc or overview or "No overview text in source."
@@ -240,6 +299,10 @@ def main() -> int:
             "- `scripts/refresh_from_llms.py` (repo root) — regenerates every `index.md`, the content list and README counts from the live `llms.txt`; keeps hand-written `content.md` prose.\n- `content.md` —", 1)
     readme = re.sub(r"Captured starting 2026-10-24\.[^\n]*", f"Captured starting 2026-10-24. Last refreshed {today} with [`scripts/refresh_from_llms.py`](scripts/refresh_from_llms.py).", readme)
     (ROOT / "README.md").write_text(readme, encoding="utf-8")
+    if changes or gone:
+        write_changelog(changelog_entry(today, changes, gone))
+    print(f"changelog: {sum(len(a) for a, _ in changes.values()):,} added, "
+          f"{sum(len(r) for _, r in changes.values()):,} removed (see CHANGELOG.md)")
     print(f"areas: {total}; new folders: {', '.join(created) or 'none'}; no longer listed: {', '.join(gone) or 'none'}")
     print(f"pages: {sum(s[1] for s in sizes):,}")
     return 0

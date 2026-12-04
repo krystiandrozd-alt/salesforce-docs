@@ -20,7 +20,6 @@ Section breakdown:
 
 *Source: [`llms-salesforcedx.txt`](https://developer.salesforce.com/docs/llms-salesforcedx.txt) — official aggregated index (developer doc page), overview section.*
 
-
 *Last refreshed 2026-11-06: 857 pages in 12 sections (counts from the live source).*
 
 ## Extraction notes

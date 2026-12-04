@@ -9,7 +9,6 @@ Section breakdown:
 
 *Source: [`llms-dataloader.txt`](https://developer.salesforce.com/docs/llms-dataloader.txt) — official aggregated index (developer doc page), overview section.*
 
-
 *Last refreshed 2026-11-06: 24 pages in 1 sections (counts from the live source).*
 
 ## Extraction notes

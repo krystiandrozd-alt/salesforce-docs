@@ -16,8 +16,6 @@ Section breakdown:
 
 *Source: [`llms-product-docs.txt`](https://developer.salesforce.com/docs/llms-product-docs.txt) — official aggregated index (developer doc page), overview section.*
 
-
-
 *Last refreshed 2026-11-06: 12977 pages in 8 sections (counts from the live source).*
 
 ## Extraction notes

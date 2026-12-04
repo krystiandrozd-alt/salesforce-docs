@@ -11,7 +11,6 @@ Section breakdown:
 
 *Source: [`llms-platform-obj-meta-tool.txt`](https://developer.salesforce.com/docs/llms-platform-obj-meta-tool.txt) — official aggregated index (developer doc page), overview section.*
 
-
 *Last refreshed 2026-11-06: 2498 pages in 3 sections (counts from the live source).*
 
 ## Extraction notes

@@ -18,7 +18,6 @@ Section breakdown:
 
 *Source: [`llms-marketing-cloud.txt`](https://developer.salesforce.com/docs/llms-marketing-cloud.txt) — official aggregated index (developer doc page), overview section.*
 
-
 *Last refreshed 2026-11-06: 2177 pages in 10 sections (counts from the live source).*
 
 ## Extraction notes

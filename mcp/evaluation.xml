@@ -1,0 +1,42 @@
+<evaluation>
+  <qa_pair>
+    <question>In the Salesforce docs catalog, which area (folder name) holds the pages for TM Forum Open APIs such as TMF622?</question>
+    <answer>industries-integrations</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>According to the communications curated view, which TMF API number covers Product Offering Qualification on the Salesforce Platform track? Answer in the form TMFnnn.</question>
+    <answer>TMF679</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>The Apex method writeNumberField(fieldName, number) is listed in the product-docs area. On the reference page of which Apex class in the System namespace is it documented? Answer with the class name only.</question>
+    <answer>JsonGenerator</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>A page titled CartToOrderCompletedEvent exists in two areas of the catalog. One is industries. What is the other area?</question>
+    <answer>platform</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>In the revenue-cloud area, which section contains the page titled "Dynamic Revenue Orchestrator"?</question>
+    <answer>Revenue Management Developer Guide</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>According to the communications curated view, which TM Forum API for Service Order Management does Salesforce call as an outbound API? Answer in the form TMFnnn.</question>
+    <answer>TMF641</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which area of the catalog has "Pub/Sub API" as its only section?</question>
+    <answer>event-bus</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>The communications curated view reports a conflict between two official pages about managed-package support for one version 5 TMF API. Which API is it? Answer in the form TMFnnn.</question>
+    <answer>TMF632</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which section of the industries-integrations area has the most pages?</question>
+    <answer>Communications Cloud TM Forum API</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>In the Apex reference pages of the product-docs area, the method getExpression() is listed on a page whose first entry is the class itself. What is the title of that class entry?</question>
+    <answer>Action Class</answer>
+  </qa_pair>
+</evaluation>

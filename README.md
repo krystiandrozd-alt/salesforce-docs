@@ -18,6 +18,10 @@ Hand-written entry pages that bring together several catalog areas for one job. 
 |---|---|
 | [Communications Cloud — Telco Entry Page](views/communications.md) | Telco engagements: managed-package vs core track, CME APIs, TM Forum API availability, Revenue Management, Agentforce/MCP |
 
+## MCP server
+
+[`mcp/`](mcp/README.md) holds a small read-only MCP server so an AI assistant can search the catalog through tools (`sfdocs_search_pages`, `sfdocs_list_areas`, `sfdocs_get_area`, `sfdocs_get_view`) instead of opening the index files. It runs locally from a clone or as an HTTP server.
+
 ## Format per product folder
 
 - `index.md` — every page link from that product's `llms-{product}.txt`, extracted programmatically (not hand-copied) to make even the largest indexes tractable and accurate.

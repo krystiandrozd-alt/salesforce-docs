@@ -4,7 +4,8 @@
 Usage:
   python3 scripts/find.py TERM [TERM ...] [--area SLUG] [--limit N]
 
-Every TERM must appear in the page title or URL (case does not matter).
+Every TERM must appear in the page title or in the URL path (case does not matter).
+The host name (developer.salesforce.com) is not searched.
 Prints one line per match: area | section | page title | URL.
 
 Examples:
@@ -24,6 +25,14 @@ ROW = re.compile(r"^\| (.+) \| (https://\S+) \|$")
 COUNT = re.compile(r" \(\d+ pages\)$")
 
 
+HOST = re.compile(r"^https?://[^/]+/(?:docs/)?")
+
+
+def haystack(title: str, url: str) -> str:
+    """Title plus the URL path. The host is the same on every page, so it is not searched."""
+    return f"{title} {HOST.sub('', url)}".lower()
+
+
 def search(terms: list[str], area: str | None = None):
     terms = [t.lower() for t in terms]
     paths = [ROOT / area / "index.md"] if area else sorted(ROOT.glob("*/index.md"))
@@ -37,7 +46,7 @@ def search(terms: list[str], area: str | None = None):
                     section = COUNT.sub("", line[3:].strip())
                     continue
                 m = ROW.match(line.rstrip("\n"))
-                if m and all(t in line.lower() for t in terms):
+                if m and all(t in haystack(m.group(1), m.group(2)) for t in terms):
                     yield path.parent.name, section, m.group(1), m.group(2)
 
 

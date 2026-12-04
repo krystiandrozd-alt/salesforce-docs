@@ -1,0 +1,22 @@
+name: Check catalog
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Curated views link only to pages in the catalog
+        run: python3 scripts/check_views.py
+      - name: Descriptions and counts agree with the indexes
+        run: python3 scripts/check_catalog.py

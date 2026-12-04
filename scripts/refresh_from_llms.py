@@ -135,6 +135,8 @@ def write_content(slug: str, title: str, overview: str, sections, today: str, n:
     if re.search(r"Section breakdown:\n(?:- .*\n?)+", text):
         text = re.sub(r"Section breakdown:\n(?:- .*\n?)+", new_bd, text, count=1)
     text = re.sub(r"\n\*Last refreshed [^\n]*\*\n", "\n", text)
+    # keep the page count in the hand-written "Extraction notes" in step with the index
+    text = re.sub(r"full [\d,]+-(?:page|link) link list", f"full {n}-page link list", text)
     text = re.sub(r"(\n## Extraction notes)", "\n" + stamp + "\n\\1", text, count=1) if "## Extraction notes" in text \
         else text.rstrip() + "\n\n" + stamp + "\n"
     path.write_text(text, encoding="utf-8")
@@ -165,7 +167,8 @@ def main() -> int:
         if write_content(slug, title, overview, sections, today, n):
             created.append(slug)
         d = clean(descs.get(slug, "")) or desc or overview or "No overview text in source."
-        d = re.sub(r"\s*\*\*[\d,]+ links\.\*\*", "", d).strip()
+        # drop every older link-count note ("**6,844 links — 2nd largest.**", "**2,872 links across 25 sections.**")
+        d = re.sub(r"\s*\*\*[\d,]+ links[^*]*\.\*\*", "", d).strip()
         if n >= 1000:
             d += f" **{n:,} links.**"
         rows.append(f"| {i} | ✅ | {title} | [folder]({slug}/) | {d} |")

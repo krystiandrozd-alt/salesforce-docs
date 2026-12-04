@@ -2,7 +2,7 @@
 
 Synthesis written independently from the source index below (not copied text).
 
-
+Salesforce GraphQL API guide, 76 pages in one section. Look here for querying Salesforce data through GraphQL. *(Summary derived from the section titles in the index; the source publishes no overview text.)*
 
 Section breakdown:
 - **GraphQL API** — 76 pages

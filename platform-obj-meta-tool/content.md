@@ -1,8 +1,8 @@
 # Platform Obj Meta Tool — Content
 
-Overview as published in the source index (short official description, not page text).
+Synthesis written independently from the source index below (not copied text).
 
-No overview text in source — title-only index.
+Three references: Metadata API Developer Guide, Tooling API Developer Guide and Object Reference for the Salesforce Platform. Look here for standard objects and for metadata types; search the index by object or type name. *(Summary derived from the section titles in the index; the source publishes no overview text.)*
 
 Section breakdown:
 - **Metadata API Developer Guide** — 681 pages

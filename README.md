@@ -22,6 +22,7 @@ Hand-written entry pages that bring together several catalog areas for one job. 
 
 - `index.md` — every page link from that product's `llms-{product}.txt`, extracted programmatically (not hand-copied) to make even the largest indexes tractable and accurate.
 - `scripts/refresh_from_llms.py` (repo root) — regenerates every `index.md`, the content list and README counts from the live `llms.txt`; keeps hand-written `content.md` prose.
+- `scripts/check_catalog.py` (repo root) — checks that every `content.md` and every row of the content list has a description and quotes the same page count as its `index.md`. Runs with `check_views.py` on every pull request (`.github/workflows/check.yml`).
 - `content.md` — a short synthesis from the index file's own overview text, with a section breakdown and a link back to `index.md` for the full list. Citations given per claim; no large verbatim copying (copyright).
 
 ## The ten largest indexes (by `index.md` size, from the refresh script)

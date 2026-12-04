@@ -1,8 +1,8 @@
 # Industries Mfg Auto — Content
 
-Overview as published in the source index (short official description, not page text).
+Synthesis written independently from the source index below (not copied text).
 
-No overview text in source — title-only index.
+Two developer guides: Automotive Cloud and Manufacturing Cloud. Look here for objects, APIs and developer resources of those two industry products. *(Summary derived from the section titles in the index; the source publishes no overview text.)*
 
 Section breakdown:
 - **Automotive Cloud Developer Guide** — 163 pages

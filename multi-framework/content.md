@@ -2,9 +2,7 @@
 
 Synthesis written independently from the source index below (not copied text).
 
-No overview text in source — title-only index.
-
-**This area is already covered in depth** in [headless-toolkit/multi-framework-microfrontend](https://github.com/krystiandrozd-alt/headless-toolkit/tree/master/multi-framework-microfrontend), including the UIBundle metadata model, Multi-Framework-vs-LWC comparison, and the April 2026 React launch announcement. Treat that repo as primary; this folder keeps the per-`llms.txt` catalog complete.
+Two guides: Salesforce Multi-Framework and Salesforce Microfrontend (UI Embedding). Covered in more depth in the companion repo [headless-toolkit](https://github.com/krystiandrozd-alt/headless-toolkit). *(Summary derived from the section titles in the index; the source publishes no overview text.)*
 
 Section breakdown:
 - **Salesforce Multi-Framework** — 35 pages
@@ -17,4 +15,4 @@ Section breakdown:
 
 ## Extraction notes
 
-Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 52-page link list.
+Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 53-page link list.

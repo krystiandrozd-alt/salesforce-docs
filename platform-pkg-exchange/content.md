@@ -2,7 +2,7 @@
 
 Synthesis written independently from the source index below (not copied text).
 
-
+Packaging and partner distribution: Application Installation Guide, ISVforce Guide, and the first- and second-generation managed packaging developer guides. *(Summary derived from the section titles in the index; the source publishes no overview text.)*
 
 Section breakdown:
 - **Application Installation Guide** — 20 pages
@@ -17,4 +17,4 @@ Section breakdown:
 
 ## Extraction notes
 
-Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 762-page link list.
+Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 763-page link list.

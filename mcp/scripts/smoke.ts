@@ -4,6 +4,9 @@
  */
 import { strict as assert } from "node:assert";
 import { spawn } from "node:child_process";
+import { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join, resolve } from "node:path";
 import { Client, StreamableHTTPClientTransport } from "@modelcontextprotocol/client";
 import { getDefaultEnvironment, StdioClientTransport } from "@modelcontextprotocol/client/stdio";
 
@@ -85,6 +88,26 @@ const stdio = new Client({ name: "smoke-test", version: "1.0.0" });
 await stdio.connect(new StdioClientTransport({ command: "node", args: ["dist/index.js"], env: getDefaultEnvironment() }));
 await check(stdio, "stdio");
 await stdio.close();
+
+// 1b. A Windows-style checkout: the same catalog with CRLF line ends must load the same pages
+const crlfRoot = mkdtempSync(join(tmpdir(), "sfdocs-crlf-"));
+const repoRoot = resolve("..");
+for (const entry of readdirSync(repoRoot, { withFileTypes: true })) {
+  const copy = (from: string, to: string) => writeFileSync(to, readFileSync(from, "utf8").replace(/\r?\n/g, "\r\n"));
+  if (entry.isFile() && entry.name.endsWith(".md")) copy(join(repoRoot, entry.name), join(crlfRoot, entry.name));
+  if (!entry.isDirectory() || entry.name.startsWith(".") || entry.name === "mcp" || entry.name === "scripts") continue;
+  mkdirSync(join(crlfRoot, entry.name));
+  for (const file of readdirSync(join(repoRoot, entry.name))) {
+    if (file.endsWith(".md")) copy(join(repoRoot, entry.name, file), join(crlfRoot, entry.name, file));
+  }
+}
+const crlf = new Client({ name: "smoke-test", version: "1.0.0" });
+await crlf.connect(
+  new StdioClientTransport({ command: "node", args: ["dist/index.js"], env: { ...getDefaultEnvironment(), SF_DOCS_ROOT: crlfRoot } })
+);
+await check(crlf, "stdio with CRLF files");
+await crlf.close();
+rmSync(crlfRoot, { recursive: true, force: true });
 
 // 2. Streamable HTTP, including two requests at the same time
 const port = 3917;

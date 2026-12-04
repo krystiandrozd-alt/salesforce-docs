@@ -45,6 +45,11 @@ const SECTION = /^## (.*?)(?: \(\d+ pages\))?$/;
 const LIST_ROW = /^\| \d+ \| [^|]+ \| ([^|]+) \| \[folder\]\(([a-z0-9-]+)\/\) \| (.*) \|$/;
 const LIST_FILE = "salesforce-platform-docs-content-list.md";
 
+/** Reads a text file with Unix line ends, so a Windows checkout (CRLF) parses the same way. */
+function readText(path: string): string {
+  return readFileSync(path, "utf8").replace(/\r\n?/g, "\n");
+}
+
 /** Repo root: SF_DOCS_ROOT, or two folders above this file (mcp/dist or mcp/src). */
 export function findRoot(): string {
   const fromEnv = process.env.SF_DOCS_ROOT;
@@ -60,7 +65,7 @@ export function findRoot(): string {
 
 export function loadCatalog(root: string): Catalog {
   const described = new Map<string, { title: string; description: string }>();
-  for (const line of readFileSync(join(root, LIST_FILE), "utf8").split("\n")) {
+  for (const line of readText(join(root, LIST_FILE)).split("\n")) {
     const m = LIST_ROW.exec(line);
     if (m) described.set(m[2], {
         title: m[1].trim(),
@@ -78,7 +83,7 @@ export function loadCatalog(root: string): Catalog {
     const sections: Section[] = [];
     let current: Section | undefined;
     let count = 0;
-    for (const line of readFileSync(indexPath, "utf8").split("\n")) {
+    for (const line of readText(indexPath).split("\n")) {
       if (line.startsWith("## ")) {
         current = { name: SECTION.exec(line)?.[1] ?? line.slice(3), pages: 0 };
         sections.push(current);
@@ -108,7 +113,7 @@ export function loadCatalog(root: string): Catalog {
   if (existsSync(viewsDir)) {
     for (const file of readdirSync(viewsDir).sort()) {
       if (!file.endsWith(".md")) continue;
-      const text = readFileSync(join(viewsDir, file), "utf8");
+      const text = readText(join(viewsDir, file));
       views.push({ name: file.slice(0, -3), title: /^# (.+)$/m.exec(text)?.[1] ?? file, text });
     }
   }
@@ -118,7 +123,7 @@ export function loadCatalog(root: string): Catalog {
 /** The hand-written content.md of one area. The slug must come from the catalog, never from user input directly. */
 export function readAreaNotes(catalog: Catalog, slug: string): string {
   const path = join(catalog.root, slug, "content.md");
-  return existsSync(path) ? readFileSync(path, "utf8") : "";
+  return existsSync(path) ? readText(path) : "";
 }
 
 export interface SearchOptions {

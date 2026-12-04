@@ -132,9 +132,19 @@ export interface SearchOptions {
   section?: string;
 }
 
-/** Every word of the query must appear in the page title or URL. Title matches come first. */
+/** The part of a page URL that differs between pages: everything after "https://developer.salesforce.com/docs/". */
+function urlPath(url: string): string {
+  return url.replace(/^https?:\/\/[^/]+\/(?:docs\/)?/, "").toLowerCase();
+}
+
+/**
+ * Every word of the query must appear in the page title or in the URL path. Title matches come first.
+ * The host name is not searched: it is the same on every page, so words such as "salesforce" or
+ * "developer" would otherwise match the whole catalog. A query with no words matches nothing.
+ */
 export function searchPages(catalog: Catalog, { query, area, section }: SearchOptions): Page[] {
   const words = query.toLowerCase().split(/\s+/).filter(Boolean);
+  if (words.length === 0) return [];
   const wantedSection = section?.toLowerCase();
   const inTitle: Page[] = [];
   const inUrlOnly: Page[] = [];
@@ -145,7 +155,7 @@ export function searchPages(catalog: Catalog, { query, area, section }: SearchOp
     if (words.every(word => title.includes(word))) {
       inTitle.push(page);
     } else {
-      const haystack = `${title} ${page.url.toLowerCase()}`;
+      const haystack = `${title} ${urlPath(page.url)}`;
       if (words.every(word => haystack.includes(word))) inUrlOnly.push(page);
     }
   }

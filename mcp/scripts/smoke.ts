@@ -46,6 +46,14 @@ async function check(client: Client, label: string): Promise<void> {
   const none = await call("sfdocs_search_pages", { query: "zzzqqqxxx" });
   assert.ok(!none.isError && /No pages match/.test(textOf(none)));
 
+  // Words that are only in the host name must not match every page; a blank query matches nothing
+  const host = await call("sfdocs_search_pages", { query: "developer salesforce com", response_format: "json" });
+  assert.ok((host.structuredContent as { total: number }).total < 2000, "host-name words must not match the whole catalog");
+  const narrowed = await call("sfdocs_search_pages", { query: "TMF622 salesforce", response_format: "json" });
+  assert.ok((narrowed.structuredContent as { total: number }).total < page.total, "a host-name word must still narrow the search");
+  const blank = await call("sfdocs_search_pages", { query: "    " });
+  assert.equal(blank.isError, true, "a blank query is rejected");
+
   // Errors the model can act on
   const short = await call("sfdocs_search_pages", { query: "a" });
   assert.equal(short.isError, true, "a one-character query is rejected");

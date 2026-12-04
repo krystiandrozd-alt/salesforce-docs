@@ -62,7 +62,7 @@ function createServer(): McpServer {
       description: `Find pages of the official Salesforce developer documentation (developer.salesforce.com) by words in the page title or URL.
 
 Returns a list of page titles with their URL, area and section. It returns links only, never the page text: open the URL to read the page.
-Every word of the query must match. Matching ignores case. Pages whose title matches are listed before pages where only the URL matches.
+Every word of the query must match. Matching ignores case. The host name (developer.salesforce.com) is not searched, so 'salesforce' matches only pages that have it in the title or path. Pages whose title matches are listed before pages where only the URL matches.
 When more matches exist, the result gives next_offset; call again with that offset.
 
 Examples:
@@ -73,9 +73,10 @@ Use sfdocs_list_areas first when you do not know which area to search, and sfdoc
       inputSchema: z.strictObject({
         query: z
           .string()
+          .trim()
           .min(2)
           .max(200)
-          .describe("One or more words; all must appear in the page title or URL, e.g. 'TMF622' or 'place order'"),
+          .describe("One or more words; all must appear in the page title or URL path, e.g. 'TMF622' or 'place order'"),
         area: z
           .string()
           .min(1)

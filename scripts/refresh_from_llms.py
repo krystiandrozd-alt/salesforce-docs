@@ -133,6 +133,10 @@ def breakdown(sections) -> str:
     return "Section breakdown:\n" + "\n".join(f"- **{n}** — {len(l)} pages" for n, l in sections) + "\n"
 
 
+# a total page count quoted in hand-written prose; the number is kept in step with the index
+TOTALS = re.compile(r"\b(\d[\d,]*)(?=-(?:page|link)(?: link)? list\b| page links\b| pages across \d+ sections\b| unique concepts\b)")
+
+
 def write_content(slug: str, title: str, overview: str, sections, today: str, n: int) -> bool:
     path = ROOT / slug / "content.md"
     stamp = f"*Last refreshed {today}: {n} pages in {len(sections)} sections (counts from the live source).*"
@@ -164,7 +168,8 @@ def write_content(slug: str, title: str, overview: str, sections, today: str, n:
     # refreshes do not add one more blank line each time
     text = re.sub(r"\n+\*Last refreshed [^\n]*\*\n+", "\n\n", text)
     # keep the page count in the hand-written "Extraction notes" in step with the index
-    text = re.sub(r"full [\d,]+-(?:page|link) link list", f"full {n}-page link list", text)
+    # (any wording of the total: "full N-page link list", "N-link list", "N page links", ...)
+    text = TOTALS.sub(lambda m: f"{n:,}" if "," in m.group(1) else str(n), text)
     text = re.sub(r"\n+## Extraction notes", "\n\n" + stamp + "\n\n## Extraction notes", text, count=1) if "## Extraction notes" in text \
         else text.rstrip() + "\n\n" + stamp + "\n"
     path.write_text(text, encoding="utf-8")

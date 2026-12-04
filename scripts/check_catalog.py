@@ -21,6 +21,10 @@ PLACEHOLDER = re.compile(r"no (overview text|description provided)", re.I)
 LIST_ROW = re.compile(r"^\| \d+ \| [^|]+ \| [^|]+ \| \[folder\]\(([a-z0-9-]+)/\) \| (.*) \|$")
 
 
+# every wording of a total page count that the refresh script rewrites (same pattern there)
+TOTALS = re.compile(r"\b(\d[\d,]*)(?=-(?:page|link)(?: link)? list\b| page links\b| pages across \d+ sections\b| unique concepts\b)")
+
+
 def main() -> int:
     problems: list[str] = []
     rows: dict[str, list[str]] = {}
@@ -41,8 +45,7 @@ def main() -> int:
                 ("Synthesis written independently", "Overview as published")))
             if len(body.strip()) < 40 or (PLACEHOLDER.search(body) and len(body.strip()) < 120):
                 problems.append(f"{slug}: content.md has no description")
-            quoted = re.findall(r"Last refreshed [\d-]+: ([\d,]+) pages", text) + \
-                re.findall(r"full ([\d,]+)-(?:page|link) link list", text)
+            quoted = re.findall(r"Last refreshed [\d-]+: ([\d,]+) pages", text) + TOTALS.findall(text)
             for q in quoted:
                 if int(q.replace(",", "")) != n:
                     problems.append(f"{slug}: content.md says {q} pages, index.md has {n}")

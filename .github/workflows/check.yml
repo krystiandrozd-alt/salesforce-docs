@@ -20,3 +20,5 @@ jobs:
         run: python3 scripts/check_views.py
       - name: Descriptions and counts agree with the indexes
         run: python3 scripts/check_catalog.py
+      - name: Search script works
+        run: python3 scripts/find.py TMF622 --limit 1

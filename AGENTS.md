@@ -6,7 +6,9 @@ SF Pi does not see a page by reading an index whole. `product-docs/index.md` is 
 
 For telco / Communications Cloud questions, open `views/communications.md` first. It lists the key pages and the TMF API availability tables.
 
-Find one page like this:
+If you can run commands, search the whole catalog in one step instead of opening an index: `python3 scripts/find.py TMF622` or `python3 scripts/find.py place order --area revenue-cloud`. Each result line is: area | section | page title | URL.
+
+Without commands, find one page like this:
 
 1. Start at `salesforce-platform-docs-content-list.md` and open that product's `content.md`.
 2. Search that product's `index.md` for the page title or object name. Read the matching line only.

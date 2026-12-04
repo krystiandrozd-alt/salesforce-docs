@@ -2,7 +2,7 @@
 
 Synthesis written independently from the source index below (not copied text).
 
-Salesforce Field Reference Guide, one section of 2,712 pages. Search the index for an object or field name; do not open the file whole. *(Summary derived from the section titles in the index; the source publishes no overview text.)*
+Salesforce Field Reference Guide, one section. Search the index for an object or field name; do not open the file whole. *(Summary derived from the section titles in the index; the source publishes no overview text.)*
 
 Section breakdown:
 - **Salesforce Field Reference Guide** — 2712 pages

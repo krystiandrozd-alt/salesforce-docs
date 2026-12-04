@@ -51,7 +51,8 @@ def main() -> int:
             problems.append(f"{slug}: {len(got)} rows in the content list (expected 1)")
             continue
         desc = got[0]
-        if PLACEHOLDER.search(desc):
+        prose = re.sub(r"\*\*[\d,]+ links[^*]*\*\*", "", desc).strip(" .,")
+        if PLACEHOLDER.search(desc) or len(prose) < 20:
             problems.append(f"{slug}: content list row has no description")
         notes = re.findall(r"\*\*([\d,]+) links", desc)
         if len(notes) > 1:

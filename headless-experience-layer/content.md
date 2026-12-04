@@ -2,7 +2,7 @@
 
 Synthesis written independently from the source index below (not copied text).
 
-Headless Experience Layer Developer Guide (Beta), 46 pages in one section. Covered in more depth in the companion repo [headless-toolkit](https://github.com/krystiandrozd-alt/headless-toolkit). *(Summary derived from the section titles in the index; the source publishes no overview text.)*
+Headless Experience Layer Developer Guide (Beta), one section. Covered in more depth in the companion repo [headless-toolkit](https://github.com/krystiandrozd-alt/headless-toolkit). *(Summary derived from the section titles in the index; the source publishes no overview text.)*
 
 Section breakdown:
 - **Headless Experience Layer Developer Guide (Beta)** — 46 pages

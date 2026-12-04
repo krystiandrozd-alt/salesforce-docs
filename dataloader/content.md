@@ -2,7 +2,7 @@
 
 Synthesis written independently from the source index below (not copied text).
 
-Guide for Dataloader from MuleSoft, 24 pages in one section. This is not the desktop Data Loader; that guide is the *Data Loader Guide* section in [`platform/`](../platform/index.md). *(Summary derived from the section titles in the index; the source publishes no overview text.)*
+Guide for Dataloader from MuleSoft, one section. This is not the desktop Data Loader; that guide is the *Data Loader Guide* section in [`platform/`](../platform/index.md). *(Summary derived from the section titles in the index; the source publishes no overview text.)*
 
 Section breakdown:
 - **Dataloader from MuleSoft** — 24 pages

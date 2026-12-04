@@ -194,7 +194,10 @@ def main() -> int:
         d = clean(descs.get(slug, "")) or desc or overview or "No overview text in source."
         # drop every older link-count note ("**6,844 links — 2nd largest.**", "**2,872 links across 25 sections.**")
         d = re.sub(r"\s*\*\*[\d,]+ links[^*]*\.\*\*", "", d).strip()
-        if n >= 1000:
+        # a hand-written count inside the sentence ("**12,977 links** (6,533 unique pages)") is
+        # updated in place; only add the note at the end when the row has none
+        d, kept = re.subn(r"\*\*[\d,]+ links\*\*", f"**{n:,} links**", d)
+        if n >= 1000 and not kept:
             d += f" **{n:,} links.**"
         rows.append(f"| {i} | ✅ | {title} | [folder]({slug}/) | {d} |")
         sizes.append((slug, n, (ROOT / slug / "index.md").stat().st_size))

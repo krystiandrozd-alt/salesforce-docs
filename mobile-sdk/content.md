@@ -9,7 +9,6 @@ Section breakdown:
 
 *Source: [`llms-mobile-sdk.txt`](https://developer.salesforce.com/docs/llms-mobile-sdk.txt) — official aggregated index (developer doc page), overview section.*
 
-
 *Last refreshed 2026-11-06: 441 pages in 1 sections (counts from the live source).*
 
 ## Extraction notes

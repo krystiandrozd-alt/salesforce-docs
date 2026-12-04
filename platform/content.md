@@ -2,7 +2,7 @@
 
 Synthesis written independently from the source index below (not copied text).
 
-
+Core platform developer guides. APIs: REST, SOAP, Bulk API 2.0, Streaming, AJAX Toolkit. Events: Platform Events, Change Data Capture. Query: SOQL and SOSL. UI: Aura, Visualforce, Canvas, quick actions, Experience Cloud. Data: Data Loader, Big Objects, large data volumes, Salesforce Connect. Also limits, mobile and developer environment setup. Check the section breakdown below for the right guide, then search the index within it. *(Summary derived from the section titles in the index; the source publishes no overview text.)*
 
 Section breakdown:
 - **Publisher and Quick Action Developer Guide** — 25 pages
@@ -35,9 +35,8 @@ Section breakdown:
 
 *Source: [`llms-platform.txt`](https://developer.salesforce.com/docs/llms-platform.txt) — official aggregated index (developer doc page), overview section.*
 
-
 *Last refreshed 2026-11-06: 2882 pages in 27 sections (counts from the live source).*
 
 ## Extraction notes
 
-Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 2872-page link list.
+Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 2882-page link list.

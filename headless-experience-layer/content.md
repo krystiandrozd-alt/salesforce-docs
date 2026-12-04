@@ -2,15 +2,12 @@
 
 Synthesis written independently from the source index below (not copied text).
 
-No overview text in source — title-only index.
-
-**This area is already covered in depth** in the companion repo [headless-toolkit/headless-experience-layer-hxl-beta](https://github.com/krystiandrozd-alt/headless-toolkit/tree/master/headless-experience-layer-hxl-beta), including grounded content on widget composition, the UiWidgetBundle metadata type, Agentforce-vs-MCP attribute mapping, the HXL Playground site, and the Headless 360 launch-blog framing. Treat that repo as the primary source; this folder exists only to keep the per-`llms.txt` link catalog complete.
+Headless Experience Layer Developer Guide (Beta), one section. Covered in more depth in the companion repo [headless-toolkit](https://github.com/krystiandrozd-alt/headless-toolkit). *(Summary derived from the section titles in the index; the source publishes no overview text.)*
 
 Section breakdown:
 - **Headless Experience Layer Developer Guide (Beta)** — 46 pages
 
 *Source: [`llms-headless-experience-layer.txt`](https://developer.salesforce.com/docs/llms-headless-experience-layer.txt) — official aggregated index (developer doc page), overview section.*
-
 
 *Last refreshed 2026-11-06: 46 pages in 1 sections (counts from the live source).*
 

@@ -2,13 +2,12 @@
 
 Synthesis written independently from the source index below (not copied text).
 
-
+Salesforce GraphQL API guide, one section. Look here for querying Salesforce data through GraphQL. *(Summary derived from the section titles in the index; the source publishes no overview text.)*
 
 Section breakdown:
 - **GraphQL API** — 76 pages
 
 *Source: [`llms-graphql-api.txt`](https://developer.salesforce.com/docs/llms-graphql-api.txt) — official aggregated index (developer doc page), overview section.*
-
 
 *Last refreshed 2026-11-06: 76 pages in 1 sections (counts from the live source).*
 

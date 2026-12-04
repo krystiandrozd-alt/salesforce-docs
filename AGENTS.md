@@ -2,7 +2,7 @@
 
 This folder is a link catalog. It is not the Salesforce Docs service that SF Pi calls through `sf_docs`.
 
-SF Pi does not see a page by reading an index whole. `product-docs/index.md` is about 1.87 MB and 12,977 links (6,533 unique pages). Loading it returns a file that is too large to use, so the page looks missing.
+SF Pi does not see a page by reading an index whole. `product-docs/index.md` is about 1.87 MB and 12,977 links (6,533 unique pages). Loading it returns a file that is too large to use, so the page looks missing. It has one section per guide (`apexref`, `object_reference`, `api_meta` and five more); search inside the right section.
 
 For telco / Communications Cloud questions, open `views/communications.md` first. It lists the key pages and the TMF API availability tables.
 

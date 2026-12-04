@@ -80,7 +80,32 @@ def parse(text: str) -> tuple[str, list[tuple[str, list[tuple[str, str]]]]]:
         elif in_overview and line.strip() and not line.startswith("#"):
             overview.append(line.strip())
     sections = [s for s in sections if s[1]]
-    return clean(" ".join(overview)), sections
+    return clean(" ".join(overview)), split_by_guide(sections)
+
+
+GUIDE = re.compile(r"/docs/atlas\.[a-z-]+\.([a-z0-9_]+)\.meta/")
+
+
+def split_by_guide(sections):
+    """Split a section that mixes several guides into one section per guide.
+
+    llms-product-docs.txt lists every page of several guides under one "Pages"
+    heading. The guide id is in the URL (atlas.en-us.<guide>.meta). No row is
+    dropped or merged; rows keep their source order inside each guide.
+    """
+    out = []
+    for name, links in sections:
+        groups: dict[str, list[tuple[str, str]]] = {}
+        for t, u in links:
+            m = GUIDE.search(u)
+            groups.setdefault(m.group(1) if m else "", []).append((t, u))
+        if len(groups) < 2:
+            out.append((name, links))
+            continue
+        for gid, rows in groups.items():
+            label = f"{name}: {gid} (first page: {rows[0][0]})" if gid else f"{name}: other"
+            out.append((label, rows))
+    return out
 
 
 def write_index(slug: str, title: str, sections, today: str) -> int:

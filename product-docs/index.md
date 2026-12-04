@@ -2,9 +2,9 @@
 
 Source: [llms-product-docs.txt](https://developer.salesforce.com/docs/llms-product-docs.txt).
 
-Full link list extracted programmatically from the live source file (12977 page links across 1 sections). Last refreshed 2026-11-06 by `scripts/refresh_from_llms.py`.
+Full link list extracted programmatically from the live source file (12977 page links across 8 sections). Last refreshed 2026-11-06 by `scripts/refresh_from_llms.py`.
 
-## Pages (12977 pages)
+## Pages: apexcode (first page: Apex Developer Guide) (548 pages)
 
 | Page | URL |
 |---|---|
@@ -556,6 +556,11 @@ Full link list extracted programmatically from the live source file (12977 page 
 | Shipping Invoice Example Walk-Through | https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_shopping_cart_example_walkthru.htm |
 | Shipping Invoice Example Code | https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_shopping_cart_example_code.htm |
 | Reserved Keywords | https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_reserved_words.htm |
+
+## Pages: apexref (first page: Apex Reference Guide) (8773 pages)
+
+| Page | URL |
+|---|---|
 | Apex Reference Guide | https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_ref_guide.htm |
 | Release Notes | https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_releasenotes.htm |
 | Apex DML Operations | https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_dml_section.htm |
@@ -9329,6 +9334,11 @@ Full link list extracted programmatically from the live source file (12977 page 
 | Shipping Invoice Example Walk-Through | https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_shopping_cart_example_walkthru.htm |
 | Shipping Invoice Example Code | https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_shopping_cart_example_code.htm |
 | Reserved Keywords | https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/apex_reserved_words.htm |
+
+## Pages: api_meta (first page: Understanding Metadata API) (707 pages)
+
+| Page | URL |
+|---|---|
 | Understanding Metadata API | https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_intro.htm |
 | Use Cases for Metadata API | https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_use_cases.htm |
 | Move Metadata from Production to Your Local File System | https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_use_cases_prod_to_local.htm |
@@ -10036,6 +10046,11 @@ Full link list extracted programmatically from the live source file (12977 page 
 | CustomObjectTranslation Language Support: Fully Supported Languages | https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/customobjectranslation_language_support_standard.htm |
 | CustomObjectTranslation Language Support: End-User Languages | https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/customobjectranslation_language_support_enduser.htm |
 | StandardValueSet Names and Standard Picklist Fields | https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/standardvalueset_names.htm |
+
+## Pages: api_tooling (first page: Introducing Tooling API) (347 pages)
+
+| Page | URL |
+|---|---|
 | Introducing Tooling API | https://developer.salesforce.com/docs/atlas.en-us.api_tooling.meta/api_tooling/intro_api_tooling.htm |
 | When to Use Tooling API | https://developer.salesforce.com/docs/atlas.en-us.api_tooling.meta/api_tooling/intro_tasks.htm |
 | Release Notes | https://developer.salesforce.com/docs/atlas.en-us.api_tooling.meta/api_tooling/tooling_rns.htm |
@@ -10383,6 +10398,11 @@ Full link list extracted programmatically from the live source file (12977 page 
 | SOAP Headers for Tooling API | https://developer.salesforce.com/docs/atlas.en-us.api_tooling.meta/api_tooling/intro_api_tooling_soap_headers.htm |
 | MetadataWarningsHeader | https://developer.salesforce.com/docs/atlas.en-us.api_tooling.meta/api_tooling/api_tooling_soap_header_metadatawarningsheader.htm |
 | REST Headers for Tooling API | https://developer.salesforce.com/docs/atlas.en-us.api_tooling.meta/api_tooling/intro_api_tooling_rest_headers.htm |
+
+## Pages: integration_patterns_and_practices (first page: Integration Patterns Overview) (17 pages)
+
+| Page | URL |
+|---|---|
 | Integration Patterns Overview | https://developer.salesforce.com/docs/atlas.en-us.integration_patterns_and_practices.meta/integration_patterns_and_practices/integ_pat_intro_overview.htm |
 | Purpose and Scope | https://developer.salesforce.com/docs/atlas.en-us.integration_patterns_and_practices.meta/integration_patterns_and_practices/integ_pat_purpose_scope.htm |
 | Pattern Template | https://developer.salesforce.com/docs/atlas.en-us.integration_patterns_and_practices.meta/integration_patterns_and_practices/integ_pat_tempate.htm |
@@ -10400,6 +10420,11 @@ Full link list extracted programmatically from the live source file (12977 page 
 | Resourcesâ€”Salesforce | https://developer.salesforce.com/docs/atlas.en-us.integration_patterns_and_practices.meta/integration_patterns_and_practices/integ_pat_resources_internal.htm |
 | Security Considerations | https://developer.salesforce.com/docs/atlas.en-us.integration_patterns_and_practices.meta/integration_patterns_and_practices/integ_pat_security_considerations.htm |
 | Event Driven Architecture | https://developer.salesforce.com/docs/atlas.en-us.integration_patterns_and_practices.meta/integration_patterns_and_practices/integ_pat_event_driven_architecture.htm |
+
+## Pages: object_reference (first page: Overview of Salesforce Objects and Fields) (1903 pages)
+
+| Page | URL |
+|---|---|
 | Overview of Salesforce Objects and Fields | https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_concepts.htm |
 | Release Notes | https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/objects_rns.htm |
 | Primitive Data Types | https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/primitive_data_types.htm |
@@ -12303,6 +12328,11 @@ Full link list extracted programmatically from the live source file (12977 page 
 | WorkTypeGroup | https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_worktypegroup.htm |
 | WorkTypeGroupMember | https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_worktypegroupmember.htm |
 | Data Model | https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/data_model.htm |
+
+## Pages: uiapi (first page: Get Started with User Interface API) (269 pages)
+
+| Page | URL |
+|---|---|
 | Get Started with User Interface API | https://developer.salesforce.com/docs/atlas.en-us.uiapi.meta/uiapi/ui_api_get_started.htm |
 | User Interface API Release Notes | https://developer.salesforce.com/docs/atlas.en-us.uiapi.meta/uiapi/ui_api_get_started_release_notes.htm |
 | User Interface API Quick Start | https://developer.salesforce.com/docs/atlas.en-us.uiapi.meta/uiapi/ui_api_quick_start_postman.htm |
@@ -12572,6 +12602,11 @@ Full link list extracted programmatically from the live source file (12977 page 
 | List UI | https://developer.salesforce.com/docs/atlas.en-us.uiapi.meta/uiapi/ui_api_responses_list_ui.htm |
 | List View Summary | https://developer.salesforce.com/docs/atlas.en-us.uiapi.meta/uiapi/ui_api_responses_list_view_summary.htm |
 | List View Summary Collection | https://developer.salesforce.com/docs/atlas.en-us.uiapi.meta/uiapi/ui_api_responses_list_view_summary_collection.htm |
+
+## Pages: mobile_sdk (first page: Introduction to Mobile Development) (413 pages)
+
+| Page | URL |
+|---|---|
 | Introduction to Mobile Development | https://developer.salesforce.com/docs/atlas.en-us.mobile_sdk.meta/mobile_sdk/preface_intro.htm |
 | About Salesforce Mobile Apps | https://developer.salesforce.com/docs/atlas.en-us.mobile_sdk.meta/mobile_sdk/preface_arch.htm |
 | Customize the Salesforce Mobile App, or Create a Custom App? | https://developer.salesforce.com/docs/atlas.en-us.mobile_sdk.meta/mobile_sdk/intro_S1_vs_custom_apps.htm |

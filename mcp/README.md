@@ -8,10 +8,10 @@ It returns links to `developer.salesforce.com` pages, not the text of those page
 
 | Tool | Use |
 |---|---|
-| `sfdocs_search_pages` | Find pages by words in the title or URL. Optional `area` and `section` filters, paging with `limit` and `offset`. |
-| `sfdocs_list_areas` | List the documentation areas with description and page count. Optional text filter. |
+| `sfdocs_search_pages` | Find pages by words in the title or URL path. Optional `area` and `section` filters, paging with `limit` and `offset`. Archived snapshots are skipped unless the area is named or `include_archived` is set. |
+| `sfdocs_list_areas` | List the documentation areas with description and page count; archived snapshots are marked. Optional text filter. |
 | `sfdocs_get_area` | Notes and section list of one area. |
-| `sfdocs_get_view` | Read a curated view (for example `communications`, the telco entry page), whole or one section. |
+| `sfdocs_get_view` | Read a curated view (`communications` for telco, `agent-script` for Agent Script), whole or one section. |
 
 ## Requirements
 

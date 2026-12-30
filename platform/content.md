@@ -16,13 +16,13 @@ Section breakdown:
 - **Platform Encryption REST API Developer Guide** — 1 pages
 - **Lightning Aura Components Developer Guide** — 502 pages
 - **Experience Cloud Developer Guide** — 67 pages
-- **Actions Developer Guide** — 77 pages
-- **SOAP API Developer Guide** — 208 pages
+- **Actions Developer Guide** — 79 pages
+- **SOAP API Developer Guide** — 209 pages
 - **Visualforce Developer Guide** — 494 pages
 - **Data Loader Guide** — 50 pages
 - **Big Objects Implementation Guide** — 11 pages
 - **Best Practices for Deployments with Large Data Volumes** — 34 pages
-- **Platform Events Developer Guide** — 240 pages
+- **Platform Events Developer Guide** — 243 pages
 - **Salesforce Mobile Notifications Implementation Guide** — 28 pages
 - **AJAX Toolkit Developer Guide** — 32 pages
 - **Canvas Developer Guide** — 126 pages
@@ -35,8 +35,8 @@ Section breakdown:
 
 *Source: [`llms-platform.txt`](https://developer.salesforce.com/docs/llms-platform.txt) — official aggregated index (developer doc page), overview section.*
 
-*Last refreshed 2026-11-06: 2882 pages in 27 sections (counts from the live source).*
+*Last refreshed 2026-12-30: 2888 pages in 27 sections (counts from the live source).*
 
 ## Extraction notes
 
-Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 2882-page link list.
+Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 2888-page link list.

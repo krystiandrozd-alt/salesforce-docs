@@ -24,8 +24,8 @@ Section breakdown:
 - **Embedded Service Chat SDK for iOS Developer Guide** — 47 pages
 - **Salesforce Console Developer Guide** — 295 pages
 - **Salesforce Scheduler Developer Guide** — 160 pages
-- **Field Service Developer Guide** — 138 pages
-- **Agentforce IT Service Developer Guide** — 394 pages
+- **Field Service Developer Guide** — 139 pages
+- **Agentforce IT Service Developer Guide** — 395 pages
 - **Salesforce Feedback Management Developer Guide** — 110 pages
 - **Chat REST API Developer Guide** — 48 pages
 - **Embedded Service Chat for Web Developer Guide** — 45 pages
@@ -36,8 +36,8 @@ Section breakdown:
 
 *Source: [`llms-service-cloud.txt`](https://developer.salesforce.com/docs/llms-service-cloud.txt) — official aggregated index (developer doc page), overview section.*
 
-*Last refreshed 2026-11-06: 2586 pages in 28 sections (counts from the live source).*
+*Last refreshed 2026-12-30: 2588 pages in 28 sections (counts from the live source).*
 
 ## Extraction notes
 
-Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 2586-page link list.
+Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 2588-page link list.

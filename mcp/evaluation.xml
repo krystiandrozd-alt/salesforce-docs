@@ -8,7 +8,7 @@
     <answer>TMF679</answer>
   </qa_pair>
   <qa_pair>
-    <question>The Apex method writeNumberField(fieldName, number) is listed in the product-docs area. On the reference page of which Apex class in the System namespace is it documented? Answer with the class name only.</question>
+    <question>The Apex method writeNumberField(fieldName, number) is listed in the archived product-docs snapshot (search it with area="product-docs"). On the reference page of which Apex class in the System namespace is it documented? Answer with the class name only.</question>
     <answer>JsonGenerator</answer>
   </qa_pair>
   <qa_pair>
@@ -36,7 +36,7 @@
     <answer>Communications Cloud TM Forum API</answer>
   </qa_pair>
   <qa_pair>
-    <question>In the Apex reference pages of the product-docs area, the method getExpression() is listed on a page whose first entry is the class itself. What is the title of that class entry?</question>
+    <question>In the Apex reference pages of the archived product-docs snapshot (search it with area="product-docs"), the method getExpression() is listed on a page whose first entry is the class itself. What is the title of that class entry?</question>
     <answer>Action Class</answer>
   </qa_pair>
 </evaluation>

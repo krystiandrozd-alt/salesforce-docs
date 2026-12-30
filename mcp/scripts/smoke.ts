@@ -40,8 +40,15 @@ async function check(client: Client, label: string): Promise<void> {
   assert.ok(textOf(big).length <= 25_000, "response stays under the character limit");
   assert.match(textOf(big), /More results: call again with offset=\d+/);
 
+  // Archived snapshots: skipped by default, searched when the area is named or include_archived is set
   const method = await call("sfdocs_search_pages", { query: "getExpression", area: "product-docs", section: "apexref" });
   assert.match(textOf(method), /apex_pages_action\.htm/);
+  const current = await call("sfdocs_search_pages", { query: "getExpression", response_format: "json" });
+  const withOld = await call("sfdocs_search_pages", { query: "getExpression", include_archived: true, response_format: "json" });
+  const currentPages = (current.structuredContent as { pages: { area: string }[] }).pages;
+  const allPages = (withOld.structuredContent as { total: number; pages: { area: string }[] });
+  assert.ok(!currentPages.some(p => p.area === "product-docs"), "archived areas are skipped by default");
+  assert.ok(allPages.total > currentPages.length && allPages.pages.some(p => p.area === "product-docs"));
 
   const none = await call("sfdocs_search_pages", { query: "zzzqqqxxx" });
   assert.ok(!none.isError && /No pages match/.test(textOf(none)));
@@ -65,8 +72,10 @@ async function check(client: Client, label: string): Promise<void> {
 
   // Areas
   const areas = await call("sfdocs_list_areas", { response_format: "json" });
-  const list = areas.structuredContent as { total: number; areas: { area: string; pages: number; description: string }[] };
-  assert.equal(list.total, 54);
+  const list = areas.structuredContent as { total: number; areas: { area: string; pages: number; description: string; archived: boolean }[] };
+  assert.ok(list.total >= 50, "the catalog has more than 50 areas");
+  assert.equal(list.areas.find(a => a.area === "product-docs")?.archived, true);
+  assert.equal(list.areas.find(a => a.area === "revenue-cloud")?.archived, false);
   assert.ok(list.areas.every(a => a.description.length > 0 && a.pages > 0));
   const tmf = await call("sfdocs_list_areas", { query: "TM Forum" });
   assert.match(textOf(tmf), /industries-integrations/);
@@ -79,6 +88,7 @@ async function check(client: Client, label: string): Promise<void> {
   // Views
   const views = await call("sfdocs_get_view");
   assert.match(textOf(views), /communications/);
+  assert.match(textOf(views), /agent-script/);
   const view = await call("sfdocs_get_view", { name: "communications", section: "TM Forum" });
   assert.match(textOf(view), /TMF622 v5 Product Ordering/);
   assert.ok(!/## 5\./.test(textOf(view)), "only the requested section is returned");

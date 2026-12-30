@@ -24,6 +24,8 @@ export interface Area {
   description: string;
   pages: number;
   sections: Section[];
+  /** True when the area is no longer listed by Salesforce and is kept only as a historical snapshot. */
+  archived: boolean;
 }
 
 export interface View {
@@ -43,6 +45,7 @@ export interface Catalog {
 const ROW = /^\| (.+) \| (https?:\/\/\S+) \|$/;
 const SECTION = /^## (.*?)(?: \(\d+ pages\))?$/;
 const LIST_ROW = /^\| \d+ \| [^|]+ \| ([^|]+) \| \[folder\]\(([a-z0-9-]+)\/\) \| (.*) \|$/;
+const ARCHIVE_LINE = /^- \[([a-z0-9-]+)\]\(\1\/\) — kept as an archived snapshot$/;
 const LIST_FILE = "salesforce-platform-docs-content-list.md";
 
 /** Reads a text file with Unix line ends, so a Windows checkout (CRLF) parses the same way. */
@@ -65,8 +68,12 @@ export function findRoot(): string {
 
 export function loadCatalog(root: string): Catalog {
   const described = new Map<string, { title: string; description: string }>();
+  // Areas marked "kept as an archived snapshot" in the content list (same rule as scripts/catalog_status.py)
+  const archived = new Set<string>();
   for (const line of readText(join(root, LIST_FILE)).split("\n")) {
     const m = LIST_ROW.exec(line);
+    const gone = ARCHIVE_LINE.exec(line);
+    if (gone) archived.add(gone[1]);
     if (m) described.set(m[2], {
         title: m[1].trim(),
         // the page count is reported separately, so drop the "**1,870 links.**" note
@@ -102,7 +109,10 @@ export function loadCatalog(root: string): Catalog {
     areas.push({
       slug,
       title: info?.title ?? slug,
-      description: info?.description ?? "",
+      description:
+        info?.description ??
+        (archived.has(slug) ? "Archived snapshot: no longer listed by Salesforce; kept for historical reference." : ""),
+      archived: archived.has(slug),
       pages: count,
       sections
     });
@@ -130,6 +140,8 @@ export interface SearchOptions {
   query: string;
   area?: string;
   section?: string;
+  /** Also search archived snapshots when no area is given. Naming an area always searches it. */
+  includeArchived?: boolean;
 }
 
 /** The part of a page URL that differs between pages: everything after "https://developer.salesforce.com/docs/". */
@@ -141,23 +153,29 @@ function urlPath(url: string): string {
  * Every word of the query must appear in the page title or in the URL path. Title matches come first.
  * The host name is not searched: it is the same on every page, so words such as "salesforce" or
  * "developer" would otherwise match the whole catalog. A query with no words matches nothing.
+ * Archived snapshots are skipped unless the area is named or includeArchived is set; when they are
+ * included without a named area, their pages come after the current ones.
  */
-export function searchPages(catalog: Catalog, { query, area, section }: SearchOptions): Page[] {
+export function searchPages(catalog: Catalog, { query, area, section, includeArchived }: SearchOptions): Page[] {
   const words = query.toLowerCase().split(/\s+/).filter(Boolean);
   if (words.length === 0) return [];
   const wantedSection = section?.toLowerCase();
+  const archivedAreas = new Set(catalog.areas.filter(a => a.archived).map(a => a.slug));
   const inTitle: Page[] = [];
   const inUrlOnly: Page[] = [];
+  const old: Page[] = [];
   for (const page of catalog.pages) {
     if (area && page.area !== area) continue;
+    const isOld = !area && archivedAreas.has(page.area);
+    if (isOld && !includeArchived) continue;
     if (wantedSection && !page.section.toLowerCase().includes(wantedSection)) continue;
     const title = page.title.toLowerCase();
-    if (words.every(word => title.includes(word))) {
-      inTitle.push(page);
-    } else {
+    const titleHit = words.every(word => title.includes(word));
+    if (!titleHit) {
       const haystack = `${title} ${urlPath(page.url)}`;
-      if (words.every(word => haystack.includes(word))) inUrlOnly.push(page);
+      if (!words.every(word => haystack.includes(word))) continue;
     }
+    (isOld ? old : titleHit ? inTitle : inUrlOnly).push(page);
   }
-  return [...inTitle, ...inUrlOnly];
+  return [...inTitle, ...inUrlOnly, ...old];
 }

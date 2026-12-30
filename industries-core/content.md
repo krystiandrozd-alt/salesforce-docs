@@ -6,12 +6,13 @@ API reference and developer guide for Salesforce Industries Core, covering the C
 
 Section breakdown:
 - **Consumer Goods Cloud Integration Service API** — 1 pages
-- **Consumer Goods Cloud Developer Guide** — 627 pages
+- **Consumer Goods Cloud Developer Guide (Base and Enhanced Model)** — 657 pages
+- **Consumer Goods Cloud Developer Guide** — 332 pages
 
 *Source: [`llms-industries-core.txt`](https://developer.salesforce.com/docs/llms-industries-core.txt) — official aggregated index (developer doc page), overview section.*
 
-*Last refreshed 2026-11-06: 628 pages in 2 sections (counts from the live source).*
+*Last refreshed 2026-12-30: 990 pages in 3 sections (counts from the live source).*
 
 ## Extraction notes
 
-Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 628-page link list.
+Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 990-page link list.

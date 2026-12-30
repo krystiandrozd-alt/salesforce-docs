@@ -5,12 +5,12 @@ Synthesis written independently from the source index below (not copied text).
 Developer guide and API reference for the API Catalog Connect REST API. Use this API to automate management of your APIs and MCP servers.
 
 Section breakdown:
-- **API Catalog Connect REST API** — 3 pages
+- **API Catalog Connect REST API** — 6 pages
 
 *Source: [`llms-api-catalog.txt`](https://developer.salesforce.com/docs/llms-api-catalog.txt) — official aggregated index (developer doc page), overview section.*
 
-*Last refreshed 2026-11-06: 3 pages in 1 sections (counts from the live source).*
+*Last refreshed 2026-12-30: 6 pages in 1 sections (counts from the live source).*
 
 ## Extraction notes
 
-Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 3-page link list.
+Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 6-page link list.

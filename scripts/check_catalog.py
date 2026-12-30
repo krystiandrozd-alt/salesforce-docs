@@ -5,8 +5,8 @@ Usage: python3 scripts/check_catalog.py
 For every <area>/ folder it checks that:
 - content.md has a description (not empty, not a "no overview" placeholder);
 - every page count quoted in content.md equals the number of links in index.md;
-- the area has exactly one row in salesforce-platform-docs-content-list.md,
-  with a description and at most one link-count note, and that note is correct.
+- the area has exactly one active row or exactly one archive marker;
+- an active row has a description and at most one accurate link-count note.
 Exits 1 and lists the problems if any check fails.
 """
 from __future__ import annotations
@@ -14,6 +14,8 @@ from __future__ import annotations
 import re
 import sys
 from pathlib import Path
+
+from catalog_status import archive_counts, LIST_NAME
 
 ROOT = Path(__file__).resolve().parent.parent
 ROW = re.compile(r"^\| https?://|^\| .+ \| https://\S+ \|$")
@@ -28,7 +30,8 @@ TOTALS = re.compile(r"\b(\d[\d,]*)(?=-(?:page|link)(?: link)? list\b| page links
 def main() -> int:
     problems: list[str] = []
     rows: dict[str, list[str]] = {}
-    for line in (ROOT / "salesforce-platform-docs-content-list.md").read_text(encoding="utf-8").splitlines():
+    archived = archive_counts(ROOT)
+    for line in (ROOT / LIST_NAME).read_text(encoding="utf-8").splitlines():
         m = LIST_ROW.match(line)
         if m:
             rows.setdefault(m.group(1), []).append(m.group(2))
@@ -50,9 +53,12 @@ def main() -> int:
                 if int(q.replace(",", "")) != n:
                     problems.append(f"{slug}: content.md says {q} pages, index.md has {n}")
         got = rows.get(slug, [])
-        if len(got) != 1:
-            problems.append(f"{slug}: {len(got)} rows in the content list (expected 1)")
+        marks = archived[slug]
+        if len(got) + marks != 1:
+            problems.append(f"{slug}: expected one active row or archive marker; found {len(got)} active, {marks} archived")
             continue
+        if marks:
+            continue  # historical snapshots keep their own count and description
         desc = got[0]
         prose = re.sub(r"\*\*[\d,]+ links[^*]*\*\*", "", desc).strip(" .,")
         if PLACEHOLDER.search(desc) or len(prose) < 20:
@@ -63,9 +69,9 @@ def main() -> int:
         for q in notes:
             if int(q.replace(",", "")) != n:
                 problems.append(f"{slug}: content list says {q} links, index.md has {n}")
-    for slug in sorted(set(rows) - set(areas)):
+    for slug in sorted((set(rows) | set(archived)) - set(areas)):
         problems.append(f"{slug}: listed in the content list but has no index.md")
-    print(f"{len(areas)} areas checked, {len(problems)} problems")
+    print(f"{len(areas)} areas checked ({len(rows)} active, {len(archived)} archived), {len(problems)} problems")
     for p in problems:
         print(f"  {p}")
     return 1 if problems else 0

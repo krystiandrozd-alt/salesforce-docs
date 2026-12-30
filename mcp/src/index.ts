@@ -63,12 +63,13 @@ function createServer(): McpServer {
 
 Returns a list of page titles with their URL, area and section. It returns links only, never the page text: open the URL to read the page.
 Every word of the query must match. Matching ignores case. The host name (developer.salesforce.com) is not searched, so 'salesforce' matches only pages that have it in the title or path. Pages whose title matches are listed before pages where only the URL matches.
+Archived snapshots (areas Salesforce no longer lists, marked in sfdocs_list_areas) are skipped unless 'area' names one or include_archived is true.
 When more matches exist, the result gives next_offset; call again with that offset.
 
 Examples:
   - "Which page documents TMF622?" -> query="TMF622"
   - "Place Order API in Revenue Cloud" -> query="place order", area="revenue-cloud"
-  - "Apex method getExpression" -> query="getExpression", area="product-docs"
+  - "Apex class JsonGenerator" -> query="JsonGenerator", area="platform-apex"
 Use sfdocs_list_areas first when you do not know which area to search, and sfdocs_get_view for telco (Communications Cloud) questions.`,
       inputSchema: z.strictObject({
         query: z
@@ -89,15 +90,19 @@ Use sfdocs_list_areas first when you do not know which area to search, and sfdoc
           .max(120)
           .optional()
           .describe("Limit to sections whose name contains this text, e.g. 'TM Forum' or 'apexref'"),
+        include_archived: z
+          .boolean()
+          .default(false)
+          .describe("Also search archived snapshots (areas Salesforce no longer lists). Not needed when 'area' names one"),
         limit: z.number().int().min(1).max(100).default(20).describe("Maximum number of pages to return"),
         offset: z.number().int().min(0).default(0).describe("Number of matches to skip, for pagination"),
         response_format: formatField
       }),
       annotations: READ_ONLY
     },
-    async ({ query, area, section, limit, offset, response_format }) => {
+    async ({ query, area, section, include_archived, limit, offset, response_format }) => {
       if (area) requireArea(area);
-      const matches = searchPages(catalog, { query, area, section });
+      const matches = searchPages(catalog, { query, area, section, includeArchived: include_archived });
       const total = matches.length;
 
       const render = (pages: Page[]) => {
@@ -136,7 +141,7 @@ Use sfdocs_list_areas first when you do not know which area to search, and sfdoc
     "sfdocs_list_areas",
     {
       title: "List documentation areas",
-      description: `List the documentation areas of the catalog (one per Salesforce product family, e.g. revenue-cloud, industries, data-cloud) with a one-line description and the number of pages.
+      description: `List the documentation areas of the catalog (one per Salesforce product family, e.g. revenue-cloud, industries, data-cloud) with a one-line description and the number of pages. Areas marked 'archived snapshot' are no longer listed by Salesforce and are kept for historical reference only.
 
 Use it to choose the 'area' argument of sfdocs_search_pages. Give 'query' to keep only areas whose name, description or section names contain that text.
 
@@ -153,14 +158,14 @@ Examples:
       const wanted = query?.toLowerCase();
       const areas = catalog.areas
         .filter(a => !wanted || `${a.slug} ${a.title} ${a.description} ${a.sections.map(sec => sec.name).join(" ")}`.toLowerCase().includes(wanted))
-        .map(a => ({ area: a.slug, title: a.title, description: a.description, pages: a.pages, sections: a.sections.length }));
+        .map(a => ({ area: a.slug, title: a.title, description: a.description, pages: a.pages, sections: a.sections.length, archived: a.archived }));
       const data = { total: areas.length, last_refreshed: catalog.refreshed, areas };
       if (response_format === ResponseFormat.JSON) {
         return { content: [{ type: "text", text: JSON.stringify(data, null, 2) }], structuredContent: data };
       }
       if (areas.length === 0) return text(`No area matches '${query}'. Call sfdocs_list_areas without arguments to see all ${catalog.areas.length}.`);
       const lines = [`# Documentation areas (${areas.length})`, `Catalog last refreshed: ${catalog.refreshed || "unknown"}.`, ""];
-      for (const a of areas) lines.push(`- **${a.area}** (${a.pages.toLocaleString("en-US")} pages, ${a.sections} sections): ${a.description}`);
+      for (const a of areas) lines.push(`- **${a.area}**${a.archived ? " [archived snapshot]" : ""} (${a.pages.toLocaleString("en-US")} pages, ${a.sections} sections): ${a.description}`);
       return text(lines.join("\n"));
     }
   );
@@ -183,7 +188,7 @@ Example: "What is inside revenue-cloud?" -> area="revenue-cloud"`,
     async ({ area, response_format }) => {
       const found = requireArea(area);
       const notes = readAreaNotes(catalog, found.slug);
-      const data = { area: found.slug, title: found.title, description: found.description, pages: found.pages, sections: found.sections, notes };
+      const data = { area: found.slug, title: found.title, description: found.description, archived: found.archived, pages: found.pages, sections: found.sections, notes };
       if (response_format === ResponseFormat.JSON) {
         return { content: [{ type: "text", text: JSON.stringify(data, null, 2) }], structuredContent: data };
       }
@@ -197,7 +202,7 @@ Example: "What is inside revenue-cloud?" -> area="revenue-cloud"`,
       title: "Get a curated view",
       description: `Read a curated, hand-written entry page that brings together the key pages of several areas for one job. Call it with no arguments to list the views.
 
-The 'communications' view is the starting point for telco / Communications Cloud questions: managed-package versus core platform track, CME APIs, TM Forum (TMF) Open API availability tables, Revenue Management, Agentforce and MCP.
+The 'communications' view is the starting point for telco / Communications Cloud questions, and 'agent-script' for Agent Script and Agentforce DX. The communications view covers: managed-package versus core platform track, CME APIs, TM Forum (TMF) Open API availability tables, Revenue Management, Agentforce and MCP.
 The tables in a view are a dated snapshot; the view states the date it was verified.
 
 Examples:

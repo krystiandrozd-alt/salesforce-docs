@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
 """Refresh this catalog from the official Salesforce llms.txt files.
 
-Usage (needs Playwright + Chromium; plain HTTP to developer.salesforce.com returns 403):
+Usage (live mode needs Playwright + Chromium):
   pip install playwright && python -m playwright install chromium
   python3 scripts/refresh_from_llms.py [--date YYYY-MM-DD]
+  python3 scripts/refresh_from_llms.py --source-dir /path/to/verified-downloads [--date YYYY-MM-DD]
+
+The source directory must contain llms.txt and every listed llms-<area>.txt.
+All source files are parsed and validated before the first write.
 
 What it does:
 - reads https://developer.salesforce.com/docs/llms.txt and every llms-<area>.txt it lists;
@@ -12,7 +16,7 @@ What it does:
   hand-written synthesis and only rewrites the "Section breakdown" block and the
   "Last refreshed" line;
 - regenerates salesforce-platform-docs-content-list.md (keeps existing row
-  descriptions, uses the official description for new rows) and the status,
+  descriptions, derives new rows from official titles and section names) and the status,
   count and top-ten parts of README.md;
 - reports areas that disappeared from llms.txt (folders are left untouched);
 - adds a dated entry to CHANGELOG.md listing the pages added and removed per area.
@@ -25,36 +29,70 @@ import sys
 from datetime import date
 from pathlib import Path
 
+from catalog_status import archive_counts
+
 ROOT = Path(__file__).resolve().parent.parent
 LLMS = "https://developer.salesforce.com/docs/llms.txt"
 LINK = re.compile(r"^\s*- \[(.+?)\]\((https?://[^)\s]+)\)(?::\s*(.*))?$")
 LIST_FILE = ROOT / "salesforce-platform-docs-content-list.md"
 
 
-def fetch_all() -> tuple[list[tuple[str, str, str]], dict[str, str]]:
+AREA_URL = re.compile(r"https://developer\.salesforce\.com/docs/llms-([a-z0-9-]+)\.txt")
+DOC_URL = re.compile(r"https://developer\.salesforce\.com/[^\s|<>]+")
+
+
+def read_areas(text: str) -> list[tuple[str, str, str]]:
+    """Accept only the expected Salesforce area index URLs."""
+    areas = []
+    seen = set()
+    for line in text.splitlines():
+        m = LINK.match(line)
+        if not m:
+            if "/docs/llms-" in line and line.lstrip().startswith("- ["):
+                raise ValueError(f"Malformed area entry: {line[:160]}")
+            continue
+        if "/docs/llms-" not in m.group(2):
+            continue
+        match = AREA_URL.fullmatch(m.group(2))
+        if not match:
+            raise ValueError(f"Unexpected area URL: {m.group(2)}")
+        slug = match.group(1)
+        if slug in seen:
+            raise ValueError(f"Duplicate area: {slug}")
+        seen.add(slug)
+        areas.append((slug, m.group(1).strip(), clean(m.group(3) or "")))
+    if not areas:
+        raise ValueError("No product areas found in llms.txt; catalog unchanged")
+    return areas
+
+
+def fetch_all(source_dir: Path | None = None) -> tuple[list[tuple[str, str, str]], dict[str, str]]:
+    if source_dir is not None:
+        areas = read_areas((source_dir / "llms.txt").read_text(encoding="utf-8"))
+        return areas, {slug: (source_dir / f"llms-{slug}.txt").read_text(encoding="utf-8")
+                       for slug, _, _ in areas}
+
     from playwright.sync_api import sync_playwright
 
-    areas, texts = [], {}
     with sync_playwright() as p:
-        b = p.chromium.launch(headless=True, args=["--no-sandbox"])
-        page = b.new_page()
+        b = p.chromium.launch(headless=True)
+        try:
+            page = b.new_page()
 
-        def get(url: str) -> str:
-            r = page.goto(url, wait_until="domcontentloaded", timeout=120000)
-            if not r or r.status != 200:
-                raise RuntimeError(f"{url}: HTTP {r.status if r else '?'}")
-            return page.evaluate("document.body.innerText")
+            def get(url: str) -> str:
+                r = page.goto(url, wait_until="domcontentloaded", timeout=120000)
+                if not r or r.status != 200 or page.url != url:
+                    raise RuntimeError(f"{url}: unexpected response ({r.status if r else '?'}, {page.url})")
+                return page.evaluate("document.body.innerText")
 
-        for line in get(LLMS).splitlines():
-            m = LINK.match(line)
-            if not m or "/docs/llms-" not in m.group(2):
-                continue
-            slug = re.search(r"/llms-([a-z0-9-]+)\.txt", m.group(2)).group(1)
-            areas.append((slug, m.group(1).strip(), clean(m.group(3) or "")))
-            print(f"fetch {slug}", file=sys.stderr)
-            texts[slug] = get(m.group(2))
-        b.close()
-    return areas, texts
+            areas = read_areas(get(LLMS))
+            texts = {}
+            for slug, _, _ in areas:
+                print(f"fetch {slug}", file=sys.stderr)
+                texts[slug] = get(f"https://developer.salesforce.com/docs/llms-{slug}.txt")
+            return areas, texts
+        finally:
+            b.close()
 
 
 PLACEHOLDER = re.compile(r"write a brief description of the repository", re.I)
@@ -82,6 +120,25 @@ def parse(text: str) -> tuple[str, list[tuple[str, list[tuple[str, str]]]]]:
             overview.append(line.strip())
     sections = [s for s in sections if s[1]]
     return clean(" ".join(overview)), split_by_guide(sections)
+
+
+def validate_sources(areas, texts):
+    """Fail closed on empty, malformed or partially parsed source documents."""
+    parsed = {}
+    for slug, _, _ in areas:
+        text = texts[slug]
+        overview, sections = parse(text)
+        links = [u for _, rows in sections for _, u in rows]
+        candidates = [line for line in text.splitlines() if line.lstrip().startswith("- [")]
+        expected = [m.group(2) for line in candidates if (m := LINK.match(line))]
+        if len(expected) != len(candidates):
+            raise ValueError(f"{slug}: malformed documentation link")
+        if not links or len(links) != len(expected):
+            raise ValueError(f"{slug}: empty or partially parsed source ({len(links)}/{len(expected)} links)")
+        if any(not DOC_URL.fullmatch(u) for u in links):
+            raise ValueError(f"{slug}: unexpected documentation URL")
+        parsed[slug] = overview, sections
+    return parsed
 
 
 GUIDE = re.compile(r"/docs/atlas\.[a-z-]+\.([a-z0-9_]+)\.meta/")
@@ -144,18 +201,18 @@ def write_content(slug: str, title: str, overview: str, sections, today: str, n:
         body = [
             f"# {title} — Content",
             "",
-            "Overview as published in the source index (short official description, not page text).",
+            "Overview derived from the source section titles (not page text).",
             "",
-            overview or "No overview text in source — title-only index.",
+            section_summary(title, sections),
             "",
             breakdown(sections),
-            f"*Source: [`llms-{slug}.txt`](https://developer.salesforce.com/docs/llms-{slug}.txt) — official aggregated index (developer doc page), overview section.*",
+            f"*Source: [`llms-{slug}.txt`](https://developer.salesforce.com/docs/llms-{slug}.txt) — official aggregated index.*",
             "",
             stamp,
             "",
             "## Extraction notes",
             "",
-            f"Built programmatically from the index file's own \"Overview\" text and section listing; no deep page-by-page review. See [index.md](index.md) for the full {n}-page link list.",
+            f"Built programmatically from the section listing; no deep page-by-page review. See [index.md](index.md) for the full {n}-page link list.",
             "",
         ]
         path.write_text("\n".join(body), encoding="utf-8")
@@ -174,6 +231,11 @@ def write_content(slug: str, title: str, overview: str, sections, today: str, n:
         else text.rstrip() + "\n\n" + stamp + "\n"
     path.write_text(text, encoding="utf-8")
     return False
+
+
+def section_summary(title: str, sections) -> str:
+    names = "; ".join(name for name, _ in sections)
+    return f"{title} documentation link catalog. Sections in the source: {names}. See index.md for page titles and URLs."
 
 
 def old_descriptions() -> dict[str, str]:
@@ -208,7 +270,7 @@ def changelog_entry(today: str, changes: dict[str, tuple[dict[str, str], dict[st
     """One dated entry: pages added and removed per area since the previous refresh."""
     added = sum(len(a) for a, _ in changes.values())
     removed = sum(len(r) for _, r in changes.values())
-    out = [f"## {today}", "", f"{added:,} pages added, {removed:,} pages removed, in {len(changes)} areas."]
+    out = [f"## {today}", "", f"{added:,} URL additions, {removed:,} URL removals, across {len(changes)} current areas (counted per area)."]
     if gone:
         out.append(f"Areas no longer listed in llms.txt: {', '.join(gone)}.")
     out.append("")
@@ -225,7 +287,7 @@ def changelog_entry(today: str, changes: dict[str, tuple[dict[str, str], dict[st
 
 
 def write_changelog(entry: str) -> None:
-    head = ("# Changelog\n\nPages added to and removed from the catalog at each refresh. "
+    head = ("# Changelog\n\nURL additions/removals counted within each current area at each refresh (moves between areas can appear on both sides; no longer listed areas remain archived). "
             "Written by `scripts/refresh_from_llms.py`; newest first. "
             "A removed page that a curated view links to is reported by `scripts/check_views.py`.\n\n")
     old = CHANGELOG.read_text(encoding="utf-8") if CHANGELOG.exists() else head
@@ -237,15 +299,24 @@ def write_changelog(entry: str) -> None:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--date", default=date.today().isoformat())
+    ap.add_argument("--date", type=lambda value: date.fromisoformat(value).isoformat(), default=date.today().isoformat())
+    ap.add_argument("--source-dir", type=Path, help="directory with the complete captured upstream llms.txt set")
+    ap.add_argument("--allow-large-area-removal", action="store_true",
+                    help="allow removal of more than 20 percent of previously active areas after manual review")
     a = ap.parse_args()
     today = a.date
     descs = old_descriptions()
-    areas, texts = fetch_all()
+    areas, texts = fetch_all(a.source_dir)
+    parsed = validate_sources(areas, texts)
+    missing = set(descs) - {slug for slug, _, _ in areas}
+    if descs and len(missing) > len(descs) / 5 and not a.allow_large_area_removal:
+        raise ValueError(f"{len(missing)} of {len(descs)} previous active areas disappeared; "
+                         "verify the aggregate source before using --allow-large-area-removal")
+    previous_archive = set(archive_counts(ROOT))
     rows, sizes, created = [], [], []
     changes: dict[str, tuple[dict[str, str], dict[str, str]]] = {}
     for i, (slug, title, desc) in enumerate(areas, 1):
-        overview, sections = parse(texts[slug])
+        overview, sections = parsed[slug]
         before = index_pages(slug)
         n = write_index(slug, title, sections, today)
         after = index_pages(slug)
@@ -255,7 +326,7 @@ def main() -> int:
             changes[slug] = (add, rem)
         if write_content(slug, title, overview, sections, today, n):
             created.append(slug)
-        d = clean(descs.get(slug, "")) or desc or overview or "No overview text in source."
+        d = clean(descs.get(slug, "")) or section_summary(title, sections)
         # drop every older link-count note ("**6,844 links — 2nd largest.**", "**2,872 links across 25 sections.**")
         d = re.sub(r"\s*\*\*[\d,]+ links[^*]*\.\*\*", "", d).strip()
         # a hand-written count inside the sentence ("**12,977 links** (6,533 unique pages)") is
@@ -272,7 +343,7 @@ def main() -> int:
         "# Salesforce Developer Documentation — Content List (Index)",
         "",
         f"Source: [`{LLMS}`]({LLMS}) (aggregated index, llmstxt.org standard)",
-        f"Captured: 2026-10-24. Last refreshed: {today} with `scripts/refresh_from_llms.py` (all folders regenerated from the live source).",
+        f"Captured: 2026-10-24. Last refreshed: {today} with `scripts/refresh_from_llms.py` (all currently listed areas regenerated from the upstream source).",
         "",
         f"This is the authoritative index of all {total} product-specific `llms.txt` sections published under the Developer Documentation Portal. "
         "Each product has its own folder (`index.md` + `content.md`, full link list + synthesis) — see [README.md](README.md) for the folder format.",
@@ -285,7 +356,9 @@ def main() -> int:
         "",
     ]
     if gone:
-        lst += ["## No longer listed in llms.txt", "", *[f"- [{g}]({g}/) — kept as an archived snapshot" for g in gone], ""]
+        lst += ["## No longer listed in llms.txt", "",
+                "These snapshots are retained for historical reference; absence from the aggregate does not establish that individual documentation pages are retired. Verify links against official documentation before use.", "",
+                *[f"- [{g}]({g}/) — kept as an archived snapshot" for g in gone], ""]
     LIST_FILE.write_text("\n".join(lst), encoding="utf-8")
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     readme = re.sub(r"all \d+ product-specific", f"all {total} product-specific", readme)
@@ -304,8 +377,9 @@ def main() -> int:
             "- `scripts/refresh_from_llms.py` (repo root) — regenerates every `index.md`, the content list and README counts from the live `llms.txt`; keeps hand-written `content.md` prose.\n- `content.md` —", 1)
     readme = re.sub(r"Captured starting 2026-10-24\.[^\n]*", f"Captured starting 2026-10-24. Last refreshed {today} with [`scripts/refresh_from_llms.py`](scripts/refresh_from_llms.py).", readme)
     (ROOT / "README.md").write_text(readme, encoding="utf-8")
-    if changes or gone:
-        write_changelog(changelog_entry(today, changes, gone))
+    newly_gone = sorted(set(gone) - previous_archive)
+    if changes or newly_gone:
+        write_changelog(changelog_entry(today, changes, newly_gone))
     print(f"changelog: {sum(len(a) for a, _ in changes.values()):,} added, "
           f"{sum(len(r) for _, r in changes.values()):,} removed (see CHANGELOG.md)")
     print(f"areas: {total}; new folders: {', '.join(created) or 'none'}; no longer listed: {', '.join(gone) or 'none'}")

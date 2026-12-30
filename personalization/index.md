@@ -2,9 +2,9 @@
 
 Source: [llms-personalization.txt](https://developer.salesforce.com/docs/llms-personalization.txt).
 
-Full link list extracted programmatically from the live source file (614 page links across 1 sections). Last refreshed 2026-11-06 by `scripts/refresh_from_llms.py`.
+Full link list extracted programmatically from the live source file (648 page links across 1 sections). Last refreshed 2026-12-30 by `scripts/refresh_from_llms.py`.
 
-## Marketing Cloud Personalization (614 pages)
+## Marketing Cloud Personalization (648 pages)
 
 | Page | URL |
 |---|---|
@@ -357,6 +357,40 @@ Full link list extracted programmatically from the live source file (614 page li
 | Tag | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-android-sdk/v1.5.0/tag.md |
 | Testing | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-android-sdk/v1.5.0/testing.md |
 | Tracking | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-android-sdk/v1.5.0/tracking.md |
+| API Reference | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/api-reference.md |
+| App Transport Security Exclusions | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/app-transport-security-exclusions.md |
+| Evergage(Swizzling) | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/Evergage-Swizzling.md |
+| Evergage | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/Evergage.md |
+| EVGArticle | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/EVGArticle.md |
+| EVGBlog | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/EVGBlog.md |
+| EVGCampaign | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/EVGCampaign.md |
+| EVGCampaignHandler | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/EVGCampaignHandler.md |
+| EVGCategorizedItem | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/EVGCategorizedItem.md |
+| EVGCategory | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/EVGCategory.md |
+| EVGClientConfigurationBlock | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/EVGClientConfigurationBlock.md |
+| EVGClientConfigurationBuilder | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/EVGClientConfigurationBuilder.md |
+| EVGContext | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/EVGContext.md |
+| EVGItem | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/EVGItem.md |
+| EVGLineItem | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/EVGLineItem.md |
+| EVGLocation | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/EVGLocation.md |
+| EVGLogLevel | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/EVGLogLevel.md |
+| EVGOrder | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/EVGOrder.md |
+| EVGProduct | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/EVGProduct.md |
+| EVGPromotionState | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/EVGPromotionState.md |
+| EVGReview | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/EVGReview.md |
+| EVGScreen | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/EVGScreen.md |
+| EVGTag | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/EVGTag.md |
+| EVGTagType | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/EVGTagType.md |
+| Integration | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/integration.md |
+| Item Reference | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/item-reference.md |
+| Mobile Data Campaigns | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/mobile-data-campaigns.md |
+| Native Mobile SDK Features | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/overview.md |
+| Push Campaign Best Practices | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/push-campaign-best-practices-ios.md |
+| Push Notifications | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/push-notifications.md |
+| Release Notes | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/release-notes.md |
+| Testing | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/testing.md |
+| Tracking | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/tracking.md |
+| UIViewController(Evergage) | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/UIViewController-Evergage.md |
 | API Reference | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/v1.3.0/api-reference.md |
 | App Transport Security Exclusions | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/v1.3.0/app-transport-security-exclusions.md |
 | Evergage(Swizzling) | https://developer.salesforce.com/docs/marketing/personalization/references/personalization-ios-sdk/v1.3.0/Evergage-Swizzling.md |

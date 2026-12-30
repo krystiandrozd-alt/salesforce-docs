@@ -2,7 +2,7 @@
 
 Source: [llms-multi-framework.txt](https://developer.salesforce.com/docs/llms-multi-framework.txt).
 
-Full link list extracted programmatically from the live source file (53 page links across 2 sections). Last refreshed 2026-11-06 by `scripts/refresh_from_llms.py`.
+Full link list extracted programmatically from the live source file (53 page links across 2 sections). Last refreshed 2026-12-30 by `scripts/refresh_from_llms.py`.
 
 ## Salesforce Multi-Framework (35 pages)
 
@@ -37,10 +37,10 @@ Full link list extracted programmatically from the live source file (53 page lin
 | Project Structure and Metadata | https://developer.salesforce.com/docs/platform/multiframework/guide/mfw-project-structure.md |
 | Quick Start: Build and Run Your First App | https://developer.salesforce.com/docs/platform/multiframework/guide/mfw-quick-start.md |
 | Set Up Your Org | https://developer.salesforce.com/docs/platform/multiframework/guide/mfw-setup.md |
-| Style Your Apps | https://developer.salesforce.com/docs/platform/multiframework/guide/mfw-styling.md |
+| Style Your App | https://developer.salesforce.com/docs/platform/multiframework/guide/mfw-styling.md |
 | Test Your App | https://developer.salesforce.com/docs/platform/multiframework/guide/mfw-testing.md |
 | Use Third-Party JavaScript Libraries | https://developer.salesforce.com/docs/platform/multiframework/guide/mfw-third-party-libraries.md |
-| Embed Your App in Salesforce with Microfrontends (Beta) | https://developer.salesforce.com/docs/platform/multiframework/guide/mfw-ui-embedding.md |
+| Embed Your App in Salesforce with Microfrontends | https://developer.salesforce.com/docs/platform/multiframework/guide/mfw-ui-embedding.md |
 | Salesforce Multi-Framework Overview | https://developer.salesforce.com/docs/platform/multiframework/guide/multiframework-overview.md |
 | Integrate Agentforce Conversation Client | https://developer.salesforce.com/docs/platform/multiframework/guide/reactdev-acc.md |
 
@@ -58,7 +58,7 @@ Full link list extracted programmatically from the live source file (53 page lin
 | Exchange Data Between the Page and an Embedded App | https://developer.salesforce.com/docs/platform/microfrontend/guide/exchange-data.md |
 | Build Embedded Apps in the Framework You Prefer | https://developer.salesforce.com/docs/platform/microfrontend/guide/framework-support.md |
 | Get Started with UI Embedding | https://developer.salesforce.com/docs/platform/microfrontend/guide/get-started.md |
-| Embed an Internally Hosted App as a UI Bundle (Beta) | https://developer.salesforce.com/docs/platform/microfrontend/guide/internal-ui-bundles.md |
+| Embed an Internally Hosted App as a UI Bundle | https://developer.salesforce.com/docs/platform/microfrontend/guide/internal-ui-bundles.md |
 | Migrate from the Developer Preview API | https://developer.salesforce.com/docs/platform/microfrontend/guide/migrate-from-dev-preview.md |
 | Build the Embedding Bridge Without a Salesforce Package | https://developer.salesforce.com/docs/platform/microfrontend/guide/package-free-bridge.md |
 | UI Embedding Recipes | https://developer.salesforce.com/docs/platform/microfrontend/guide/recipes.md |

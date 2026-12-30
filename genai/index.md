@@ -2,9 +2,9 @@
 
 Source: [llms-genai.txt](https://developer.salesforce.com/docs/llms-genai.txt).
 
-Full link list extracted programmatically from the live source file (351 page links across 2 sections). Last refreshed 2026-11-06 by `scripts/refresh_from_llms.py`.
+Full link list extracted programmatically from the live source file (369 page links across 2 sections). Last refreshed 2026-12-30 by `scripts/refresh_from_llms.py`.
 
-## Agentforce Developer Guide (193 pages)
+## Agentforce Developer Guide (211 pages)
 
 | Page | URL |
 |---|---|
@@ -79,12 +79,13 @@ Full link list extracted programmatically from the live source file (351 page li
 | Language Characteristics | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-lang.md |
 | End-to-End - Collect Customer Information to Create a Record | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-lead-gather.md |
 | Manage Agents | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-manage.md |
-| Configure Models | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-model.md |
+| Configure Reasoning Models | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-model.md |
 | Action Chaining | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-patterns-action-chaining.md |
 | Conditionals | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-patterns-conditionals.md |
 | Fetch Data | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-patterns-fetch-data.md |
 | Filtering | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-patterns-filtering.md |
 | Multi-Topic Multi-Turn Workflows | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-patterns-multi-turn.md |
+| Response Formats by Connection | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-patterns-render-rules.md |
 | Required Topic Workflow | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-patterns-required-flow.md |
 | Resource References | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-patterns-resource-references.md |
 | System Overrides | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-patterns-system-overrides.md |
@@ -93,22 +94,26 @@ Full link list extracted programmatically from the live source file (351 page li
 | Variables (List) | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-patterns-var-list.md |
 | Variables | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-patterns-variables.md |
 | Patterns | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-patterns.md |
+| Configure Background Process Models | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-processor-models.md |
 | Actions | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-ref-actions.md |
 | Ask For (Beta) | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-ref-ask-for.md |
 | After Reasoning | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-ref-before-after-reasoning.md |
 | Conditional Expressions | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-ref-expressions.md |
 | Reasoning Instructions | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-ref-instructions.md |
 | Supported Operators | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-ref-operators.md |
+| Render Rules | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-ref-render-rules.md |
 | Tools (Reasoning Actions) | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-ref-tools.md |
 | Utils | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-ref-utils.md |
 | Variables (List) | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-ref-variables-list.md |
 | Variables (System) | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-ref-variables-system.md |
 | Variables (Custom and Linked) | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-ref-variables.md |
 | Reference | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-reference.md |
+| Agentforce Safety Protections | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-safety-protections.md |
 | ElevenLabs Flash v2.5 Voices | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-voice-catalog-flash-2-5.md |
 | ElevenLabs Flash v2 Voices | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-voice-catalog-flash-2.md |
 | Kotoba Voices | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-voice-catalog-kotoba.md |
 | ElevenLabs v3 Conversational Voices | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-voice-catalog-v3-conversational.md |
+| ElevenLabs v4 Turbo Voices (Beta) | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-voice-catalog-v4-turbo.md |
 | Voice Catalog | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-voice-catalog.md |
 | Configure Voice Models | https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-voice.md |
 | Cite Agent Responses with Apex | https://developer.salesforce.com/docs/ai/agentforce/guide/citations.md |
@@ -116,11 +121,14 @@ Full link list extracted programmatically from the live source file (351 page li
 | Response Format Examples | https://developer.salesforce.com/docs/ai/agentforce/guide/custom-connections-response-formats.md |
 | Troubleshooting | https://developer.salesforce.com/docs/ai/agentforce/guide/custom-connections-troubleshooting.md |
 | Build a Custom Chat Client with Custom Connections | https://developer.salesforce.com/docs/ai/agentforce/guide/custom-connections.md |
+| Delete an Agent Action That Other Subagents Reference | https://developer.salesforce.com/docs/ai/agentforce/guide/delete-referenced-actions.md |
 | Inline Mode in Enhanced Chat v2 | https://developer.salesforce.com/docs/ai/agentforce/guide/enhanced-chat-inline-mode.md |
 | Summarization Action Errors | https://developer.salesforce.com/docs/ai/agentforce/guide/error-ref-abstractive-summarization.md |
+| Agent Management Errors | https://developer.salesforce.com/docs/ai/agentforce/guide/error-ref-agent-enablement-core.md |
 | Agent Service Reasoner Errors | https://developer.salesforce.com/docs/ai/agentforce/guide/error-ref-agent-svc-reasoner.md |
 | Agentforce Data Library Service Errors | https://developer.salesforce.com/docs/ai/agentforce/guide/error-ref-agentforce-data-library.md |
 | AI Enrichment Realtime Service Errors | https://developer.salesforce.com/docs/ai/agentforce/guide/error-ref-ai-enrichment-realtime.md |
+| AI Gateway Errors | https://developer.salesforce.com/docs/ai/agentforce/guide/error-ref-ai-gateway.md |
 | AI Metadata Service Errors | https://developer.salesforce.com/docs/ai/agentforce/guide/error-ref-ai-metadata-service.md |
 | Authentication Service Errors | https://developer.salesforce.com/docs/ai/agentforce/guide/error-ref-auth-service.md |
 | Einstein Compute Service Errors | https://developer.salesforce.com/docs/ai/agentforce/guide/error-ref-ccp-service.md |
@@ -135,7 +143,7 @@ Full link list extracted programmatically from the live source file (351 page li
 | Agentforce Testing Center Errors | https://developer.salesforce.com/docs/ai/agentforce/guide/error-ref-sf-eval.md |
 | Generate with Models API | https://developer.salesforce.com/docs/ai/agentforce/guide/generate-with-models-api.md |
 | Agentforce Actions | https://developer.salesforce.com/docs/ai/agentforce/guide/get-started-actions.md |
-| Agentforce APIs and SDKs | https://developer.salesforce.com/docs/ai/agentforce/guide/get-started-agents.md |
+| Agentforce Integrations | https://developer.salesforce.com/docs/ai/agentforce/guide/get-started-agents.md |
 | AI Models | https://developer.salesforce.com/docs/ai/agentforce/guide/get-started-einstein-studio.md |
 | Create Customer Chats using Enhanced Chat v2 | https://developer.salesforce.com/docs/ai/agentforce/guide/get-started-enhanced-chat.md |
 | Prompt Builder | https://developer.salesforce.com/docs/ai/agentforce/guide/get-started-prompt-builder.md |
@@ -172,19 +180,27 @@ Full link list extracted programmatically from the live source file (351 page li
 | Manifest Defining All Agents (v67 and Earlier) | https://developer.salesforce.com/docs/ai/agentforce/guide/package-allagents67.md |
 | Manifest for Different Bot/AiAuthoringBundle Versions (v67 and Earlier) | https://developer.salesforce.com/docs/ai/agentforce/guide/package-single-mismatch67.md |
 | Manifest Defining a Single Agent Version (v67 and Earlier) | https://developer.salesforce.com/docs/ai/agentforce/guide/package-singleagent67.md |
+| Integrate Agents with Platform Events | https://developer.salesforce.com/docs/ai/agentforce/guide/platform-events.md |
 | Predict with Models API | https://developer.salesforce.com/docs/ai/agentforce/guide/predict-with-models-api.md |
 | Prompt Template Batch Processing | https://developer.salesforce.com/docs/ai/agentforce/guide/prompt-template-batch-job.md |
 | Scratch Org Access | https://developer.salesforce.com/docs/ai/agentforce/guide/scratch-org.md |
 | Plugins and Skills | https://developer.salesforce.com/docs/ai/agentforce/guide/skills-plugins.md |
 | Example: Configure String Replacement for Agent Username | https://developer.salesforce.com/docs/ai/agentforce/guide/string-replace-example.md |
 | Supported Models | https://developer.salesforce.com/docs/ai/agentforce/guide/supported-models.md |
+| Build Tests with AiTestingDefinition Metadata | https://developer.salesforce.com/docs/ai/agentforce/guide/testing-api-agentforce-build-tests.md |
+| Run Tests with Agentforce Testing Connect API | https://developer.salesforce.com/docs/ai/agentforce/guide/testing-api-agentforce-connect.md |
+| Get Started with Agentforce Testing API | https://developer.salesforce.com/docs/ai/agentforce/guide/testing-api-agentforce-get-started.md |
+| Turn-Level Testing Workflow | https://developer.salesforce.com/docs/ai/agentforce/guide/testing-api-agentforce-turn-level.md |
+| Authentication | https://developer.salesforce.com/docs/ai/agentforce/guide/testing-api-auth.md |
 | Build Tests in Metadata API | https://developer.salesforce.com/docs/ai/agentforce/guide/testing-api-build-tests.md |
 | Deploy and Run Tests in the Command Line | https://developer.salesforce.com/docs/ai/agentforce/guide/testing-api-cli.md |
 | Run Tests in Connect API | https://developer.salesforce.com/docs/ai/agentforce/guide/testing-api-connect.md |
 | Considerations | https://developer.salesforce.com/docs/ai/agentforce/guide/testing-api-considerations.md |
+| Conversational and Voice Testing Workflow | https://developer.salesforce.com/docs/ai/agentforce/guide/testing-api-conversational.md |
 | Refine Test Cases with Custom Evaluation Criteria | https://developer.salesforce.com/docs/ai/agentforce/guide/testing-api-custom-evaluation-criteria.md |
 | Create Custom Scorers | https://developer.salesforce.com/docs/ai/agentforce/guide/testing-api-custom-scorers.md |
 | Get Started | https://developer.salesforce.com/docs/ai/agentforce/guide/testing-api-get-started.md |
+| Legacy Testing API | https://developer.salesforce.com/docs/ai/agentforce/guide/testing-api-legacy.md |
 | Custom Scorer Invocable Actions | https://developer.salesforce.com/docs/ai/agentforce/guide/testing-api-scorer-actions.md |
 | Use Test Results to Improve Your Agent | https://developer.salesforce.com/docs/ai/agentforce/guide/testing-api-use-results.md |
 | Test Agents Using Testing API | https://developer.salesforce.com/docs/ai/agentforce/guide/testing-api.md |
@@ -198,8 +214,10 @@ Full link list extracted programmatically from the live source file (351 page li
 | Tooling Objects | https://developer.salesforce.com/docs/ai/agentforce/references/agents-metadata-tooling/agents-tooling.md |
 | All Classes | https://developer.salesforce.com/docs/ai/agentforce/references/citations/citations-reference.md |
 | All Classes | https://developer.salesforce.com/docs/ai/agentforce/references/models-apex-api/models-apex-reference.md |
-| Connect API Resources | https://developer.salesforce.com/docs/ai/agentforce/references/testing-api/testing-connect-reference.md |
-| Metadata API Resources | https://developer.salesforce.com/docs/ai/agentforce/references/testing-api/testing-metadata-reference.md |
+| Agentforce Testing Connect API | https://developer.salesforce.com/docs/ai/agentforce/references/testing-api/testing-agentforce-connect-reference.md |
+| Agentforce Testing Metadata API | https://developer.salesforce.com/docs/ai/agentforce/references/testing-api/testing-agentforce-metadata-reference.md |
+| Connect API (Legacy) | https://developer.salesforce.com/docs/ai/agentforce/references/testing-api/testing-connect-reference.md |
+| Metadata API (Legacy) | https://developer.salesforce.com/docs/ai/agentforce/references/testing-api/testing-metadata-reference.md |
 | Summary | https://developer.salesforce.com/docs/ai/agentforce/references/testing-api/testing-reference-summary.md |
 
 ## Agentforce Mobile SDK (158 pages)

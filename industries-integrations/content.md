@@ -9,7 +9,7 @@ Section breakdown:
 - **Communications Cloud TM Forum API** — 216 pages
 - **Employee Service Integrations API** — 3 pages
 - **Energy and Utilities Cloud API** — 4 pages
-- **Agentforce Financial Services** — 2 pages
+- **Financial Services Cloud Integrations API** — 2 pages
 - **Salesforce Healthcare API** — 10 pages
 - **Life Sciences Cloud Integrations API** — 3 pages
 - **Loyalty Management Integrations API** — 25 pages
@@ -18,9 +18,8 @@ Section breakdown:
 
 *Source: [`llms-industries-integrations.txt`](https://developer.salesforce.com/docs/llms-industries-integrations.txt) — official aggregated index (developer doc page), overview section.*
 
-
-*Last refreshed 2026-11-06: 284 pages in 10 sections (counts from the live source).*
+*Last refreshed 2026-12-30: 284 pages in 10 sections (counts from the live source).*
 
 ## Extraction notes
 
-Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 278-page link list.
+Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 284-page link list.

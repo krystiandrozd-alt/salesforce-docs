@@ -8,14 +8,13 @@ Section breakdown:
 - **Sales Engagement** — 6 pages
 - **Sales Programs and Partner Tracks with Enablement** — 13 pages
 - **Salesforce Spiff** — 8 pages
-- **Channel Revenue Management Developer Guide** — 83 pages
+- **Channel Revenue Management Developer Guide** — 84 pages
 - **Salesforce Maps Apex Developer Guide** — 17 pages
 
 *Source: [`llms-sales-cloud.txt`](https://developer.salesforce.com/docs/llms-sales-cloud.txt) — official aggregated index (developer doc page), overview section.*
 
-
-*Last refreshed 2026-11-06: 127 pages in 5 sections (counts from the live source).*
+*Last refreshed 2026-12-30: 128 pages in 5 sections (counts from the live source).*
 
 ## Extraction notes
 
-Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 125-page link list.
+Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 128-page link list.

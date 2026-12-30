@@ -2,7 +2,7 @@
 
 Source: [llms-service-cloud.txt](https://developer.salesforce.com/docs/llms-service-cloud.txt).
 
-Full link list extracted programmatically from the live source file (2586 page links across 28 sections). Last refreshed 2026-11-06 by `scripts/refresh_from_llms.py`.
+Full link list extracted programmatically from the live source file (2588 page links across 28 sections). Last refreshed 2026-12-30 by `scripts/refresh_from_llms.py`.
 
 ## Enhanced In-App Chat (72 pages)
 
@@ -1252,7 +1252,7 @@ Full link list extracted programmatically from the live source file (2586 page l
 | lightning__conversationAgentSend | https://developer.salesforce.com/docs/service/api-console/guide/sforce-api-console-events-messaging-lwc-conversationagentsend.md |
 | lightning__conversationEnded | https://developer.salesforce.com/docs/service/api-console/guide/sforce-api-console-events-messaging-lwc-conversationchatended.md |
 | lightning__conversationEndUserMessage | https://developer.salesforce.com/docs/service/api-console/guide/sforce-api-console-events-messaging-lwc-conversationendusermessage.md |
-| lightning:omniChannelï»¿ConnectionError | https://developer.salesforce.com/docs/service/api-console/guide/sforce-api-console-events-omnichannelconnectionerror.md |
+| lightning:omniChannel﻿ConnectionError | https://developer.salesforce.com/docs/service/api-console/guide/sforce-api-console-events-omnichannelconnectionerror.md |
 | lightning:omniChannelLoginSuccess | https://developer.salesforce.com/docs/service/api-console/guide/sforce-api-console-events-omnichannelloginsuccess.md |
 | lightning:omniChannelLogout | https://developer.salesforce.com/docs/service/api-console/guide/sforce-api-console-events-omnichannellogout.md |
 | lightning:omniChannelStatusChanged | https://developer.salesforce.com/docs/service/api-console/guide/sforce-api-console-events-omnichannelstatuschanged.md |
@@ -1679,7 +1679,7 @@ Full link list extracted programmatically from the live source file (2586 page l
 | Schedule Appointments by Selecting Location First | https://developer.salesforce.com/docs/service/salesforce-scheduler-dev-guide/guide/usecase9-show-nearest-available-service-territories.md |
 | Waitlist Participants (PATCH) | https://developer.salesforce.com/docs/service/salesforce-scheduler-dev-guide/guide/waitlistparticipants-patch.md |
 
-## Field Service Developer Guide (138 pages)
+## Field Service Developer Guide (139 pages)
 
 | Page | URL |
 |---|---|
@@ -1755,6 +1755,7 @@ Full link list extracted programmatically from the live source file (2586 page l
 | WorkOrderLineItem Custom Fields | https://developer.salesforce.com/docs/service/field-service-dev/guide/fsl-custom-fields-object-workorderlineitem.md |
 | Code Examples: Dispatcher Console Custom Actions | https://developer.salesforce.com/docs/service/field-service-dev/guide/fsl-dev-code-samples-dispatcher.md |
 | Create Service Appointment Lists in the Dispatcher Console | https://developer.salesforce.com/docs/service/field-service-dev/guide/fsl-dev-code-samples-sal.md |
+| Code Examples: Scheduling Console Custom Actions | https://developer.salesforce.com/docs/service/field-service-dev/guide/fsl-dev-code-samples-scheduling.md |
 | Create a Service Report with Apex | https://developer.salesforce.com/docs/service/field-service-dev/guide/fsl-dev-code-samples-sr.md |
 | Generate Work Orders on Maintenance Plans with Apex | https://developer.salesforce.com/docs/service/field-service-dev/guide/fsl-dev-code-samples-wo.md |
 | Field Service Code Examples | https://developer.salesforce.com/docs/service/field-service-dev/guide/fsl-dev-code-samples.md |
@@ -1822,7 +1823,7 @@ Full link list extracted programmatically from the live source file (2586 page l
 | Work with LWCs | https://developer.salesforce.com/docs/service/field-service-dev/guide/sfs-gs-lwc-fs-table.md |
 | Get Started with Lightning Web Components in the Field Service Mobile App | https://developer.salesforce.com/docs/service/field-service-dev/guide/sfs-gs.md |
 
-## Agentforce IT Service Developer Guide (394 pages)
+## Agentforce IT Service Developer Guide (395 pages)
 
 | Page | URL |
 |---|---|
@@ -2220,6 +2221,7 @@ Full link list extracted programmatically from the live source file (2586 page l
 | SrvcMgmntEmailRoutgAddr | https://developer.salesforce.com/docs/service/agentforce-it-service/guide/tooling-api-objects-srvcmgmntemailroutgaddr.md |
 | SrvcMgmtObjCollabAppCnfg | https://developer.salesforce.com/docs/service/agentforce-it-service/guide/tooling-api-objects-srvcmgmtobjcollabappcnfg.md |
 | StaticDynamicValMapping | https://developer.salesforce.com/docs/service/agentforce-it-service/guide/tooling-api-objects-staticdynamicvalmapping.md |
+| Configuration Item Impact Associations Overview | https://developer.salesforce.com/docs/service/agentforce-it-service/references/connect-overview/overview.md |
 
 ## Salesforce Feedback Management Developer Guide (110 pages)
 
@@ -2370,7 +2372,7 @@ Full link list extracted programmatically from the live source file (2586 page l
 | Using Estimated Wait Time Instead of Queue Position for a Chat Session (Beta) | https://developer.salesforce.com/docs/service/chat-rest/guide/live-agent-rest-estimated-wait-time.md |
 | Getting Started with the Chat REST API | https://developer.salesforce.com/docs/service/chat-rest/guide/live-agent-rest-getting-started.md |
 | Your Message Long Polling Loop | https://developer.salesforce.com/docs/service/chat-rest/guide/live-agent-rest-http-long-polling-loop.md |
-| Customize the Chat Visitorsâ€™ Experience | https://developer.salesforce.com/docs/service/chat-rest/guide/live-agent-rest-implement-chat-visitor-experience-requests.md |
+| Customize the Chat Visitors’ Experience | https://developer.salesforce.com/docs/service/chat-rest/guide/live-agent-rest-implement-chat-visitor-experience-requests.md |
 | Chat REST API Messages Response Objects | https://developer.salesforce.com/docs/service/chat-rest/guide/live-agent-rest-messages-responses-overview.md |
 | Messages | https://developer.salesforce.com/docs/service/chat-rest/guide/live-agent-rest-messages.md |
 | Monitor Chat Activity | https://developer.salesforce.com/docs/service/chat-rest/guide/live-agent-rest-monitor-chat-activity-requests.md |
@@ -2587,7 +2589,7 @@ Full link list extracted programmatically from the live source file (2586 page l
 | Previous Versions | https://developer.salesforce.com/docs/service/voice-dev-guide/guide/voice-dev-guide-pdf-archive.md |
 | Retry Contact Record Sync for Voice Call Records | https://developer.salesforce.com/docs/service/voice-dev-guide/guide/voice-example-ctr-retry.md |
 | Customize Synced Contact Record Fields | https://developer.salesforce.com/docs/service/voice-dev-guide/guide/voice-example-ctrdatasync.md |
-| Disable Contact Record Sync for Voice Call RecordsÂ | https://developer.salesforce.com/docs/service/voice-dev-guide/guide/voice-example-disable-ctr-sync.md |
+| Disable Contact Record Sync for Voice Call Records | https://developer.salesforce.com/docs/service/voice-dev-guide/guide/voice-example-disable-ctr-sync.md |
 | Disable Call Recording | https://developer.salesforce.com/docs/service/voice-dev-guide/guide/voice-example-disable-recording.md |
 | Pass Data from the IVR System | https://developer.salesforce.com/docs/service/voice-dev-guide/guide/voice-example-interactive-voice-response.md |
 | Link Case to Voice Call Record | https://developer.salesforce.com/docs/service/voice-dev-guide/guide/voice-example-link-case-to-record.md |

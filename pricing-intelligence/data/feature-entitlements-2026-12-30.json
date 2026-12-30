@@ -50,7 +50,7 @@
         "unit": "USER",
         "display_period": "MONTH",
         "billing_cadence": "ANNUAL",
-        "price_observation_ref": "pricing-intelligence/data/seed-eu-2026-11-22.yaml#price-comms-growth-eur",
+        "price_observation_ref": "pricing-intelligence/data/seed-eu-2026-11-22.yaml#price-comms-growth-eur-2026-12-30",
         "region": "EU"
       }
     },
@@ -63,7 +63,7 @@
         "unit": "USER",
         "display_period": "MONTH",
         "billing_cadence": "ANNUAL",
-        "price_observation_ref": "pricing-intelligence/data/seed-eu-2026-11-22.yaml#price-comms-advanced-eur",
+        "price_observation_ref": "pricing-intelligence/data/seed-eu-2026-11-22.yaml#price-comms-advanced-eur-2026-12-30",
         "region": "EU"
       }
     },
@@ -403,7 +403,7 @@
           "source_ref": "source-comms-pricing"
         }
       ],
-      "note": "The seed price differs from the current public page. Confirm with Salesforce before use; neither value is a quote."
+      "note": "The 2026-11-22 seed price is kept as historical; the current public page shows the lower price. Confirm with Salesforce before use; neither value is a quote."
     },
     {
       "id": "conflict-comms-advanced",
@@ -435,7 +435,7 @@
           "source_ref": "source-comms-pricing"
         }
       ],
-      "note": "The seed price differs from the current public page. Confirm with Salesforce before use; neither value is a quote."
+      "note": "The 2026-11-22 seed price is kept as historical; the current public page shows the lower price. Confirm with Salesforce before use; neither value is a quote."
     }
   ]
 }

@@ -52,14 +52,22 @@ On Windows use the full path with forward slashes or doubled backslashes, for ex
 ## Run as an HTTP server
 
 ```bash
-TRANSPORT=http PORT=3000 npm start
+npm run start:http
 # listens on http://127.0.0.1:3000/mcp
 ```
+
+This works in every shell, including Windows. It is the same as `node dist/index.js --http`.
 
 By default it answers only on this computer. To serve it from a host that other people reach:
 
 ```bash
-TRANSPORT=http HOST=0.0.0.0 ALLOWED_HOSTS=mcp.example.com PORT=3000 npm start
+# macOS, Linux, Git Bash
+HOST=0.0.0.0 ALLOWED_HOSTS=mcp.example.com PORT=3000 npm run start:http
+```
+
+```powershell
+# Windows PowerShell
+$env:HOST="0.0.0.0"; $env:ALLOWED_HOSTS="mcp.example.com"; $env:PORT="3000"; npm run start:http
 ```
 
 **No login is built in.** The catalog is the content of a public repo, so the server exposes nothing private, but anyone who can reach the address can use it. Put it behind your own access control (reverse proxy, VPN or an identity-aware gateway) before sharing the address. Hosting is not set up by this repo.
@@ -69,7 +77,7 @@ TRANSPORT=http HOST=0.0.0.0 ALLOWED_HOSTS=mcp.example.com PORT=3000 npm start
 | Variable | Default | Meaning |
 |---|---|---|
 | `SF_DOCS_ROOT` | the repo this folder is in | Folder of the catalog to serve |
-| `TRANSPORT` | `stdio` | `http` to serve over HTTP |
+| `TRANSPORT` | `stdio` | `http` to serve over HTTP (same as the `--http` argument) |
 | `PORT` | `3000` | HTTP port |
 | `HOST` | `127.0.0.1` | HTTP bind address |
 | `ALLOWED_HOSTS` | none | Comma-separated public host names; required when `HOST` is not localhost |

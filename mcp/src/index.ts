@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * MCP server for the Salesforce developer documentation link catalog in this repo.
- * Read-only. Serves stdio by default, Streamable HTTP when TRANSPORT=http.
+ * Read-only. Serves stdio by default, Streamable HTTP with --http or TRANSPORT=http.
  */
 import { createMcpExpressApp } from "@modelcontextprotocol/express";
 import { toNodeHandler } from "@modelcontextprotocol/node";
@@ -245,10 +245,13 @@ Examples:
 
 // ---- Transport selection ----
 
-if (process.env.TRANSPORT === "http") {
+// HTTP is chosen with TRANSPORT=http or the --http argument. The argument works the same in every
+// shell, including Windows cmd.exe, where "TRANSPORT=http node ..." is not valid.
+if (process.env.TRANSPORT === "http" || process.argv.includes("--http")) {
   const host = process.env.HOST ?? "127.0.0.1";
   const allowedHosts = (process.env.ALLOWED_HOSTS ?? "").split(",").map(h => h.trim()).filter(Boolean);
-  if (host !== "127.0.0.1" && host !== "localhost" && allowedHosts.length === 0) {
+  const isLocal = ["127.0.0.1", "localhost", "::1", "[::1]"].includes(host);
+  if (!isLocal && allowedHosts.length === 0) {
     console.error("HOST is not localhost: set ALLOWED_HOSTS to the public host names this server answers for, e.g. ALLOWED_HOSTS=mcp.example.com");
     process.exit(1);
   }
@@ -258,7 +261,7 @@ if (process.env.TRANSPORT === "http") {
   app.all("/mcp", (req, res) => void nodeHandler(req, res, req.body));
   const port = Number(process.env.PORT ?? 3000);
   app.listen(port, host, () => {
-    console.error(`${SERVER_NAME} listening on http://${host}:${port}/mcp (${catalog.pages.length} pages in ${catalog.areas.length} areas)`);
+    console.error(`${SERVER_NAME} listening on http://${host.includes(":") && !host.startsWith("[") ? `[${host}]` : host}:${port}/mcp (${catalog.pages.length} pages in ${catalog.areas.length} areas)`);
   });
 } else {
   serveStdio(createServer);

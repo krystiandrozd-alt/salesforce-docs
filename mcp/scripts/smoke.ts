@@ -129,7 +129,8 @@ rmSync(crlfRoot, { recursive: true, force: true });
 
 // 2. Streamable HTTP, including two requests at the same time
 const port = 3917;
-const child = spawn("node", ["dist/index.js"], { env: { ...process.env, TRANSPORT: "http", PORT: String(port) }, stdio: ["ignore", "ignore", "pipe"] });
+// started with the --http argument (what "npm run start:http" does)
+const child = spawn("node", ["dist/index.js", "--http"], { env: { ...process.env, TRANSPORT: "", PORT: String(port) }, stdio: ["ignore", "ignore", "pipe"] });
 try {
   await new Promise<void>((ok, fail) => {
     child.stderr.on("data", (d: Buffer) => d.toString().includes("listening") && ok());

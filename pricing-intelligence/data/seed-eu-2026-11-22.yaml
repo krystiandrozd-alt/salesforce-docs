@@ -1,6 +1,7 @@
 # Salesforce pricing and licensing graph — curated seed
 # Scope: a small verified public-source sample, NOT complete Salesforce pricing
 # Date reviewed: 2026-11-22. Individual web caches may be older.
+# Communications Cloud Growth and Advanced prices rechecked 2026-12-30; earlier values kept as HISTORICAL.
 version: "0.1.0"
 as_of: "2026-11-22"
 region: EU
@@ -23,6 +24,10 @@ sources:
   - id: sf-comms
     url: https://www.salesforce.com/eu/communications/pricing/
     observed_at: "2026-11-22"
+    type: OFFICIAL_INDUSTRY_PRICING
+  - id: sf-comms-2026-12-30
+    url: https://www.salesforce.com/eu/communications/pricing/
+    observed_at: "2026-12-30"
     type: OFFICIAL_INDUSTRY_PRICING
   - id: sf-agentforce
     url: https://www.salesforce.com/eu/agentforce/pricing/
@@ -150,6 +155,21 @@ price_observations:
     source_id: sf-comms
     source_section: Communications Cloud Growth
     verification: SOURCE_VERIFIED
+    status: HISTORICAL
+    superseded_by: price-comms-growth-eur-2026-12-30
+  - id: price-comms-growth-eur-2026-12-30
+    offer_id: offer-comms-growth
+    amount: 300
+    currency: EUR
+    unit: USER
+    unit_quantity: 1
+    display_period: MONTH
+    billing_cadence: ANNUAL
+    qualifier: PUBLIC_LIST_PRICE
+    source_id: sf-comms-2026-12-30
+    source_section: Communications Cloud Growth
+    verification: SOURCE_VERIFIED
+    status: CURRENT
   - id: price-comms-advanced-eur
     offer_id: offer-comms-advanced
     amount: 475
@@ -162,6 +182,21 @@ price_observations:
     source_id: sf-comms
     source_section: Communications Cloud Advanced
     verification: SOURCE_VERIFIED
+    status: HISTORICAL
+    superseded_by: price-comms-advanced-eur-2026-12-30
+  - id: price-comms-advanced-eur-2026-12-30
+    offer_id: offer-comms-advanced
+    amount: 450
+    currency: EUR
+    unit: USER
+    unit_quantity: 1
+    display_period: MONTH
+    billing_cadence: ANNUAL
+    qualifier: PUBLIC_LIST_PRICE
+    source_id: sf-comms-2026-12-30
+    source_section: Communications Cloud Advanced
+    verification: SOURCE_VERIFIED
+    status: CURRENT
   - id: price-comms-b2b-bss-eur
     offer_id: offer-comms-b2b-bss
     amount: 4000000

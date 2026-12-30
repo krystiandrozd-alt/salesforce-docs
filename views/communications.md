@@ -8,7 +8,7 @@ Curated view for Enxoo telco engagements. It sits on top of the generated link c
 | Built from | [`industries/`](../industries/index.md), [`industries-integrations/`](../industries-integrations/index.md), [`revenue-cloud/`](../revenue-cloud/index.md), [`diagrams/`](../diagrams/index.md), [`data-cloud/`](../data-cloud/index.md), [`genai/`](../genai/index.md), [`hosted-mcp-servers/`](../hosted-mcp-servers/index.md), [`event-bus/`](../event-bus/index.md) |
 | Source | Official `developer.salesforce.com` pages only. Every URL below appears in a generated `index.md` (checked by [`scripts/check_views.py`](../scripts/check_views.py)). |
 | Verified | 2026-11-27. The TMF availability tables were read from the live pages that day. Winter '27 notes added 2026-12-30; the tables were not re-read. |
-| Related pages | [Setup, licences and permissions](communications-help.md) · [Winter '27 changes](release-notes-winter-27.md) |
+| Related pages | [Setup, licences and permissions](communications-help.md) · [Winter '27 changes](release-notes-winter-27.md) · [Spring '27 deadlines](deadlines-spring-27.md) · [Dreamforce 2026 status](dreamforce-2026-status.md) |
 | Not covered | Architecture guidance (architect.salesforce.com). See [Gaps](#gaps-and-next-steps). |
 
 Markers used: **[Doc]** means stated on the linked official page. **[Inference]** means Enxoo interpretation drawn from page titles or structure; check it before using it with a customer.

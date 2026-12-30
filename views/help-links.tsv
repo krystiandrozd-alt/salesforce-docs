@@ -1,4 +1,5 @@
 article_id	title	release	evidence	checked
+ai.agent_optimize_dev.htm	Agent Optimizer in Agentforce Builder (Beta)	264.0.0	search	2026-12-30
 ind.admin_permission_sets.htm	Assign Revenue Cloud Permission Sets to System Admin	264.0.0	search	2026-12-30
 ind.billing_permission_sets.htm	Assign Permissions to Access Billing Features	264.0.0	search	2026-12-30
 ind.comms_agentforce_for_enterprise_quoting_in_esm.htm	Agentforce for Enterprise Quoting in Enterprise Sales Management (Managed Package)	264.0.0	search	2026-12-30
@@ -45,11 +46,17 @@ ind.product_catalog_product_catalog_management_permission_set_licenses.htm	Produ
 ind.product_configurator_product_configurator_permissions.htm	Product Configurator Permission Sets	264.0.0	search	2026-12-30
 ind.qocal_permissions_for_quote_and_order_capture.htm	Personas and Permissions Sets for Transaction Management	264.0.0	search	2026-12-30
 ind.rev_migration_architecture_integrations.htm	Dynamic Revenue Orchestrator as the Integration Orchestration Layer	264.0.0	search	2026-12-30
+ind.rev_migration_tools.htm	Migration Tools and Accelerators	264.0.0	read	2026-12-30
 ind.revenue_cloud_permission_sets_table.htm	Assign Revenue Cloud Permission Sets to Your Users	264.0.0	search	2026-12-30
 platform.aif_billing.htm	Billing Considerations for AIforce Agent Actions	264.0.0	read	2026-12-30
 platform.aif_flex_credits.htm	Flex Credits Billable Usage Types for Agent Actions	264.0.0	read	2026-12-30
 platform.aif_welcome.htm	Welcome to AIforce	264.0.0	search	2026-12-30
 platform.headless_toolkit_app_org_prep.htm	Prepare Your Org for the Headless Toolkit App	264.0.0	listed	2026-12-30
+release-notes.rn_agentforce_coworker_ga.htm	Agentforce Coworker GA	262.0.0	search	2026-12-30
+release-notes.rn_agentforce_multi_agent_orchestrate.htm	Multi-Agent Orchestration	264.0.0	search	2026-12-30
+release-notes.rn_agentforce_skills.htm	Reusable Skills for Agentforce Coworker	264.0.0	search	2026-12-30
+release-notes.rn_api_soap_login.htm	Use Any API Auth Permission	264.0.0	listed	2026-12-30
+release-notes.rn_api_soap_login_retirement.htm	SOAP login() Retirement	264.0.0	listed	2026-12-30
 release-notes.rn_comms_apply_mass_discounts_on_large_quotes.htm	Mass Discounts	264.0.0	listed	2026-12-30
 release-notes.rn_comms_communications_tm_forum_api.htm	Communications TM Forum API	264.0.0	read	2026-12-30
 release-notes.rn_comms_enterprise_quote_automation_container.htm	Agentforce for Enterprise Quoting	264.0.0	read	2026-12-30
@@ -62,13 +69,27 @@ release-notes.rn_comms_split_quote_new_existing_quote.htm	Split a Quote	264.0.0	
 release-notes.rn_communications_cloud.htm	Communications	264.0.0	read	2026-12-30
 release-notes.rn_dro_read_only_permission_set.htm	Read-Only Access to Dynamic Revenue Orchestrator	264.0.0	search	2026-12-30
 release-notes.rn_dynamic_revenue_orchestrator.htm	Dynamic Revenue Orchestrator	264.0.0	read	2026-12-30
+release-notes.rn_einstein_models_koa_express_ga.htm	Koa Express GA	264.0.0	search	2026-12-30
 release-notes.rn_headless360.htm	AIforce	264.0.0	read	2026-12-30
+release-notes.rn_hxl.htm	Headless Experience Layer	264.0.0	read	2026-12-30
+release-notes.rn_hyperforce_gcp.htm	Hyperforce on GCP	264.0.0	search	2026-12-30
 release-notes.rn_large_txn.htm	Large Transactions and Quote Processing	264.0.0	listed	2026-12-30
 release-notes.rn_multi_action_asset_changes_communications.htm	Multi-Action Asset Changes in Revenue Cloud for Communications	264.0.0	listed	2026-12-30
 release-notes.rn_product_configurator_constraint_studio.htm	Constraint Studio	264.0.0	listed	2026-12-30
+release-notes.rn_product_configurator_optimize_performance.htm	Optimize Performance for Revenue Management	264.0.0	search	2026-12-30
 release-notes.rn_register_3p_agents.htm	Register Third-Party Agents to Connect to Salesforce MCP Servers	264.0.0	search	2026-12-30
 release-notes.rn_revenue.htm	Revenue Cloud	264.0.0	read	2026-12-30
 release-notes.rn_revenue_headless_quote_to_cash.htm	Revenue Cloud Skills (Beta)	264.0.0	search	2026-12-30
+release-notes.rn_roll_back_platform_event_trigger_transactions_on_unhandled_exceptions.htm	Platform Event Trigger Rollback	264.0.0	listed	2026-12-30
+release-notes.rn_ru.htm	Release Updates	264.0.0	read	2026-12-30
+release-notes.rn_sales_salesforce_to_salesforce_retiring_ru.htm	Salesforce to Salesforce Retirement	264.0.0	search	2026-12-30
 release-notes.rn_salesforce_hosted_mcp.htm	Connect Any Agent to Salesforce with the Salesforce MCP Server	264.0.0	search	2026-12-30
 release-notes.rn_salesforce_in_claude.htm	Salesforce in Claude	264.0.0	listed	2026-12-30
 release-notes.rn_salesforce_in_claude_objects3.htm	Over 9,000 Objects	264.0.0	listed	2026-12-30
+release-notes.rn_security_block_direct_login.htm	Block Direct Login	264.0.0	listed	2026-12-30
+release-notes.rn_security_migrate_all_connected_apps.htm	Migrate Connected Apps	264.0.0	listed	2026-12-30
+release-notes.rn_security_oauth_device.htm	OAuth 2.0 Device Flow	264.0.0	listed	2026-12-30
+release-notes.rn_security_oauth_unpw.htm	Username-Password Flow Retirement	264.0.0	listed	2026-12-30
+release-notes.rn_security_oauth_useragent.htm	User-Agent Flow Retirement	264.0.0	read	2026-12-30
+release-notes.rn_sf_connect_xorg_legacy_auth_retiring_ru.htm	Cross-Org Adapter Authentication	264.0.0	listed	2026-12-30
+release-notes.rn_update_instanced_urls_in_api_traffic.htm	Instanced URLs in API Traffic	264.0.0	listed	2026-12-30

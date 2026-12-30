@@ -9,13 +9,13 @@ PROJECT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("feature_license_resolver", PROJECT / "feature_license_resolver.py")
 mod = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(mod)
-DATA = json.loads((PROJECT / "data" / "feature-entitlements-2026-11-23.json").read_text(encoding="utf-8"))
+DATA = json.loads((PROJECT / "data" / "feature-entitlements-2026-12-30.json").read_text(encoding="utf-8"))
 
 
 class FeatureLicensingTests(unittest.TestCase):
     def test_graph_validates(self):
         features, offers, sources = mod.validate(DATA)
-        self.assertEqual((len(features), len(offers), len(sources)), (5, 10, 5))
+        self.assertEqual((len(features), len(offers), len(sources)), (5, 10, 6))
 
     def test_tmf_growth_and_advanced_are_distinct_evidence_paths(self):
         result = mod.resolve(DATA, "TMF APIs", "communications")
@@ -45,10 +45,44 @@ class FeatureLicensingTests(unittest.TestCase):
         telecom = mod.resolve(DATA, "CPQ", "communications")
         self.assertEqual([r["feature_id"] for r in revenue["results"]], ["feature-revenue-cpq"])
         self.assertEqual([r["feature_id"] for r in telecom["results"]], ["feature-industries-cpq"])
-        self.assertEqual(telecom["results"][0]["decision_status"], "NO_EVIDENCE_NOT_PROOF_OF_ABSENCE")
+        self.assertEqual([p["offer_id"] for p in telecom["results"][0]["paths"]], ["offer-comms-advanced"])
+        self.assertNotIn("offer-comms-advanced", [p["offer_id"] for p in revenue["results"][0]["paths"]])
 
-    def test_unverified_bss_cannot_become_purchase_confirmation(self):
-        item = mod.resolve(DATA, "B2B Enterprise Product Catalog")["results"][0]
+    def test_industries_cpq_and_bss_suite_are_not_offered_with_growth(self):
+        for feature in ("Industries CPQ", "B2B EPC"):
+            growth = mod.resolve(DATA, feature, edition="Communications Cloud Growth")["results"][0]
+            advanced = mod.resolve(DATA, feature, edition="Communications Cloud Advanced")["results"][0]
+            self.assertEqual(growth["paths"], [])
+            self.assertEqual(len(advanced["paths"]), 1)
+
+    def test_search_matches_word_starts_but_not_fragments(self):
+        def ids(query):
+            return [r["feature_id"] for r in mod.resolve(DATA, query)["results"]]
+        self.assertEqual(ids("TMF"), ["feature-tmf-apis"])
+        self.assertEqual(ids("tmf api"), ["feature-tmf-apis"])
+        self.assertEqual(ids("feature-tmf-apis"), ["feature-tmf-apis"])
+        self.assertEqual(set(ids("CPQ")), {"feature-revenue-cpq", "feature-industries-cpq"})
+        for query in ("", "a", "ap", "loud", "(", "duct"):
+            self.assertEqual(ids(query), [], query)
+
+    def test_price_conflicts_are_returned_and_validated(self):
+        paths = mod.resolve(DATA, "TMF APIs", edition="Communications Cloud Growth")["results"][0]["paths"]
+        amounts = {(o["amount"], o["currency"]) for o in paths[0]["price_conflicts"][0]["observations"]}
+        self.assertEqual(amounts, {("325", "EUR"), ("300", "EUR"), ("300", "USD")})
+        d = copy.deepcopy(DATA)
+        d["price_conflicts"][0]["observations"][0].pop("source_ref")
+        with self.assertRaises(ValueError):
+            mod.validate(d)
+
+    def test_bss_suite_is_purchase_option_not_confirmation(self):
+        item = mod.resolve(DATA, "B2B Enterprise Product Catalog", inventory={"holdings": []})["results"][0]
+        self.assertEqual(item["decision_status"], "PURCHASE_OPTION_NOT_CONFIRMED")
+        self.assertEqual(item["paths"][0]["relation"], "AVAILABLE_AS_ADDON")
+
+    def test_unverified_path_cannot_become_purchase_confirmation(self):
+        d = copy.deepcopy(DATA)
+        next(p for p in d["feature_entitlement_paths"] if p["id"] == "path-b2b-catalog-bss-addon")["verification"] = "UNVERIFIED"
+        item = mod.resolve(d, "B2B Enterprise Product Catalog")["results"][0]
         self.assertEqual(item["decision_status"], "NO_EVIDENCE_NOT_PROOF_OF_ABSENCE")
         self.assertEqual(item["paths"][0]["verification"], "UNVERIFIED")
 
@@ -92,7 +126,7 @@ class FeatureLicensingTests(unittest.TestCase):
 
     def test_export_graph_counts(self):
         graph = mod.export_graph(DATA)
-        self.assertEqual(graph["counts"], {"features": 5, "offers": 10, "edges": 8, "verified_orderable_skus": 0})
+        self.assertEqual(graph["counts"], {"features": 5, "offers": 10, "edges": 9, "verified_orderable_skus": 0})
 
 
 if __name__ == "__main__":

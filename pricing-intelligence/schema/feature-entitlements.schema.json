@@ -195,6 +195,33 @@
       "items": {
         "type": "string"
       }
+    },
+    "price_conflicts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "offer_id",
+          "status",
+          "observations"
+        ],
+        "properties": {
+          "observations": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "object",
+              "required": [
+                "amount",
+                "currency",
+                "observed_on",
+                "source_ref"
+              ]
+            }
+          }
+        }
+      }
     }
   },
   "additionalProperties": false

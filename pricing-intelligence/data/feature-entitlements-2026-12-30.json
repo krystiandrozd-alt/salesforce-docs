@@ -1,25 +1,25 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-30",
   "scope": "BOUNDED_OFFICIAL_PUBLIC_CLAIMS_NOT_SKU_DATABASE",
   "sources": [
     {
       "id": "source-comms-pricing",
       "url": "https://www.salesforce.com/communications/pricing/",
       "type": "OFFICIAL_PRODUCT_PRICING",
-      "checked_on": "2026-11-23"
+      "checked_on": "2026-12-30"
     },
     {
       "id": "source-revenue-pricing",
       "url": "https://www.salesforce.com/sales/revenue-lifecycle-management/pricing/",
       "type": "OFFICIAL_PRODUCT_PRICING",
-      "checked_on": "2026-11-23"
+      "checked_on": "2026-12-30"
     },
     {
       "id": "source-platform-addons",
       "url": "https://www.salesforce.com/platform/pricing-add-ons/",
       "type": "OFFICIAL_ADDON_PRICING",
-      "checked_on": "2026-11-23"
+      "checked_on": "2026-12-30"
     },
     {
       "id": "source-api-help",
@@ -28,10 +28,16 @@
       "checked_on": "2026-11-23"
     },
     {
-      "id": "source-user-note",
-      "url": null,
-      "type": "UPLOADED_FEATURE_LICENSE_MAPPING_MD",
-      "checked_on": "2026-11-23"
+      "id": "source-comms-pricing-eu",
+      "url": "https://www.salesforce.com/eu/communications/pricing/",
+      "type": "OFFICIAL_PRODUCT_PRICING",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "source-sales-addons",
+      "url": "https://www.salesforce.com/sales/pricing/add-ons/",
+      "type": "OFFICIAL_ADDON_PRICING",
+      "checked_on": "2026-12-30"
     }
   ],
   "offers": [
@@ -72,7 +78,23 @@
         "billing_cadence": "UNKNOWN",
         "price_observation_ref": "pricing-intelligence/data/seed-eu-2026-11-22.yaml#price-comms-b2b-bss-eur",
         "region": "EU",
-        "warning": "STARTING_FROM_REVIEW_REQUIRED"
+        "warning": "STARTING_FROM_REVIEW_REQUIRED",
+        "regional_observations": [
+          {
+            "amount": "4000000",
+            "currency": "USD",
+            "qualifier": "STARTING_FROM",
+            "observed_on": "2026-12-30",
+            "source_ref": "source-comms-pricing"
+          },
+          {
+            "amount": "4000000",
+            "currency": "EUR",
+            "qualifier": "STARTING_FROM",
+            "observed_on": "2026-12-30",
+            "source_ref": "source-comms-pricing-eu"
+          }
+        ]
       }
     },
     {
@@ -252,7 +274,8 @@
       "source_section": "Revenue Cloud Growth: CPQ / Quoting & Configurator",
       "verification": "SOURCE_VERIFIED",
       "conditions": [
-        "Does not establish telecom Industries CPQ entitlement"
+        "Does not establish telecom Industries CPQ entitlement",
+        "Revenue Cloud is sold separately as a paid add-on. The Sales add-ons page (source-sales-addons, 2026-12-30) lists Enterprise/Core, Unlimited/Advanced, Performance and Agentforce 1 Sales as eligible base editions"
       ]
     },
     {
@@ -264,7 +287,8 @@
       "source_section": "Revenue Cloud Advanced: Everything in Growth",
       "verification": "SOURCE_VERIFIED",
       "conditions": [
-        "Does not establish telecom Industries CPQ entitlement"
+        "Does not establish telecom Industries CPQ entitlement",
+        "Revenue Cloud is sold separately as a paid add-on. The Sales add-ons page (source-sales-addons, 2026-12-30) lists Enterprise/Core, Unlimited/Advanced, Performance and Agentforce 1 Sales as eligible base editions"
       ]
     },
     {
@@ -308,15 +332,32 @@
       ]
     },
     {
-      "id": "path-b2b-catalog-bss-unverified",
+      "id": "path-b2b-catalog-bss-addon",
       "feature_id": "feature-b2b-enterprise-catalog",
       "offer_id": "offer-comms-b2b-bss",
-      "relation": "DOCUMENTED_ELIGIBILITY",
-      "source_id": "source-user-note",
-      "source_section": "FEATURE_LICENSE_MAPPING.md / Example 2",
-      "verification": "UNVERIFIED",
+      "relation": "AVAILABLE_AS_ADDON",
+      "source_id": "source-comms-pricing",
+      "source_section": "Compare editions: Communications Cloud - B2B BSS Suite; add-ons: \"Add ordering and enterprise product catalog capabilities\"",
+      "verification": "SOURCE_VERIFIED",
       "conditions": [
-        "User note only; commercial entitlement and add-on eligibility require official verification"
+        "Available for purchase with Advanced and the Max editions (Max editions are not modelled here); not offered with Growth",
+        "Published starting price is not an orderable SKU or quote"
+      ],
+      "eligible_offer_ids": [
+        "offer-comms-advanced"
+      ]
+    },
+    {
+      "id": "path-industries-cpq-advanced",
+      "feature_id": "feature-industries-cpq",
+      "offer_id": "offer-comms-advanced",
+      "relation": "INCLUDED_IN_EDITION",
+      "source_id": "source-comms-pricing",
+      "source_section": "Compare editions: Industries CPQ",
+      "verification": "SOURCE_VERIFIED",
+      "conditions": [
+        "Included in Advanced and the Max editions (Max editions are not modelled here); not included in Growth",
+        "Does not establish Revenue Cloud CPQ entitlement"
       ]
     }
   ],
@@ -330,5 +371,71 @@
     "PERMISSION_SET",
     "ORG_FEATURE",
     "CONSUMPTION_METER"
+  ],
+  "price_conflicts": [
+    {
+      "id": "conflict-comms-growth",
+      "offer_id": "offer-comms-growth",
+      "status": "UNRESOLVED",
+      "observations": [
+        {
+          "amount": "325",
+          "currency": "EUR",
+          "unit": "USER",
+          "display_period": "MONTH",
+          "observed_on": "2026-11-22",
+          "source_ref": "pricing-intelligence/data/seed-eu-2026-11-22.yaml#price-comms-growth-eur"
+        },
+        {
+          "amount": "300",
+          "currency": "EUR",
+          "unit": "USER",
+          "display_period": "MONTH",
+          "observed_on": "2026-12-30",
+          "source_ref": "source-comms-pricing-eu"
+        },
+        {
+          "amount": "300",
+          "currency": "USD",
+          "unit": "USER",
+          "display_period": "MONTH",
+          "observed_on": "2026-12-30",
+          "source_ref": "source-comms-pricing"
+        }
+      ],
+      "note": "The seed price differs from the current public page. Confirm with Salesforce before use; neither value is a quote."
+    },
+    {
+      "id": "conflict-comms-advanced",
+      "offer_id": "offer-comms-advanced",
+      "status": "UNRESOLVED",
+      "observations": [
+        {
+          "amount": "475",
+          "currency": "EUR",
+          "unit": "USER",
+          "display_period": "MONTH",
+          "observed_on": "2026-11-22",
+          "source_ref": "pricing-intelligence/data/seed-eu-2026-11-22.yaml#price-comms-advanced-eur"
+        },
+        {
+          "amount": "450",
+          "currency": "EUR",
+          "unit": "USER",
+          "display_period": "MONTH",
+          "observed_on": "2026-12-30",
+          "source_ref": "source-comms-pricing-eu"
+        },
+        {
+          "amount": "450",
+          "currency": "USD",
+          "unit": "USER",
+          "display_period": "MONTH",
+          "observed_on": "2026-12-30",
+          "source_ref": "source-comms-pricing"
+        }
+      ],
+      "note": "The seed price differs from the current public page. Confirm with Salesforce before use; neither value is a quote."
+    }
   ]
 }

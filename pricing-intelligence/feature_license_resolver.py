@@ -2,15 +2,25 @@
 """Source-traceable Salesforce feature licensing paths (NOT an orderable SKU quote)."""
 import argparse
 import json
+import re
 from pathlib import Path
 
-DEFAULT_DATA = Path(__file__).resolve().parent / "data" / "feature-entitlements-2026-11-23.json"
+DEFAULT_DATA = Path(__file__).resolve().parent / "data" / "feature-entitlements-2026-12-30.json"
 RELATIONS = {"INCLUDED_IN_EDITION", "AVAILABLE_AS_ADDON", "DOCUMENTED_ELIGIBILITY", "REQUIRES", "INCOMPATIBLE_WITH"}
 VERIFICATIONS = {"SOURCE_VERIFIED", "UNVERIFIED", "INFERRED", "CONFLICTED"}
 
 
 def key(value):
     return " ".join(str(value).casefold().split())
+
+
+def _matches(query, feature):
+    """Exact ID/name, or the query at the start of a word ("TMF", "TMF API") in a name or alias."""
+    wanted = key(query)
+    names = [key(n) for n in (feature["name"], *feature.get("aliases", []), *feature.get("capabilities", []))]
+    if wanted == key(feature["id"]) or wanted in names:
+        return True
+    return len(wanted) >= 3 and any(re.search(r"(?<!\w)" + re.escape(wanted), n) for n in names)
 
 
 def _unique(items, label):
@@ -39,12 +49,19 @@ def validate(graph):
             raise ValueError(f"invalid relation/verification in {path.get('id')}")
         if any(offer_id not in offers for offer_id in path.get("eligible_offer_ids", [])):
             raise ValueError(f"invalid eligible offer in {path.get('id')}")
-        if path["relation"] == "AVAILABLE_AS_ADDON" and offers[path["offer_id"]]["type"] != "ADDON":
-            raise ValueError(f"add-on relation must point to an ADDON: {path['id']}")
+        if path["relation"] == "AVAILABLE_AS_ADDON" and offers[path["offer_id"]]["type"] not in ("ADDON", "ORG_SUITE"):
+            raise ValueError(f"add-on relation must point to an ADDON or ORG_SUITE: {path['id']}")
     for offer in offers.values():
         billing = offer.get("billing")
         if billing and (not billing.get("unit") or not billing.get("display_period") or not billing.get("billing_cadence")):
             raise ValueError(f"incomplete billing metadata for {offer['id']}")
+    _unique(graph.get("price_conflicts", []), "price_conflicts")
+    for conflict in graph.get("price_conflicts", []):
+        observations = conflict.get("observations", [])
+        if conflict.get("offer_id") not in offers or len(observations) < 2:
+            raise ValueError(f"price conflict needs a known offer and two observations: {conflict['id']}")
+        if any(not (o.get("amount") and o.get("currency") and o.get("observed_on") and o.get("source_ref")) for o in observations):
+            raise ValueError(f"incomplete price observation in {conflict['id']}")
     for sku in graph["sku_records"]:
         if (sku.get("offer_id") not in offers or not sku.get("actual_sku") or
                 sku.get("verification") != "ORDERABLE_SKU_VERIFIED" or not sku.get("official_evidence")):
@@ -110,7 +127,7 @@ def resolve(graph, feature, product=None, edition=None, inventory=None):
     holdings = _inventory_holdings(inventory, offers)
     found = [f for f in features.values() if
              (not product or key(f["product"]) == key(product)) and
-             (key(feature) == key(f["id"]) or any(key(feature) in key(n) for n in [f["name"], *f.get("aliases", []), *f.get("capabilities", [])]))]
+             _matches(feature, f)]
     results = []
     for item in found:
         paths = []
@@ -126,6 +143,7 @@ def resolve(graph, feature, product=None, edition=None, inventory=None):
                 "offer_id": offer["id"], "offer_name": offer["name"], "offer_type": offer["type"],
                 "eligible_offer_ids": p.get("eligible_offer_ids", []),
                 "billing": offer.get("billing", {"status": "UNKNOWN"}),
+                "price_conflicts": [c for c in graph.get("price_conflicts", []) if c["offer_id"] == offer["id"]],
                 "source": {"id": source["id"], "url": source["url"], "section": p["source_section"], "type": source["type"]},
                 "conditions": p.get("conditions", []), "sku_code": None, "sku_status": "UNVERIFIED"
             })

@@ -2,7 +2,7 @@
 
 Source: [llms-industries-core.txt](https://developer.salesforce.com/docs/llms-industries-core.txt).
 
-Full link list extracted programmatically from the live source file (628 page links across 2 sections). Last refreshed 2026-11-06 by `scripts/refresh_from_llms.py`.
+Full link list extracted programmatically from the live source file (990 page links across 3 sections). Last refreshed 2026-12-30 by `scripts/refresh_from_llms.py`.
 
 ## Consumer Goods Cloud Integration Service API (1 pages)
 
@@ -10,7 +10,7 @@ Full link list extracted programmatically from the live source file (628 page li
 |---|---|
 | Get Started | https://developer.salesforce.com/docs/industries/rcgps-integration-service/guide/guide.md |
 
-## Consumer Goods Cloud Developer Guide (627 pages)
+## Consumer Goods Cloud Developer Guide (Base and Enhanced Model) (657 pages)
 
 | Page | URL |
 |---|---|
@@ -81,7 +81,7 @@ Full link list extracted programmatically from the live source file (628 page li
 | RetailLocationGroup DLO Mappings | https://developer.salesforce.com/docs/industries/retail-api/guide/c360dm-retaillocationgroup-dmo-mappings.md |
 | RetailStore DLO Mappings | https://developer.salesforce.com/docs/industries/retail-api/guide/c360dm-retailstore-dmo-mappings.md |
 | RetailVisitKpi DLO Mappings | https://developer.salesforce.com/docs/industries/retail-api/guide/c360dm-retailvisitkpi-dmo-mappings.md |
-| Standard DLO to DMO Mappings | https://developer.salesforce.com/docs/industries/retail-api/guide/c360dm-standard-mappings.md |
+| DLO to DMO Mappings | https://developer.salesforce.com/docs/industries/retail-api/guide/c360dm-standard-mappings.md |
 | Store_Role_dlo DLO Mappings | https://developer.salesforce.com/docs/industries/retail-api/guide/c360dm-store-role-dlo-dmo-mappings.md |
 | StoreAssortment DLO Mappings | https://developer.salesforce.com/docs/industries/retail-api/guide/c360dm-storeassortment-dmo-mappings.md |
 | StoreProduct DLO Mappings | https://developer.salesforce.com/docs/industries/retail-api/guide/c360dm-storeproduct-dmo-mappings.md |
@@ -91,6 +91,35 @@ Full link list extracted programmatically from the live source file (628 page li
 | Visit_Location_dlo DLO Mappings | https://developer.salesforce.com/docs/industries/retail-api/guide/c360dm-visit-location-dlo-dmo-mappings.md |
 | Customize the TPM Calendar Launchpad | https://developer.salesforce.com/docs/industries/retail-api/guide/calendar-launchpad-apex-setup.md |
 | Custom Metadata Types in Sync Management | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-api-custom-metadata-type-usage.md |
+| ActionPlan | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-actionplan.md |
+| ActionPlanItem | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-actionplanitem.md |
+| ActionPlanTemplate | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-actionplantemplate.md |
+| ActionPlanTemplateItem | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-actionplantemplateitem.md |
+| ActionPlanTemplateVersion | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-actionplantemplateversion.md |
+| AssessmentIndicatorDefinition | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-assessmentindicatordefinition.md |
+| AssessmentTask | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-assessmenttask.md |
+| AssessmentTaskDefinition | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-assessmenttaskdefinition.md |
+| AssessmentTaskIndDefinition | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-assessmenttaskinddefinition.md |
+| AssessmentTaskOrder | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-assessmenttaskorder.md |
+| Assortment | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-assortment.md |
+| AssortmentProduct | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-assortmentproduct.md |
+| DeliveryTask | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-deliverytask.md |
+| InStoreLocation | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-instorelocation.md |
+| Base Model Objects for Retail Execution | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-objects-wrapper.md |
+| Promotion | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-promotion.md |
+| PromotionChannel | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-promotionchannel.md |
+| PromotionProduct | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-promotionproduct.md |
+| PromotionProductCategory | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-promotionproductcategory.md |
+| RetailStore | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-retailstore.md |
+| RetailStoreGroupAssignment | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-retailstoregroupassignment.md |
+| RetailStoreKpi | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-retailstorekpi.md |
+| RetailVisitKpi | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-retailvisitkpi.md |
+| SignatureTask | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-signaturetask.md |
+| StoreActionPlanTemplate | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-storeactionplantemplate.md |
+| StoreAssortment | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-storeassortment.md |
+| StoreProduct | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-storeproduct.md |
+| VehicleUserAssignment | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-vehicleuserassignment.md |
+| Visit | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-base-model-visit.md |
 | Associated Objects for Retail Execution | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-retail-associated-objects.md |
 | Business Objects API | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-retail-business-objects-api-wrapper.md |
 | Configuration Entities | https://developer.salesforce.com/docs/industries/retail-api/guide/cg-retail-configuration-entities.md |
@@ -636,8 +665,346 @@ Full link list extracted programmatically from the live source file (628 page li
 | Scenarios.ScenarioParameter Class | https://developer.salesforce.com/docs/industries/retail-api/guide/tpm-scenarios.scenarioparameter.md |
 | SubAccounts | https://developer.salesforce.com/docs/industries/retail-api/guide/tpm-subaccounts.md |
 | SubAccounts.SubAccount | https://developer.salesforce.com/docs/industries/retail-api/guide/tpm-subaccountssubaccount.md |
+| Trade Planning Account Plan View Reference | https://developer.salesforce.com/docs/industries/retail-api/guide/tpm-trade-planning-component-reference.md |
 | User Interface Customization | https://developer.salesforce.com/docs/industries/retail-api/guide/tpm-ui-customization.md |
 | Customize the TPM UI EARights | https://developer.salesforce.com/docs/industries/retail-api/guide/tpm-ui-edit-access-apex-setup.md |
 | UI Edit Access Rights Customization | https://developer.salesforce.com/docs/industries/retail-api/guide/tpm-ui-edit-access.md |
 | tpmGenericUtils Module | https://developer.salesforce.com/docs/industries/retail-api/guide/tpmgenericutils-module-reference.md |
 | UI Customization | https://developer.salesforce.com/docs/industries/retail-api/guide/ui-customization.md |
+
+## Consumer Goods Cloud Developer Guide (332 pages)
+
+| Page | URL |
+|---|---|
+| Get Started with Consumer Goods Cloud | https://developer.salesforce.com/docs/industries/retail-execution-platform/guide/Guides.md |
+| Account Account Relation | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-account-account-relation.md |
+| Account Internal Organization Unit | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-account-internal-organization-unit.md |
+| Account Role | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-account-role.md |
+| Account | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-account.md |
+| Actionable List Member | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-actionable-list-member.md |
+| Actionable List | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-actionable-list.md |
+| Assessment Indicator Defined Value | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-assessment-indicator-defined-value.md |
+| Assessment Indicator Definition | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-assessment-indicator-definition.md |
+| Assessment Indicator Value | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-assessment-indicator-value.md |
+| Assessment Task Content Document | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-assessment-task-content-document.md |
+| Assessment Task Definition | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-assessment-task-definition.md |
+| Assessment Task Indicator Definition | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-assessment-task-indicator-definition.md |
+| Assessment Task | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-assessment-task.md |
+| Assortment Product | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-assortment-product.md |
+| Assortment | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-assortment.md |
+| Contact | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-contact.md |
+| How to Map IsActive | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-how-to-map-isactive.md |
+| How to Map Retail Store | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-how-to-map-retail-store.md |
+| How to Map the Account Hierarchy | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-how-to-map-the-account-hierarchy.md |
+| Location | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-location.md |
+| Merchandising Section | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-merchandising-section.md |
+| Operating Hours | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-operating-hours.md |
+| Order Item | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-order-item.md |
+| Order | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-order.md |
+| Party Role Relation | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-party-role-relation.md |
+| Product Catalog Qualification | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-product-catalog-qualification.md |
+| Product Catalog | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-product-catalog.md |
+| Product Category Product | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-product-category-product.md |
+| Product Category | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-product-category.md |
+| Product Internal Organization Unit | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-product-internal-organization-unit.md |
+| Product | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-product.md |
+| Promotion Channel | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-promotion-channel.md |
+| Promotion Tactic Product | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-promotion-tactic-product.md |
+| Promotion Tactic | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-promotion-tactic.md |
+| Promotion | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-promotion.md |
+| Retail Visit KPI | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-retail-visit-kpi.md |
+| Store Assortment | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-store-assortment.md |
+| Time Slot | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-time-slot.md |
+| Trade Promotion | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-trade-promotion.md |
+| Visit | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/base-data-model-mapping-visit.md |
+| Object and Attribute Mapping for Enhanced Data Model | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/cg_object_attribute_mapping.md |
+| Batch Processing APIs | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/cg_re_connect_apis_batch_processing.md |
+| Requests | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/cg_re_connect_apis_requests.md |
+| Resources | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/cg_re_connect_apis_resources.md |
+| Responses | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/cg_re_connect_apis_responses.md |
+| Retail Execution Platform Objects | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/cg_retail_execution_core_objects_wrapper.md |
+| Add Products to Survey Input | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_requests_add_products_to_survey_input.md |
+| Assortment Product UI Config Input | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_requests_assortment_prodt_ui_config_input.md |
+| Create Automatic Visit Planning Visits Input | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_requests_create_automatic_visit_planning_visits_input.md |
+| Create Job List Visits Input | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_requests_create_job_list_visits_input.md |
+| Create Trip List Input | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_requests_create_trip_list_input.md |
+| Flatten Account Internal Organization Unit Hierarchy Input | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_requests_flatten_account_iou_hierarchy_input.md |
+| Generate Visits from Trip List Input | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_requests_generate_visits_from_trip_list_input.md |
+| Get Assessment Entities Input | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_requests_get_assessment_entities_input.md |
+| Get Job List Input | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_requests_get_job_list_input.md |
+| Materialize Account Team Member Periods Input | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_requests_materialize_acct_team_member_periods_input.md |
+| Prepare Assessment Task Input | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_requests_prepare_assessment_task_input.md |
+| Propagate Promotion Channels Input | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_requests_propagate_promotion_channels_input.md |
+| Propagate Store Assortment Input | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_requests_propagate_store_assortment_input.md |
+| Reorganize Order Distribution Input | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_requests_reorganize_order_distribution_input.md |
+| Reorganize Visit Distribution Input | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_requests_reorganize_visit_distribution_input.md |
+| Save Assortment Product List Module Input | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_requests_save_assortment_prodt_list_mdl_input.md |
+| Save Assortment Product Record | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_requests_save_assortment_product_record.md |
+| Save Survey Answers Input | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_requests_save_survey_answers_input.md |
+| Survey Answer | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_requests_survey_answer.md |
+| Visit Planning Accounts Input | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_requests_visit_planning_accounts_input.md |
+| Visit Planning Available Users Input | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_requests_visit_planning_available_users_input.md |
+| Add Products to Survey | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_add_products_to_survey.md |
+| Create Assortment Product UI Config | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_create_assortment_prodt_ui_config.md |
+| Create Automatic Visit Planning Visits | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_create_automatic_visit_planning_visits.md |
+| Create Job List Visits | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_create_job_list_visits.md |
+| Create Trip List | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_create_trip_list.md |
+| Delete Assortment Product UI Config | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_delete_assortment_prodt_ui_config.md |
+| Deploy Mobility FieldSets | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_deploy_mobility_fieldsets.md |
+| Flatten Account Internal Organization Unit Hierarchy | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_flatten_account_iou_hierarchy.md |
+| Generate Visits from Trip List | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_generate_visits_from_trip_list.md |
+| Get Assessment Entities | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_get_assessment_entities.md |
+| Get Assortment Product UI Configs | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_get_assortment_prodt_ui_configs.md |
+| Get Assortment Product List | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_get_assortment_product_list.md |
+| Get Exception Counts | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_get_exception_counts.md |
+| Get Job List | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_get_job_list.md |
+| Get Mobility FieldSet Status | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_get_mobility_fieldset_status.md |
+| Get Product Internal Organization Unit List | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_get_product_iou_list.md |
+| Get Product Survey | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_get_product_survey.md |
+| Get Products | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_get_products.md |
+| Get Store Check | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_get_store_check.md |
+| Get Trip Lists | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_get_trip_lists.md |
+| Get Visit Planning Accounts | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_get_visit_planning_accounts.md |
+| Get Visit Planning Available Users | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_get_visit_planning_available_users.md |
+| Materialize Account Team Member Periods | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_materialize_acct_team_member_periods.md |
+| Prepare Assessment Task | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_prepare_assessment_task.md |
+| Propagate Promotion Channels | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_propagate_promotion_channels.md |
+| Propagate Store Assortment | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_propagate_store_assortment.md |
+| Reorganize Order Distribution | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_reorganize_order_distribution.md |
+| Reorganize Visit Distribution | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_reorganize_visit_distribution.md |
+| Save Assortment Product List Module | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_save_assortment_prodt_list_mdl.md |
+| Save Survey Answers | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_save_survey_answers.md |
+| Update Assortment Product UI Config | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_resources_update_assortment_prodt_ui_config.md |
+| Assessment Entities Output | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_assessment_entities_output.md |
+| Assessment Entity Record | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_assessment_entity_record.md |
+| Assortment Product UI Config List | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_assortment_prodt_ui_config_list_output.md |
+| Assortment Product UI Config | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_assortment_prodt_ui_config.md |
+| Assortment Product List Output | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_assortment_product_list_output.md |
+| Assortment Product List Record | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_assortment_product_list_record.md |
+| Datatable Column Config | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_datatable_column_config.md |
+| Exception Counts Output | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_exception_counts_output.md |
+| Flatten Account Internal Organization Unit Hierarchy Failed Record | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_flatten_account_iou_failed_record.md |
+| Flatten Account Internal Organization Unit Hierarchy | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_flatten_account_iou_hierarchy_output.md |
+| Generate Visits from Trip List | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_generate_visits_from_trip_list_output.md |
+| Get Products Output | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_get_products_output.md |
+| Indicator Output | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_indicator_output.md |
+| Job List | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_job_list_output.md |
+| Job | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_job.md |
+| Materialize Account Team Member Periods Result | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_materialize_acct_team_member_periods_output.md |
+| Mobility FieldSet Deploy Result | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_mobility_fieldset_deploy_result_output.md |
+| Mobility FieldSet Fields Not Accessible and Ignored Result | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_mobility_fieldset_fields_ignored_result.md |
+| Mobility FieldSet Object Update Result | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_mobility_fieldset_object_update_result.md |
+| Mobility FieldSet Status | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_mobility_fieldset_status_output.md |
+| Picklist Value Output | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_picklist_value_output.md |
+| Prepare Assessment Task Failed Record | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_prepare_asmt_task_failed_record.md |
+| Prepare Assessment Task | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_prepare_assessment_task_output.md |
+| Product Catalog Item Output | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_product_catalog_item_output.md |
+| Product Internal Organization Unit List | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_product_internal_organization_unit_list_output.md |
+| Product Internal Organization Unit | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_product_internal_organization_unit.md |
+| Product Output | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_product_output.md |
+| Product Survey Metadata Output | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_product_survey_metadata_output.md |
+| Product Survey Output | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_product_survey_output.md |
+| Propagate Promotion Channels | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_propagate_promotion_channels_output.md |
+| Propagate Store Assortment Failed Record | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_propagate_store_assortment_failed_record.md |
+| Propagate Store Assortment | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_propagate_store_assortment_output.md |
+| Reorganize Order Distribution Failed Record | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_reorg_order_dstr_failed_record.md |
+| Reorganize Visit Distribution Failed Record | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_reorg_visit_dstr_failed_record.md |
+| Reorganize Order Distribution | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_reorganize_order_distribution_output.md |
+| Reorganize Visit Distribution | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_reorganize_visit_distribution_output.md |
+| Response Status | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_response_status.md |
+| Retail Listing Module | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_retail_listing_module.md |
+| Save Error Output | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_save_error_output.md |
+| Save Survey Answers Output | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_save_survey_answers_output.md |
+| Store Check Metadata Output | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_store_check_metadata_output.md |
+| Store Check Output | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_store_check_output.md |
+| Task Definition Output | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_task_definition_output.md |
+| Trip List Collection | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_trip_list_collection_output.md |
+| Trip List Creation | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_trip_list_creation_output.md |
+| Trip List | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_trip_list.md |
+| Visit Planning Account Assignment Details | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_visit_planning_account_assignment_details.md |
+| Visit Planning Account Details | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_visit_planning_account_details.md |
+| Visit Planning Accounts | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_visit_planning_accounts_output.md |
+| Visit Planning Available User Details | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_visit_planning_available_user_details.md |
+| Visit Planning Available Users | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_visit_planning_available_users_output.md |
+| Visit Planning Create Visits | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/connect_responses_visit_planning_create_visits_output.md |
+| Consumer Goods Cloud Enhanced Platform Data Model | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/consumer-goods-cloud-enhanced-platform-data-model.md |
+| AccountAccountRelation | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_accountaccountrelation.md |
+| AccountFlattenedHierarchy | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_accountflattenedhierarchy.md |
+| AccountInternalOrgUnit | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_accountinternalorgunit.md |
+| AccountProductCategoryClsfn | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_accountproductcategoryclsfn.md |
+| AccountRole | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_accountrole.md |
+| AccountTeamMemberPeriod | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_accountteammemberperiod.md |
+| AccountVisitSchedulePlan | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_accountvisitscheduleplan.md |
+| AsmtTaskDefTemplateIndDef | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_asmttaskdeftemplateinddef.md |
+| AsmtTskDefAcct | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_asmttskdefacct.md |
+| AsmtTskDefActionableList | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_asmttskdefactionablelist.md |
+| AsmtTskDefProdt | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_asmttskdefprodt.md |
+| AsmtTskDefTmpl | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_asmttskdeftmpl.md |
+| AssessmentIndDefinedValue | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_assessmentinddefinedvalue.md |
+| AssessmentIndicatorDefinition | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_assessmentindicatordefinition.md |
+| AssessmentTask | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_assessmenttask.md |
+| AssessmentTaskContentDocument | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_assessmenttaskcontentdocument.md |
+| AssessmentTaskDefinition | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_assessmenttaskdefinition.md |
+| AssessmentTaskIndDefinition | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_assessmenttaskinddefinition.md |
+| Asset | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_asset.md |
+| Assortment | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_assortment.md |
+| AssortmentListingModule | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_assortmentlistingmodule.md |
+| AssortmentProdtListMdl | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_assortmentprodtlistmdl.md |
+| AssortmentProduct | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_assortmentproduct.md |
+| AssortmentSpec | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_assortmentspec.md |
+| ContentVersion | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_contentversion.md |
+| DigitalSignature | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_digitalsignature.md |
+| InStoreLocation | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_instorelocation.md |
+| InternalOrganizationUnit | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_internalorganizationunit.md |
+| InternalOrgUnitUser | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_internalorgunituser.md |
+| Location | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_location.md |
+| LocationAssortment | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_locationassortment.md |
+| LocationUserAssignment | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_locationuserassignment.md |
+| MerchandisingSection | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_merchandisingsection.md |
+| MobileDeepLink | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_mobiledeeplink.md |
+| ObjectTerritory2AssociationPeriod | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_objectterritory2associationperiod.md |
+| Order | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_order.md |
+| OrderItem | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_orderitem.md |
+| OrderItemSpec | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_orderitemspec.md |
+| OrderSpec | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_orderspec.md |
+| OrderSpecAssortment | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_orderspecassortment.md |
+| OrderSpecOrderItemSpec | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_orderspecorderitemspec.md |
+| PartyRoleRelation | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_partyrolerelation.md |
+| Presentation | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_presentation.md |
+| PresentationLinkedPage | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_presentationlinkedpage.md |
+| PresentationPage | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_presentationpage.md |
+| PresentationPartyAccess | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_presentationpartyaccess.md |
+| Product2 | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_product2.md |
+| ProductCatalogQual | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_productcatalogqual.md |
+| ProductInternalOrgUnit | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_productinternalorgunit.md |
+| ProductItem | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_productitem.md |
+| ProductItemTransaction | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_productitemtransaction.md |
+| ProductUnitOfMeasure | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_productunitofmeasure.md |
+| Promotion | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_promotion.md |
+| PromotionChannel | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_promotionchannel.md |
+| PromotionPresentation | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_promotionpresentation.md |
+| PromotionTactic | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_promotiontactic.md |
+| PromotionTacticProduct | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_promotiontacticproduct.md |
+| PromotionTacticSpec | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_promotiontacticspec.md |
+| RetailListingModule | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_retaillistingmodule.md |
+| RetailVisitKpi | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_retailvisitkpi.md |
+| Route | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_route.md |
+| RoutePoint | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_routepoint.md |
+| StoreAssortment | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_storeassortment.md |
+| TimeSheet | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_timesheet.md |
+| TimeSheetEntry | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_timesheetentry.md |
+| TimeSheetEntrySpec | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_timesheetentryspec.md |
+| TimeSheetSpec | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_timesheetspec.md |
+| Tour | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_tour.md |
+| TradeDgtSgnSpecSet | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_tradedgtsgnspecset.md |
+| TradeDgtSignatureSpec | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_tradedgtsignaturespec.md |
+| TradeInternalOrgUnit | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_tradeinternalorgunit.md |
+| TradePromotion | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_tradepromotion.md |
+| TradePromotionSpec | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_tradepromotionspec.md |
+| TradePromSpecTacticSpec | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_tradepromspectacticspec.md |
+| UserTerritory2AssociationPeriod | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_userterritory2associationperiod.md |
+| Visit | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_visit.md |
+| VisitSpec | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object_mapping_visitspec.md |
+| Object and Attribute Mapping for Base Data Model | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/object-attribute-mapping-base-data-model.md |
+| Order Capture Objects | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/order-objects.md |
+| Penny Perfect Pricing Objects | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/penny-perfect-pricing-objects.md |
+| Retail Execution Platform Connect APIs | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/retail-execution-connect-apis.md |
+| Account | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_account.md |
+| AccountAccountRelation | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_accountaccountrelation.md |
+| AccountFlattenedHierarchy | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_accountflattenedhierarchy.md |
+| AccountInternalOrgUnit | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_accountinternalorgunit.md |
+| AccountProductCategoryClsfn | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_accountproductcategoryclsfn.md |
+| AccountRole | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_accountrole.md |
+| AccountTeamMemberPeriod | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_accountteammemberperiod.md |
+| AccountVisitSchedulePlan | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_accountvisitscheduleplan.md |
+| ActionableList | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_actionablelist.md |
+| ActionableListMember | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_actionablelistmember.md |
+| AsmtTaskDefTemplateIndDef | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_asmttaskdeftemplateinddef.md |
+| AsmtTskDefAcct | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_asmttskdefacct.md |
+| AsmtTskDefActionableList | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_asmttskdefactionablelist.md |
+| AsmtTskDefProdt | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_asmttskdefprodt.md |
+| AsmtTskDefTmpl | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_asmttskdeftmpl.md |
+| AssessmentIndDefinedValue | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_assessmentinddefinedvalue.md |
+| AssessmentIndicatorDefinition | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_assessmentindicatordefinition.md |
+| AssessmentIndValue | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_assessmentindvalue.md |
+| AssessmentTask | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_assessmenttask.md |
+| AssessmentTaskContentDocument | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_assessmenttaskcontentdocument.md |
+| AssessmentTaskDefinition | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_assessmenttaskdefinition.md |
+| AssessmentTaskIndDefinition | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_assessmenttaskinddefinition.md |
+| AssessmentTaskOrder | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_assessmenttaskorder.md |
+| Asset | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_asset.md |
+| Assortment | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_assortment.md |
+| AssortmentListingModule | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_assortmentlistingmodule.md |
+| AssortmentProdtListMdl | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_assortmentprodtlistmdl.md |
+| AssortmentProduct | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_assortmentproduct.md |
+| AssortmentSpec | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_assortmentspec.md |
+| Contact | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_contact.md |
+| ContentDocument | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_contentdocument.md |
+| ContentDocumentLink | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_contentdocumentlink.md |
+| ContentVersion | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_contentversion.md |
+| DigitalSignature | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_digitalsignature.md |
+| Event | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_event.md |
+| InStoreLocation | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_instorelocation.md |
+| InternalOrganizationUnit | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_internalorganizationunit.md |
+| InternalOrgUnitUser | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_internalorgunituser.md |
+| Location | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_location.md |
+| LocationAssortment | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_locationassortment.md |
+| LocationUserAssignment | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_locationuserassignment.md |
+| MerchandisingSection | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_merchandisingsection.md |
+| MobileDeepLink | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_mobiledeeplink.md |
+| ObjectTerritory2Association | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_objectterritory2association.md |
+| ObjectTerritory2AssociationPeriod | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_objectterritory2associationperiod.md |
+| OperatingHours | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_operatinghours.md |
+| Order | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_order.md |
+| OrderItem | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_orderitem.md |
+| OrderItemSpec | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_orderitemspec.md |
+| OrderSpec | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_orderspec.md |
+| OrderSpecAssortment | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_orderspecassortment.md |
+| OrderSpecOrderItemSpec | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_orderspecorderitemspec.md |
+| PartyRoleRelation | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_partyrolerelation.md |
+| Presentation | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_presentation.md |
+| PresentationLinkedPage | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_presentationlinkedpage.md |
+| PresentationPage | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_presentationpage.md |
+| PresentationPartyAccess | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_presentationpartyaccess.md |
+| Product2 | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_product2.md |
+| ProductCatalog | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_productcatalog.md |
+| ProductCatalogQual | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_productcatalogqual.md |
+| ProductCategory | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_productcategory.md |
+| ProductCategoryProduct | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_productcategoryproduct.md |
+| ProductInternalOrgUnit | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_productinternalorgunit.md |
+| ProductItem | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_productitem.md |
+| ProductItemTransaction | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_productitemtransaction.md |
+| ProductUnitOfMeasure | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_productunitofmeasure.md |
+| Promotion | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_promotion.md |
+| PromotionChannel | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_promotionchannel.md |
+| PromotionPresentation | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_promotionpresentation.md |
+| PromotionTactic | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_promotiontactic.md |
+| PromotionTacticProduct | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_promotiontacticproduct.md |
+| PromotionTacticSpec | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_promotiontacticspec.md |
+| RetailListingModule | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_retaillistingmodule.md |
+| RetailStore | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_retailstore.md |
+| RetailVisitKpi | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_retailvisitkpi.md |
+| Route | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_route.md |
+| RoutePoint | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_routepoint.md |
+| StoreAssortment | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_storeassortment.md |
+| Task | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_task.md |
+| Territory2 | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_territory2.md |
+| TimeSheet | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_timesheet.md |
+| TimeSheetEntry | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_timesheetentry.md |
+| TimeSheetEntrySpec | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_timesheetentryspec.md |
+| TimeSheetSpec | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_timesheetspec.md |
+| TimeSlot | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_timeslot.md |
+| Tour | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_tour.md |
+| TradeDgtSgnSpecSet | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_tradedgtsgnspecset.md |
+| TradeDgtSignatureSpec | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_tradedgtsignaturespec.md |
+| TradeInternalOrgUnit | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_tradeinternalorgunit.md |
+| TradePromotion | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_tradepromotion.md |
+| TradePromotionSpec | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_tradepromotionspec.md |
+| TradePromSpecTacticSpec | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_tradepromspectacticspec.md |
+| UnitOfMeasure | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_unitofmeasure.md |
+| User | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_user.md |
+| UserTerritory2Association | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_userterritory2association.md |
+| UserTerritory2AssociationPeriod | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_userterritory2associationperiod.md |
+| Visit | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_visit.md |
+| VisitSpec | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/sforce_api_objects_visitspec.md |
+| Retail Execution Platform Standard Objects | https://developer.salesforce.com/docs/industries/retail-execution-platform/references/retail-execution-reference/standard-objects.md |

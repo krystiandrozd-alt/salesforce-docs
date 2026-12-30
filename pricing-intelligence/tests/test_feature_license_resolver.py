@@ -1,6 +1,7 @@
 """No fabricated SKU and no accidental inclusion claims from a pricing page."""
 import copy
 import importlib.util
+import itertools
 import json
 import unittest
 from pathlib import Path
@@ -88,6 +89,28 @@ class FeatureLicensingTests(unittest.TestCase):
                          "NOT_AVAILABLE_IN_HELD_EDITION_PER_PUBLIC_SOURCE")
         self.assertEqual(self._held("TMF APIs", "offer-comms-advanced", edition=growth, **contract),
                          "COMMERCIAL_PATH_INCLUDED_TECHNICAL_CHECK_REQUIRED")
+
+    def test_edition_filter_never_changes_the_answer_about_relevant_holdings(self):
+        """If any held offer appears on a path for the feature, the filter must not change decision_status."""
+        offers = [o["id"] for o in DATA["offers"]]
+        editions = [o["id"] for o in DATA["offers"] if o["type"] == "EDITION"]
+        levels = ("SELF_REPORTED", "CONTRACT_VERIFIED")
+        inventories = [((a, v),) for a in offers for v in levels]
+        inventories += [((a, v), (b, w)) for a, b in itertools.combinations(offers, 2) for v in levels for w in levels]
+        checked = 0
+        for feature in DATA["features"]:
+            relevant = {o for p in DATA["feature_entitlement_paths"] if p["feature_id"] == feature["id"]
+                        for o in (p["offer_id"], *p.get("eligible_offer_ids", []))}
+            for held in inventories:
+                if not relevant & {o for o, _ in held}:
+                    continue
+                inv = {"holdings": [{"offer_id": o, "verification": v, "evidence_ref": "private:test"} for o, v in held]}
+                expected = mod.resolve(DATA, feature["id"], inventory=inv)["results"][0]["decision_status"]
+                for edition in editions:
+                    actual = mod.resolve(DATA, feature["id"], edition=edition, inventory=inv)["results"][0]["decision_status"]
+                    self.assertEqual(actual, expected, (feature["id"], held, edition))
+                    checked += 1
+        self.assertGreater(checked, 1000)
 
     def test_edition_status_is_separate_from_customer_status(self):
         inv = {"holdings": [{"offer_id": "offer-comms-growth", "verification": "SELF_REPORTED"}]}

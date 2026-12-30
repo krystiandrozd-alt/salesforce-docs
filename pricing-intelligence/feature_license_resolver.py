@@ -153,7 +153,9 @@ def _status(all_paths, shown, holdings, inventory_supplied):
             return status
     absent = {p["offer_id"] for p in verified if p["relation"] == "NOT_AVAILABLE_IN_EDITION"}
     usable = {o for p in verified if p["relation"] == "AVAILABLE_AS_ADDON" for o in p.get("eligible_offer_ids", [])}
-    if absent & set(holdings) and not usable & set(holdings):
+    if usable & set(holdings):
+        return "PURCHASE_OPTION_NOT_CONFIRMED"
+    if absent & set(holdings):
         return "NOT_AVAILABLE_IN_HELD_EDITION_PER_PUBLIC_SOURCE"
     status = _edition_status(shown)
     if status == "INCLUDED_IN_EDITION_NOT_CUSTOMER_VERIFIED" and inventory_supplied:

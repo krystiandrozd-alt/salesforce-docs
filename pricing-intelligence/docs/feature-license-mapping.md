@@ -52,7 +52,7 @@ Paths return feature, offer, relation, eligibility, billing metadata, source URL
 | `SELF_REPORTED_ADDON_TECHNICAL_CHECK_REQUIRED` | The customer says they own the add-on; not confirmed by contract |
 | `NO_EVIDENCE_NOT_PROOF_OF_ABSENCE` | Nothing recorded either way |
 
-**Implemented:** 5 normalized features, 10 offers, 11 source-verified path records, 6 sources, 2 price conflicts, 0 verified orderable SKUs, 30 unit tests.
+**Implemented:** 5 normalized features, 10 offers, 11 source-verified path records, 6 sources, 2 price conflicts, 0 verified orderable SKUs, 31 unit tests.
 
 **Not implemented:** source crawler, exhaustive products and hub coverage, certifiable SKU/Order Form import, permission-set licenses or org inventory automation, TMF API volume limits, customer invoicing, full skill-to-feature mapping, MCP server, interactive UI, or production integration. `NO_EVIDENCE_NOT_PROOF_OF_ABSENCE` is not a license denial.
 

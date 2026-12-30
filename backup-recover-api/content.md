@@ -2,7 +2,7 @@
 
 Synthesis written independently from the source index below (not copied text).
 
-API reference documentation for the Own API, a REST API used by Salesforce administrators and developers to automate data backup management, restore lost or corrupted data, enforce data privacy workflows, monitor audit logs, and manage export jobs for Salesforce data protection.
+Backup & Recover Next API: get started, authorization, and Salesforce AI skills for Backup & Recover Next. *(Summary derived from the section and page titles in the index.)*
 
 Section breakdown:
 - **Backup & Recover Next API** — 3 pages
@@ -13,4 +13,4 @@ Section breakdown:
 
 ## Extraction notes
 
-Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 3-page link list.
+Built from the index file's section and page titles — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 3-page link list.

@@ -2,7 +2,7 @@
 
 Synthesis written independently from the source index below (not copied text).
 
-Developer tooling documentation for the Salesforce Platform, covering Salesforce Extensions for Visual Studio Code, the Agentforce Vibes developer guide and IDE for agentic development workflows, Salesforce CLI plugin development, and the Web Console browser-based IDE for in-org development.
+Salesforce CLI Command Reference, setup and plugin development, Salesforce DX Developer Guide, DevOps Center, Salesforce Extensions for VS Code, Agentforce Vibes guide and IDE, Metadata Visualizer and Web Console. *(Summary derived from the section and page titles in the index.)*
 
 Section breakdown:
 - **Salesforce Extensions for Visual Studio Code** — 58 pages
@@ -24,4 +24,4 @@ Section breakdown:
 
 ## Extraction notes
 
-Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 859-page link list.
+Built from the index file's section and page titles — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 859-page link list.

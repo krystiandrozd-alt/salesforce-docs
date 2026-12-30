@@ -4,7 +4,7 @@ Synthesis written independently from the two sources below (not copied text).
 
 ## What's in the aggregated doc index
 
-835 pages across 5 sections: the core **Lightning Web Components Developer Guide** (689 pages — by far the bulk: framework fundamentals, lifecycle, wire service, events, testing, deployment, etc.), **Security for Lightning Components** (73 pages — Lightning Web Security and the legacy Locker Service model), **SLDS Linter** (17), **SLDS Validator** (9), and **UI Test Automation Model / UTAM** (41).
+835 pages across 5 sections: the core **Lightning Web Components Developer Guide** (694 pages — by far the bulk: framework fundamentals, lifecycle, wire service, events, testing, deployment, etc.), **Security for Lightning Components** (73 pages — Lightning Web Security and the legacy Locker Service model), **SLDS Linter** (18), **SLDS Validator** (9), and **UI Test Automation Model / UTAM** (41).
 
 *Source: [`llms-lwc.txt`](https://developer.salesforce.com/docs/llms-lwc.txt) — official aggregated index (developer doc page), overview section.*
 

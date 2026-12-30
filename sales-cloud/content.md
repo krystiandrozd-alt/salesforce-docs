@@ -2,7 +2,7 @@
 
 Synthesis written independently from the source index below (not copied text).
 
-Developer documentation for Salesforce Sales Cloud, covering the Sales Engagement API for managing cadences and targets, the Enablement developer guide for automating sales programs and partner tracks in Lightning Experience and Experience Cloud sites, and the Spiff APIs for integrating incentive compensation management and commissions data.
+Channel Revenue Management (the largest part: rebates, partner data, stock rotation), Salesforce Maps Apex guide, Sales Engagement API, Enablement (sales programs and partner tracks) and Spiff APIs (incentive compensation). *(Summary derived from the section and page titles in the index.)*
 
 Section breakdown:
 - **Sales Engagement** — 6 pages
@@ -17,4 +17,4 @@ Section breakdown:
 
 ## Extraction notes
 
-Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 128-page link list.
+Built from the index file's section and page titles — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 128-page link list.

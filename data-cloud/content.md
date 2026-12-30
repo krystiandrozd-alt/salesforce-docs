@@ -2,7 +2,7 @@
 
 Synthesis written independently from the source index below (not copied text).
 
-Developer references for Data 360 (formerly Data Cloud): Connect REST, querying, ingestion and integration, data model objects and mappings, code extensions, engagement and interaction SDKs, Agent Memory (formerly Agent Context Engine), Clean Rooms, and Tableau semantic-layer APIs. Agentforce Coworker has its own [catalog area](../agentforce-coworker/).
+Developer references for Data 360 (formerly Data Cloud): Connect REST, querying, ingestion and integration, data model objects (the Data 360 DMO and Mapping Guide, the largest part), code extensions, engagement and interaction SDKs, Agent Memory (formerly Agent Context Engine), Clean Rooms, and Tableau semantic-layer APIs. Agentforce Coworker has its own [catalog area](../agentforce-coworker/).
 
 Section breakdown:
 - **Data 360 Connect REST API** — 13 pages

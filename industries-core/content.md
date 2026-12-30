@@ -2,7 +2,7 @@
 
 Synthesis written independently from the source index below (not copied text).
 
-API reference and developer guide for Salesforce Industries Core, covering the Consumer Goods Cloud Integration Service API for Trade Promotion Management (TPM) used by developers to run Consumer Goods Cloud in embedded system landscapes across multiple API versions.
+Consumer Goods Cloud: two developer guides (one for the base and enhanced model) covering objects, Apex customization, retail execution, visit planning and Trade Promotion Management (TPM), plus the Integration Service API. *(Summary derived from the section and page titles in the index.)*
 
 Section breakdown:
 - **Consumer Goods Cloud Integration Service API** — 1 pages
@@ -15,4 +15,4 @@ Section breakdown:
 
 ## Extraction notes
 
-Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 990-page link list.
+Built from the index file's section and page titles — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 990-page link list.

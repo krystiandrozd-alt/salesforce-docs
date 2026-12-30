@@ -2,7 +2,7 @@
 
 Synthesis written independently from the source index below (not copied text).
 
-Documentation for Salesforce Marketing Cloud developer tools and APIs, covering Marketing Cloud Next REST and Bulk APIs, Marketing Cloud Engagement REST and SOAP APIs with programmatic languages (AMPscript, Handlebars), the Einstein Content Selection API, the Engagement Mobile SDK, and the MCP Server for LLM-driven marketing automation.
+Marketing Cloud Engagement APIs and Programmatic Languages (REST, SOAP, server-side JavaScript; the largest part), AMPscript, Marketing Cloud Next and its Handlebars reference, Loyalty Management, Referral Marketing, Real-Time Offer Management, Einstein for Engagement, and MCP servers for Engagement and Account Engagement. *(Summary derived from the section and page titles in the index.)*
 
 Section breakdown:
 - **Marketing Cloud Next** — 72 pages
@@ -23,4 +23,4 @@ Section breakdown:
 
 ## Extraction notes
 
-Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 2200-page link list.
+Built from the index file's section and page titles — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 2200-page link list.

@@ -2,7 +2,7 @@
 
 Synthesis written independently from the source index below (not copied text).
 
-Developer documentation for Salesforce Industries REST APIs, covering CPQ, Enterprise Product Catalog (EPC), and Digital Commerce APIs for Communications, Media, and Energy (CME); Financial Services Cloud integration APIs; Healthcare FHIR R4 APIs; and other industry-vertical integration points for building custom solutions on Salesforce industry clouds.
+Industries Common Resources (shared objects, APIs and services; the largest part), Communications, Media, Energy and Utilities (CME) core guide and managed-package APIs (Digital Commerce, Industries CPQ), Media, Energy and Utilities, Public Sector, Education, Nonprofit, Grantmaking and Net Zero clouds, Advanced Orders for Telesales, Enterprise Sales Management. Financial Services and Insurance, Health, and Automotive and Manufacturing have their own areas. *(Summary derived from the section and page titles in the index.)*
 
 Section breakdown:
 - **Communications, Media, Energy and Utilities APIs (Managed Package)** — 435 pages
@@ -27,4 +27,4 @@ Section breakdown:
 
 ## Extraction notes
 
-Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 3860-page link list.
+Built from the index file's section and page titles — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 3860-page link list.

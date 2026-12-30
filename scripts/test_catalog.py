@@ -66,6 +66,24 @@ class CatalogTests(unittest.TestCase):
             path.write_text(active("current") + active("historical") + archive("historical"), encoding="utf-8")
             self.assertEqual(check_catalog.main(), 1)
 
+    def test_warns_when_description_omits_largest_section(self):
+        (self.root / "current" / "index.md").write_text(
+            f"# Index\n\n## Small API (1 pages)\n\n| One | {HOST}/docs/1.md |\n\n"
+            f"## Salesforce Big Topic Developer Guide (2 pages)\n\n| Two | {HOST}/docs/2.md |\n| Three | {HOST}/docs/3.md |\n",
+            encoding="utf-8")
+        cpath = self.root / "current" / "content.md"
+        cpath.write_text(content("Current").replace(": 1 pages", ": 3 pages"), encoding="utf-8")
+        with patch.object(check_catalog, "ROOT", self.root):
+            with contextlib.redirect_stdout(io.StringIO()) as out:
+                self.assertEqual(check_catalog.main(), 0)
+            self.assertEqual(out.getvalue().count("does not name the largest section"), 2)
+            path = self.root / LIST_NAME
+            path.write_text(path.read_text(encoding="utf-8").replace("specific developer tasks", "Big Topic tasks"), encoding="utf-8")
+            cpath.write_text(cpath.read_text(encoding="utf-8").replace("documentation area", "Big Topic area"), encoding="utf-8")
+            with contextlib.redirect_stdout(io.StringIO()) as out:
+                self.assertEqual(check_catalog.main(), 0)
+            self.assertIn("0 warnings", out.getvalue())
+
     def test_search_does_not_return_archive_without_opt_in_or_match_host_only(self):
         with patch.object(find, "ROOT", self.root):
             self.assertEqual([x[0] for x in find.search(["page"])], ["current"])

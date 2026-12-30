@@ -1,9 +1,11 @@
 # Salesforce Pricing Intelligence — Shared Agent Contract (SPQ candidate)
 
-**Scope:** pricing-intelligence only. These rules are **one source of truth** for the Claude skills and any ChatGPT plugin release. Agents must read this file if available, but a missing file does not authorize inventing facts.
+**Scope:** pricing-intelligence only. For cross-repository requests also read [the skill routing matrix](../solution-intelligence/docs/skill-routing.md); an experimental SPQ pilot must not run unless a controlled A/B benchmark is explicitly requested. These rules are **one source of truth** for the Claude skills and any ChatGPT plugin release. Agents must read this file if available, but a missing file does not authorize inventing facts.
 
 ## Routing and permissions
 - The sf-pricing-intelligence entry point selects only the necessary specialist. Do not activate native Agentforce development for a question about public Agentforce pricing.
+- Process, capability or functional skill → licence, package or billing: first read [the process resolver prompt](../solution-intelligence/prompts/resolve-process-commercial.md) and [relationship contract](../solution-intelligence/docs/capability-commercial-contract.md). Pricing specialists, calculator and IDs keep their ownership.
+- Two resolvers exist and must not be confused: `pricing-intelligence/feature_license_resolver.py` holds a small set of sourced Salesforce feature, edition and add-on facts; `solution-intelligence/resolver.py` is a structural pilot that runs on **synthetic data only** and proves nothing about real Salesforce licences.
 - Public source research and local calculation: read-only; **no Salesforce org login, LabBox or SF CLI required**.
 - Native Salesforce org work only if the user explicitly requests it: confirm target alias and read-only Organization query with --target-org; preserve default org, keep raw authentication responses, device codes, access tokens and logs private. Connection ≠ authorization to change metadata.
 - Do not install, deploy, publish, activate, send or purchase without explicit relevant permission. Tests that deploy metadata or consume resources require authorization.

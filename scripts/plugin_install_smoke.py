@@ -295,6 +295,21 @@ def codex_state(env, work, expected_version):
     return installed, transport
 
 
+def trust_test_folder(env, work):
+    """Accept folder trust for the empty test project, in the disposable profile only.
+
+    `claude mcp list` does not contact any server in a folder that is not trusted, and
+    trust is normally given in an interactive dialog.
+    """
+    state = Path(env["CLAUDE_CONFIG_DIR"]) / ".claude.json"
+    require(state.resolve().is_relative_to(Path(env["HOME"])), "refusing to edit a real Claude profile")
+    data = read_json(state) if state.is_file() else {}
+    # Windows: the project key may use either path separator.
+    for key in {str(work), work.as_posix()}:
+        data.setdefault("projects", {}).setdefault(key, {})["hasTrustDialogAccepted"] = True
+    state.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
+
+
 def claude_state(env, work):
     data = json.loads(command(["claude", "plugin", "list", "--json"], env, work))
     if isinstance(data, dict):
@@ -329,6 +344,7 @@ def test_host(host, base):
     else:
         command([host, "plugin", "marketplace", "add", REMOTE], env, work)
         command([host, "plugin", "install", PLUGIN, "--scope", "user"], env, work)
+        trust_test_folder(env, work)
         installed, config = claude_state(env, work)
     require(installed.is_relative_to(Path(env["HOME"])), "install escaped the test profile")
     check_cache(installed, market, False)

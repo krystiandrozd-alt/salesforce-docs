@@ -1,6 +1,7 @@
 """No fabricated SKU and no accidental inclusion claims from a pricing page."""
 import copy
 import importlib.util
+import itertools
 import json
 import unittest
 from pathlib import Path
@@ -78,6 +79,96 @@ class FeatureLicensingTests(unittest.TestCase):
         self.assertEqual(self._held("B2B EPC", "offer-comms-b2b-bss"), "SELF_REPORTED_ADDON_TECHNICAL_CHECK_REQUIRED")
         self.assertEqual(self._held("B2B EPC", "offer-comms-b2b-bss", verification="CONTRACT_VERIFIED"),
                          "ADDON_PURCHASE_CONFIRMED_TECHNICAL_CHECK_REQUIRED")
+
+    def test_edition_filter_does_not_hide_holdings(self):
+        growth, advanced = "Communications Cloud Growth", "Communications Cloud Advanced"
+        contract = {"verification": "CONTRACT_VERIFIED"}
+        self.assertEqual(self._held("B2B EPC", "offer-comms-b2b-bss", edition=growth, **contract),
+                         "ADDON_PURCHASE_CONFIRMED_TECHNICAL_CHECK_REQUIRED")
+        self.assertEqual(self._held("B2B EPC", "offer-comms-growth", edition=advanced, **contract),
+                         "NOT_AVAILABLE_IN_HELD_EDITION_PER_PUBLIC_SOURCE")
+        self.assertEqual(self._held("TMF APIs", "offer-comms-advanced", edition=growth, **contract),
+                         "COMMERCIAL_PATH_INCLUDED_TECHNICAL_CHECK_REQUIRED")
+
+    def test_edition_filter_never_changes_the_answer_about_relevant_holdings(self):
+        """If any held offer appears on a path for the feature, the filter must not change decision_status."""
+        offers = [o["id"] for o in DATA["offers"]]
+        editions = [o["id"] for o in DATA["offers"] if o["type"] == "EDITION"]
+        levels = ("SELF_REPORTED", "CONTRACT_VERIFIED")
+        inventories = [((a, v),) for a in offers for v in levels]
+        inventories += [((a, v), (b, w)) for a, b in itertools.combinations(offers, 2) for v in levels for w in levels]
+        checked = 0
+        for feature in DATA["features"]:
+            relevant = {o for p in DATA["feature_entitlement_paths"] if p["feature_id"] == feature["id"]
+                        for o in (p["offer_id"], *p.get("eligible_offer_ids", []))}
+            for held in inventories:
+                if not relevant & {o for o, _ in held}:
+                    continue
+                inv = {"holdings": [{"offer_id": o, "verification": v, "evidence_ref": "private:test"} for o, v in held]}
+                expected = mod.resolve(DATA, feature["id"], inventory=inv)["results"][0]["decision_status"]
+                for edition in editions:
+                    actual = mod.resolve(DATA, feature["id"], edition=edition, inventory=inv)["results"][0]["decision_status"]
+                    self.assertEqual(actual, expected, (feature["id"], held, edition))
+                    checked += 1
+        self.assertGreater(checked, 1000)
+
+    def test_edition_filter_is_ignored_for_holdings_with_conflicted_or_unverified_paths(self):
+        editions = [o["id"] for o in DATA["offers"] if o["type"] == "EDITION"]
+        for index, original in enumerate(DATA["feature_entitlement_paths"]):
+            feature = original["feature_id"]
+            relevant = {o for p in DATA["feature_entitlement_paths"] if p["feature_id"] == feature
+                        for o in (p["offer_id"], *p.get("eligible_offer_ids", []))}
+            for verification in ("CONFLICTED", "UNVERIFIED"):
+                d = copy.deepcopy(DATA)
+                d["feature_entitlement_paths"][index]["verification"] = verification
+                for offer in sorted(relevant):
+                    inv = {"holdings": [{"offer_id": offer, "verification": "CONTRACT_VERIFIED", "evidence_ref": "private:test"}]}
+                    answers = {mod.resolve(d, feature, edition=e, inventory=inv)["results"][0]["decision_status"]
+                               for e in [None, *editions]}
+                    self.assertEqual(len(answers), 1, (original["id"], verification, offer, answers))
+
+    def test_conflict_counts_only_when_it_concerns_the_holding(self):
+        d = copy.deepcopy(DATA)
+        for path in d["feature_entitlement_paths"]:
+            if path["id"] in ("path-web-services-api-addon", "path-b2b-catalog-bss-addon"):
+                path["verification"] = "CONFLICTED"
+        def held(feature, offer):
+            inv = {"holdings": [{"offer_id": offer, "verification": "CONTRACT_VERIFIED", "evidence_ref": "private:test"}]}
+            return mod.resolve(d, feature, inventory=inv)["results"][0]["decision_status"]
+        both = {"holdings": [{"offer_id": o, "verification": v, "evidence_ref": "private:test"} for o, v in
+                             (("offer-enterprise", "CONTRACT_VERIFIED"), ("offer-professional", "SELF_REPORTED"))]}
+        self.assertEqual(mod.resolve(d, "Web Services API", inventory=both)["results"][0]["decision_status"],
+                         "COMMERCIAL_PATH_INCLUDED_TECHNICAL_CHECK_REQUIRED")
+        self.assertEqual(held("Web Services API", "addon-web-services-api"), "CONFLICTED")
+        disputed = copy.deepcopy(DATA)
+        same = next(p for p in disputed["feature_entitlement_paths"] if p["id"] == "path-web-services-enterprise")
+        disputed["feature_entitlement_paths"].append({**same, "id": "path-disputed", "verification": "CONFLICTED"})
+        self.assertEqual(mod.resolve(disputed, "Web Services API", inventory=both)["results"][0]["decision_status"], "CONFLICTED")
+        self.assertEqual(held("Web Services API", "offer-enterprise"), "COMMERCIAL_PATH_INCLUDED_TECHNICAL_CHECK_REQUIRED")
+        self.assertEqual(held("Web Services API", "offer-professional"), "CONFLICTED")
+        self.assertEqual(held("B2B EPC", "offer-comms-advanced"), "CONFLICTED")
+        self.assertEqual(mod.resolve(d, "Web Services API")["results"][0]["decision_status"], "CONFLICTED")
+
+    def test_edition_status_is_separate_from_customer_status(self):
+        inv = {"holdings": [{"offer_id": "offer-comms-growth", "verification": "SELF_REPORTED"}]}
+        item = mod.resolve(DATA, "Industries CPQ", edition="Communications Cloud Advanced", inventory=inv)["results"][0]
+        self.assertEqual(item["edition_status"], "INCLUDED_IN_EDITION_NOT_CUSTOMER_VERIFIED")
+        self.assertEqual(item["decision_status"], "NOT_AVAILABLE_IN_HELD_EDITION_PER_PUBLIC_SOURCE")
+        self.assertEqual(item["held_path_ids"], ["path-industries-cpq-growth-absent"])
+        self.assertIsNone(mod.resolve(DATA, "Industries CPQ")["results"][0]["edition_status"])
+
+    def test_contract_addon_outranks_self_reported_edition(self):
+        inv = {"holdings": [{"offer_id": "offer-enterprise", "verification": "SELF_REPORTED"},
+                            {"offer_id": "addon-web-services-api", "verification": "CONTRACT_VERIFIED", "evidence_ref": "private:test"}]}
+        item = mod.resolve(DATA, "Web Services API", inventory=inv)["results"][0]
+        self.assertEqual(item["decision_status"], "ADDON_PURCHASE_CONFIRMED_TECHNICAL_CHECK_REQUIRED")
+
+    def test_exported_edges_keep_eligibility_conditions_and_section(self):
+        edges = {e["id"]: e for e in mod.export_graph(DATA)["edges"]}
+        for path in DATA["feature_entitlement_paths"]:
+            edge = edges[path["id"]]
+            self.assertEqual((edge["source_section"], edge["eligible_offer_ids"], edge["conditions"]),
+                             (path["source_section"], path.get("eligible_offer_ids", []), path.get("conditions", [])))
 
     def test_absence_needs_verified_evidence_and_cannot_contradict_inclusion(self):
         d = copy.deepcopy(DATA)

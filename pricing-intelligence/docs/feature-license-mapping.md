@@ -43,6 +43,8 @@ Pass `--inventory /private/path/customer-inventory.json`. A `CONTRACT_VERIFIED` 
 
 Paths return feature, offer, relation, eligibility, billing metadata, source URL + source section, verification, conditions, `sku_code: null`, `sku_status: UNVERIFIED`. Decision status separates edition availability from actual customer-held rights and technical configuration.
 
+`decision_status` describes the customer: holdings are checked against every path, even those the edition filter hides, and contract evidence outranks self-reported holdings. `edition_status` describes only the edition asked about. `held_path_ids` lists the paths that involve held offers.
+
 | Decision status | Meaning |
 |---|---|
 | `NOT_AVAILABLE_IN_EDITION_PER_PUBLIC_SOURCE` | The edition asked about does not offer the feature |
@@ -50,7 +52,7 @@ Paths return feature, offer, relation, eligibility, billing metadata, source URL
 | `SELF_REPORTED_ADDON_TECHNICAL_CHECK_REQUIRED` | The customer says they own the add-on; not confirmed by contract |
 | `NO_EVIDENCE_NOT_PROOF_OF_ABSENCE` | Nothing recorded either way |
 
-**Implemented:** 5 normalized features, 10 offers, 11 source-verified path records, 6 sources, 2 price conflicts, 0 verified orderable SKUs, 26 unit tests.
+**Implemented:** 5 normalized features, 10 offers, 11 source-verified path records, 6 sources, 2 price conflicts, 0 verified orderable SKUs, 33 unit tests.
 
 **Not implemented:** source crawler, exhaustive products and hub coverage, certifiable SKU/Order Form import, permission-set licenses or org inventory automation, TMF API volume limits, customer invoicing, full skill-to-feature mapping, MCP server, interactive UI, or production integration. `NO_EVIDENCE_NOT_PROOF_OF_ABSENCE` is not a license denial.
 

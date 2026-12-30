@@ -1,5 +1,6 @@
 """Offline tests for source-versioned Flex Credit estimates; no Salesforce API access."""
 import json
+import re
 import sys
 import unittest
 from pathlib import Path
@@ -98,6 +99,23 @@ class CreditCalculatorTests(unittest.TestCase):
     def test_allowance_requires_provenance(self):
         with self.assertRaisesRegex(ValueError, "allowance_source"):
             estimate("agentforce-standard-action", 100, included_credits="1000")
+
+    def test_allowance_source_must_be_a_nonblank_string(self):
+        for source in (True, ["x"], "", "  "):
+            with self.assertRaisesRegex(ValueError, "allowance_source"):
+                estimate("agentforce-standard-action", 100, included_credits="1000", allowance_source=source)
+
+    def test_schema_requires_a_source_exactly_when_the_calculator_does(self):
+        schema = json.loads((ROOT / "schema" / "scenario.schema.json").read_text(encoding="utf-8"))
+        integer, text = schema["allOf"][0]["if"]["properties"]["included_credits"]["anyOf"]
+        for value in (0, 1, 1000, "0", "0.00", "0.5", "10", "1000"):
+            needed = value >= integer["minimum"] if isinstance(value, int) else re.search(text["pattern"], value) is not None
+            try:
+                estimate("agentforce-standard-action", 100, included_credits=value)
+                rejected = False
+            except ValueError:
+                rejected = True
+            self.assertEqual(needed, rejected, value)
 
     def test_allowance_subtraction(self):
         x = estimate("agentforce-standard-action", 5000, included_credits="20000",

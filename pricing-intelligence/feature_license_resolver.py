@@ -3,6 +3,7 @@
 import argparse
 import json
 import re
+from functools import lru_cache
 from pathlib import Path
 
 DEFAULT_DATA = Path(__file__).resolve().parent / "data" / "feature-entitlements-2026-12-30.json"
@@ -31,13 +32,18 @@ def _unique(items, label):
     return {row["id"]: row for row in items}
 
 
+@lru_cache(maxsize=None)
+def _seed_ids(seed):
+    """Record IDs in a committed seed file; cached because every query validates its references."""
+    return frozenset(re.findall(r"(?m)^\s*- id: ([\w.-]+)\s*$", seed.read_text(encoding="utf-8"))) if seed.is_file() else frozenset()
+
+
 def _seed_ref_exists(ref):
     """True if "pricing-intelligence/data/<file>.yaml#<id>" names a record in a committed seed file."""
     match = SEED_REF.fullmatch(str(ref))
     if not match:
         return False
-    seed = DEFAULT_DATA.parent / match[1]
-    return seed.is_file() and re.search(r"(?m)^\s*- id: " + re.escape(match[2]) + r"\s*$", seed.read_text(encoding="utf-8")) is not None
+    return match[2] in _seed_ids(DEFAULT_DATA.parent / match[1])
 
 
 def validate(graph):
@@ -122,37 +128,54 @@ def _inventory_holdings(inventory, offers):
     return holdings
 
 
-def _status(paths, holdings, inventory_supplied):
-    verified = [p for p in paths if p["verification"] == "SOURCE_VERIFIED"]
+def _edition_status(paths):
+    """What public sources say about these paths, ignoring customer holdings."""
     if any(p["verification"] == "CONFLICTED" for p in paths):
         return "CONFLICTED"
-    for p in verified:
-        if p["relation"] == "INCLUDED_IN_EDITION" and holdings.get(p["offer_id"], {}).get("verification") == "CONTRACT_VERIFIED":
-            return "COMMERCIAL_PATH_INCLUDED_TECHNICAL_CHECK_REQUIRED"
-    for p in verified:
-        if p["relation"] == "INCLUDED_IN_EDITION" and p["offer_id"] in holdings:
-            return "SELF_REPORTED_HOLDING_TECHNICAL_CHECK_REQUIRED"
-    for p in verified:
-        if p["relation"] == "AVAILABLE_AS_ADDON" and holdings.get(p["offer_id"], {}).get("verification") == "CONTRACT_VERIFIED":
-            return "ADDON_PURCHASE_CONFIRMED_TECHNICAL_CHECK_REQUIRED"
-    for p in verified:
-        if p["relation"] == "AVAILABLE_AS_ADDON" and p["offer_id"] in holdings:
-            return "SELF_REPORTED_ADDON_TECHNICAL_CHECK_REQUIRED"
+    verified = [p for p in paths if p["verification"] == "SOURCE_VERIFIED"]
+    relations = {p["relation"] for p in verified}
+    if "INCLUDED_IN_EDITION" in relations:
+        return "INCLUDED_IN_EDITION_NOT_CUSTOMER_VERIFIED"
+    if "AVAILABLE_AS_ADDON" in relations:
+        return "PURCHASE_OPTION_NOT_CONFIRMED"
+    if relations == {"NOT_AVAILABLE_IN_EDITION"} and len(verified) == len(paths):
+        return "NOT_AVAILABLE_IN_EDITION_PER_PUBLIC_SOURCE"
+    return "NO_EVIDENCE_NOT_PROOF_OF_ABSENCE"
+
+
+def _status(all_paths, shown, holdings, inventory_supplied):
+    """Customer status. Holdings are checked against every path, not only those the edition filter shows."""
+    relevant = [p for p in all_paths if {p["offer_id"], *p.get("eligible_offer_ids", [])} & set(holdings)]
+    conflicted = [p for p in relevant if p["verification"] == "CONFLICTED"]
+    disputed_offers = {p["offer_id"] for p in conflicted}
+    verified = [p for p in all_paths if p["verification"] == "SOURCE_VERIFIED"]
+    # Contract evidence always outranks a self-reported holding.
+    for level, relation, status in (
+        ("CONTRACT_VERIFIED", "INCLUDED_IN_EDITION", "COMMERCIAL_PATH_INCLUDED_TECHNICAL_CHECK_REQUIRED"),
+        ("CONTRACT_VERIFIED", "AVAILABLE_AS_ADDON", "ADDON_PURCHASE_CONFIRMED_TECHNICAL_CHECK_REQUIRED"),
+        ("SELF_REPORTED", "INCLUDED_IN_EDITION", "SELF_REPORTED_HOLDING_TECHNICAL_CHECK_REQUIRED"),
+        ("SELF_REPORTED", "AVAILABLE_AS_ADDON", "SELF_REPORTED_ADDON_TECHNICAL_CHECK_REQUIRED"),
+    ):
+        if any(p["relation"] == relation and holdings.get(p["offer_id"], {}).get("verification") == level
+               and p["offer_id"] not in disputed_offers for p in verified):
+            return status
+    # A conflict elsewhere must not cancel an undisputed holding, so it is checked only now.
+    if conflicted:
+        return "CONFLICTED"
     absent = {p["offer_id"] for p in verified if p["relation"] == "NOT_AVAILABLE_IN_EDITION"}
     usable = {o for p in verified if p["relation"] == "AVAILABLE_AS_ADDON" for o in p.get("eligible_offer_ids", [])}
-    if absent & set(holdings) and not usable & set(holdings):
+    if usable & set(holdings):
+        return "PURCHASE_OPTION_NOT_CONFIRMED"
+    if absent & set(holdings):
         return "NOT_AVAILABLE_IN_HELD_EDITION_PER_PUBLIC_SOURCE"
-    if absent and len(absent) == len({p["offer_id"] for p in paths}):
-        return "NOT_AVAILABLE_IN_EDITION_PER_PUBLIC_SOURCE"
-    if verified and inventory_supplied:
-        if any(p["relation"] == "AVAILABLE_AS_ADDON" for p in verified):
+    if relevant:
+        shown = all_paths  # the edition filter must not change an answer about held offers
+    status = _edition_status(shown)
+    if status == "INCLUDED_IN_EDITION_NOT_CUSTOMER_VERIFIED" and inventory_supplied:
+        if any(p["relation"] == "AVAILABLE_AS_ADDON" and p["verification"] == "SOURCE_VERIFIED" for p in shown):
             return "PURCHASE_OPTION_NOT_CONFIRMED"
         return "CUSTOMER_ENTITLEMENT_UNKNOWN"
-    if any(p["relation"] == "INCLUDED_IN_EDITION" for p in verified):
-        return "INCLUDED_IN_EDITION_NOT_CUSTOMER_VERIFIED"
-    if any(p["relation"] == "AVAILABLE_AS_ADDON" for p in verified):
-        return "PURCHASE_OPTION_NOT_CONFIRMED"
-    return "NO_EVIDENCE_NOT_PROOF_OF_ABSENCE"
+    return status
 
 
 def resolve(graph, feature, product=None, edition=None, inventory=None):
@@ -165,11 +188,9 @@ def resolve(graph, feature, product=None, edition=None, inventory=None):
     results = []
     for item in found:
         paths = []
-        for p in graph["feature_entitlement_paths"]:
-            if p["feature_id"] != item["id"]:
-                continue
-            if edition_id and edition_id not in [p["offer_id"], *p.get("eligible_offer_ids", [])]:
-                continue
+        all_paths = [p for p in graph["feature_entitlement_paths"] if p["feature_id"] == item["id"]]
+        shown = [p for p in all_paths if not edition_id or edition_id in [p["offer_id"], *p.get("eligible_offer_ids", [])]]
+        for p in shown:
             offer = offers[p["offer_id"]]
             source = sources[p["source_id"]]
             paths.append({
@@ -185,7 +206,9 @@ def resolve(graph, feature, product=None, edition=None, inventory=None):
             "feature_id": item["id"], "feature": item["name"], "product": item["product"],
             "aliases": item["aliases"], "capabilities": item.get("capabilities", []),
             "skills": item.get("skills", []), "technical_license_status": item["technical_license_status"],
-            "decision_status": _status(paths, holdings, inventory is not None), "paths": paths
+            "decision_status": _status(all_paths, shown, holdings, inventory is not None),
+            "edition_status": _edition_status(shown) if edition_id else None,
+            "held_path_ids": [p["id"] for p in all_paths if p["offer_id"] in holdings], "paths": paths
         })
     return {
         "schema_version": graph["schema_version"], "as_of": graph["as_of"],
@@ -203,7 +226,8 @@ def export_graph(graph):
     nodes += [{"id": s["id"], "type": "SOURCE", "label": s["url"]} for s in sources.values()]
     edges = []
     for p in graph["feature_entitlement_paths"]:
-        edges.append({"id": p["id"], "from": p["feature_id"], "to": p["offer_id"], "type": p["relation"], "verification": p["verification"], "source_id": p["source_id"]})
+        edges.append({"id": p["id"], "from": p["feature_id"], "to": p["offer_id"], "type": p["relation"], "verification": p["verification"], "source_id": p["source_id"],
+                      "source_section": p["source_section"], "eligible_offer_ids": p.get("eligible_offer_ids", []), "conditions": p.get("conditions", [])})
     return {"as_of": graph["as_of"], "nodes": nodes, "edges": edges,
             "counts": {"features": len(features), "offers": len(offers), "edges": len(edges), "verified_orderable_skus": len(graph["sku_records"])}}
 

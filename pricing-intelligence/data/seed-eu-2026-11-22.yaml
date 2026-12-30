@@ -29,6 +29,10 @@ sources:
     url: https://www.salesforce.com/eu/communications/pricing/
     observed_at: "2026-12-30"
     type: OFFICIAL_INDUSTRY_PRICING
+  - id: sf-comms-global-2026-12-31
+    url: https://www.salesforce.com/communications/pricing/
+    observed_at: "2026-12-31"
+    type: OFFICIAL_INDUSTRY_PRICING
   - id: sf-agentforce
     url: https://www.salesforce.com/eu/agentforce/pricing/
     observed_at: "2026-11-22"
@@ -245,10 +249,11 @@ price_observations:
     unit: USER
     unit_quantity: 1
     display_period: MONTH
-    billing_cadence: UNKNOWN
+    billing_cadence: ANNUAL
+    billing_source_id: sf-comms-global-2026-12-31  # edition card: EUR 825, billed annually
     qualifier: PUBLIC_LIST_PRICE
     source_id: sf-comms-2026-12-30
-    source_section: "Compare editions: Communications Cloud Sales & Service Max (comparison table only; billing cadence not stated there)"
+    source_section: "Compare editions: Communications Cloud Sales & Service Max"
     verification: SOURCE_VERIFIED
     status: CURRENT
   - id: price-comms-b2b-bss-eur
@@ -282,7 +287,8 @@ price_observations:
     unit: CONVERSATION
     unit_quantity: 1
     display_period: USAGE
-    billing_cadence: PRE_PURCHASE
+    billing_cadence: UNKNOWN
+    buying_model: PRE_PURCHASE
     qualifier: PUBLIC_LIST_PRICE
     source_id: sf-agentforce
     source_section: Conversations

@@ -32,8 +32,12 @@ class PluginTest(unittest.TestCase):
             self.assertEqual([p["name"] for p in load(path)["plugins"]], [self.codex["name"]], path)
 
     def test_both_start_the_same_server_file(self) -> None:
-        claude = self.claude["mcpServers"]["salesforce-docs"]["args"][0]
-        codex = load(self.codex["mcpServers"])["mcpServers"]["salesforce-docs"]["args"][0]
+        claude_server = self.claude["mcpServers"]["salesforce-docs"]
+        codex_server = load(self.codex["mcpServers"])["mcpServers"]["salesforce-docs"]
+        for server in (claude_server, codex_server):
+            # A TRANSPORT=http left in the user's environment would otherwise start an HTTP server.
+            self.assertEqual(server["env"], {"TRANSPORT": "stdio"})
+        claude, codex = claude_server["args"][0], codex_server["args"][0]
         self.assertEqual(claude.replace("${CLAUDE_PLUGIN_ROOT}/", "./"), codex)
         self.assertTrue((ROOT / codex).is_file())
 

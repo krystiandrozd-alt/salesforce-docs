@@ -8,7 +8,8 @@
   "mcpServers": {
     "salesforce-docs": {
       "command": "node",
-      "args": ["${CLAUDE_PLUGIN_ROOT}/mcp/bundle/server.mjs"]
+      "args": ["${CLAUDE_PLUGIN_ROOT}/mcp/bundle/server.mjs"],
+      "env": { "TRANSPORT": "stdio" }
     }
   }
 }

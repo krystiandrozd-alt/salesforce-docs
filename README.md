@@ -22,6 +22,7 @@ Hand-written entry pages that bring together several catalog areas for one job. 
 |---|---|
 | [Communications Cloud — Telco Entry Page](views/communications.md) | Telco engagements: managed-package vs core track, CME APIs, TM Forum API availability, Revenue Management, Agentforce/MCP |
 | [Agent Script and Agentforce DX](views/agent-script.md) | Agent authoring, control flow, action contracts, metadata versions, testing and deployment references |
+| [Revenue Management](views/revenue-management.md) | Revenue Management capabilities (catalog, pricing, configurator, transactions, orchestration, usage, billing) by kind of reference: objects, APIs, actions, metadata, Apex; plus the other Revenue Cloud guides |
 
 ## MCP server
 

@@ -2,7 +2,7 @@
 
 Source: [llms-salesforcedx.txt](https://developer.salesforce.com/docs/llms-salesforcedx.txt).
 
-Full link list extracted programmatically from the live source file (857 page links across 12 sections). Last refreshed 2026-11-06 by `scripts/refresh_from_llms.py`.
+Full link list extracted programmatically from the live source file (859 page links across 12 sections). Last refreshed 2026-12-30 by `scripts/refresh_from_llms.py`.
 
 ## Salesforce Extensions for Visual Studio Code (58 pages)
 
@@ -67,7 +67,7 @@ Full link list extracted programmatically from the live source file (857 page li
 | Command Palette | https://developer.salesforce.com/docs/platform/sfvscode-extensions/guide/vscode-commands.md |
 | Salesforce Extensions for Visual Studio Code | https://developer.salesforce.com/docs/platform/sfvscode-extensions/guide/vscode-overview.md |
 
-## Agentforce Vibes Developer Guide (49 pages)
+## Agentforce Vibes Developer Guide (51 pages)
 
 | Page | URL |
 |---|---|
@@ -78,10 +78,12 @@ Full link list extracted programmatically from the live source file (857 page li
 | Usage Metrics | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-admin-usage-metrics.md |
 | Build an Agent | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-agentdev-overview.md |
 | Understand Agentic Development | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-agentic-dev.md |
-| Org Policies (Developer Preview) | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-ai-governance.md |
+| Agents.md | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-agentsmd.md |
+| Org Policies (Beta) | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-ai-governance.md |
 | Metadata API Context MCP Server | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-apicontextmcp.md |
 | Best Practices | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-best-practices.md |
 | Build Apps and Agents | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-build-apps.md |
+| Use Your Anthropic API Key | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-byok.md |
 | Change Log | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-changelog.md |
 | Chat Interface | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-chat-interface.md |
 | Logging | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-debug-logging.md |
@@ -89,7 +91,7 @@ Full link list extracted programmatically from the live source file (857 page li
 | Install Agentforce Vibes Extension | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-extension-setup.md |
 | FAQ | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-faqs.md |
 | Estimate Flex Credits Usage | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-flex-credits-estimator.md |
-| Build Every Day for Free with Agentforce Vibes | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-free-tier.md |
+| Use the Free Daily Allowance | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-free-tier.md |
 | Enable Geo Aware Routing | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-geo-aware-routing.md |
 | Get Started | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-get-started.md |
 | Agentforce Vibes in Government Cloud | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-government-cloud.md |
@@ -98,8 +100,9 @@ Full link list extracted programmatically from the live source file (857 page li
 | Build a Lightning App | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-lexapp-overview.md |
 | MCP Servers | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-mcp-servers.md |
 | Metadata Experts MCP Server | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-mdexperts.md |
-| Metadata Grounding MCP Server(Beta) | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-mdgrounding.md |
+| Metadata Grounding MCP Server | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-mdgrounding.md |
 | Model Selection | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-model-selection.md |
+| Orchestrate (Beta) | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-orchestrate.md |
 | Agentforce Vibes Overview | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-overview.md |
 | Permissions and Safety | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-permissions-safety.md |
 | Plan Mode | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-plan-mode.md |
@@ -114,7 +117,6 @@ Full link list extracted programmatically from the live source file (857 page li
 | Skills | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-skills.md |
 | Third Party MCP Servers | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-thirdparty-mcp.md |
 | Toolkit | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-toolkit.md |
-| Transition to the Latest Version | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-transition.md |
 | Troubleshooting | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-troubleshooting.md |
 | Trust and Verification | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-trust.md |
 | Use Agentforce Vibes | https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-use-afv.md |
@@ -800,7 +802,7 @@ Full link list extracted programmatically from the live source file (857 page li
 | Specify Unpackaged Metadata or Apex Access for Apex Tests (Unlocked Packages) | https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-unlocked-pkg-unpackaged-md.md |
 | Use Branches in Unlocked Packaging | https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-unlocked-pkg-use-branches.md |
 | View Package Details | https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-unlocked-pkg-view-pkg-details.md |
-| Whatâ€™s an Unlocked Package? | https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-unlocked-pkg-whats-a-package.md |
+| What’s an Unlocked Package? | https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-unlocked-pkg-whats-a-package.md |
 | Workflow for Unlocked Packages | https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-unlocked-pkg-workflow.md |
 | Schedule a Push Upgrade Using CLI | https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-unlocked-push-upgrade-cli.md |
 | Project Setup | https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-workspace-setup.md |

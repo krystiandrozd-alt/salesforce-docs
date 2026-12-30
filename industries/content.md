@@ -7,15 +7,15 @@ Developer documentation for Salesforce Industries REST APIs, covering CPQ, Enter
 Section breakdown:
 - **Communications, Media, Energy and Utilities APIs (Managed Package)** — 435 pages
 - **Order Management** — 1 pages
-- **Advanced Orders for Telesales Developer Guide** — 69 pages
+- **Advanced Orders for Telesales Developer Guide** — 71 pages
 - **Penny Perfect Pricing Developer Guide** — 33 pages
 - **Accounting Subledger Developer Guide** — 11 pages
-- **Education Cloud Developer Guide** — 391 pages
-- **Industries Common Resources Developer Guide** — 1467 pages
-- **Energy and Utilities Cloud Developer Guide** — 129 pages
+- **Education Cloud Developer Guide** — 287 pages
+- **Industries Common Resources Developer Guide** — 1480 pages
+- **Energy and Utilities Cloud Developer Guide** — 137 pages
 - **Communications, Media, Energy and Utilities (CME) Developer Guide** — 132 pages
 - **Media Cloud Developer Guide** — 226 pages
-- **Nonprofit Cloud Developer Guide** — 331 pages
+- **Nonprofit Cloud Developer Guide** — 251 pages
 - **Grantmaking Developer Guide** — 40 pages
 - **Public Sector Developer Guide** — 434 pages
 - **Enterprise Sales Management** — 52 pages
@@ -23,8 +23,8 @@ Section breakdown:
 
 *Source: [`llms-industries.txt`](https://developer.salesforce.com/docs/llms-industries.txt) — official aggregated index (developer doc page), overview section.*
 
-*Last refreshed 2026-11-06: 4021 pages in 15 sections (counts from the live source).*
+*Last refreshed 2026-12-30: 3860 pages in 15 sections (counts from the live source).*
 
 ## Extraction notes
 
-Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 4021-page link list.
+Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 3860-page link list.

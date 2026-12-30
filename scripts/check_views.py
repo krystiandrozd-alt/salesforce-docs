@@ -3,7 +3,7 @@
 
 Usage: python3 scripts/check_views.py
 For every curated view it checks that:
-- every developer.salesforce.com link exists in a generated index.md;
+- every developer.salesforce.com link exists in a current (non-archived) index.md;
 - every relative link (for example ../industries/index.md) points to a file in this repo;
 - every in-page link (#section) matches a heading on that page.
 Exits 1 and lists the problems if any link fails.
@@ -13,6 +13,8 @@ from __future__ import annotations
 import re
 import sys
 from pathlib import Path
+
+from catalog_status import archive_counts
 
 ROOT = Path(__file__).resolve().parent.parent
 URL = re.compile(r"https://developer\.salesforce\.com/[^\s|)>\]]+")
@@ -43,7 +45,10 @@ def local_problems(view: Path, text: str) -> list[str]:
 
 def main() -> int:
     known: set[str] = set()
+    archived = archive_counts(ROOT)
     for idx in ROOT.glob("*/index.md"):
+        if idx.parent.name in archived:
+            continue
         known.update(URL.findall(idx.read_text(encoding="utf-8")))
     failed = 0
     for view in sorted((ROOT / "views").glob("*.md")):

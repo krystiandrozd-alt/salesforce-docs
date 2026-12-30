@@ -2,14 +2,13 @@
 
 Source: [llms-metadata-coverage.txt](https://developer.salesforce.com/docs/llms-metadata-coverage.txt).
 
-Full link list extracted programmatically from the live source file (42 page links across 1 sections). Last refreshed 2026-11-06 by `scripts/refresh_from_llms.py`.
+Full link list extracted programmatically from the live source file (42 page links across 1 sections). Last refreshed 2026-12-30 by `scripts/refresh_from_llms.py`.
 
 ## Metadata Coverage Report (42 pages)
 
 | Page | URL |
 |---|---|
 | Report | https://developer.salesforce.com/docs/success/metadata-coverage-report/references/coverage-report/metadata-coverage-report.md |
-| Report | https://developer.salesforce.com/docs/success/metadata-coverage-report/references/coverage-report/v48.0/metadata-coverage-report.md |
 | Report | https://developer.salesforce.com/docs/success/metadata-coverage-report/references/coverage-report/v49.0/metadata-coverage-report.md |
 | Report | https://developer.salesforce.com/docs/success/metadata-coverage-report/references/coverage-report/v50.0/metadata-coverage-report.md |
 | Report | https://developer.salesforce.com/docs/success/metadata-coverage-report/references/coverage-report/v51.0/metadata-coverage-report.md |
@@ -29,8 +28,8 @@ Full link list extracted programmatically from the live source file (42 page lin
 | Report | https://developer.salesforce.com/docs/success/metadata-coverage-report/references/coverage-report/v65.0/metadata-coverage-report.md |
 | Report | https://developer.salesforce.com/docs/success/metadata-coverage-report/references/coverage-report/v66.0/metadata-coverage-report.md |
 | Report | https://developer.salesforce.com/docs/success/metadata-coverage-report/references/coverage-report/v67.0/metadata-coverage-report.md |
+| Report | https://developer.salesforce.com/docs/success/metadata-coverage-report/references/coverage-report/v68.0/metadata-coverage-report.md |
 | Metadata Types | https://developer.salesforce.com/docs/success/metadata-coverage-report/references/metadata-types/metadata-types.md |
-| Metadata Types | https://developer.salesforce.com/docs/success/metadata-coverage-report/references/metadata-types/v48.0/metadata-types.md |
 | Metadata Types | https://developer.salesforce.com/docs/success/metadata-coverage-report/references/metadata-types/v49.0/metadata-types.md |
 | Metadata Types | https://developer.salesforce.com/docs/success/metadata-coverage-report/references/metadata-types/v50.0/metadata-types.md |
 | Metadata Types | https://developer.salesforce.com/docs/success/metadata-coverage-report/references/metadata-types/v51.0/metadata-types.md |
@@ -50,3 +49,4 @@ Full link list extracted programmatically from the live source file (42 page lin
 | Metadata Types | https://developer.salesforce.com/docs/success/metadata-coverage-report/references/metadata-types/v65.0/metadata-types.md |
 | Metadata Types | https://developer.salesforce.com/docs/success/metadata-coverage-report/references/metadata-types/v66.0/metadata-types.md |
 | Metadata Types | https://developer.salesforce.com/docs/success/metadata-coverage-report/references/metadata-types/v67.0/metadata-types.md |
+| Metadata Types | https://developer.salesforce.com/docs/success/metadata-coverage-report/references/metadata-types/v68.0/metadata-types.md |

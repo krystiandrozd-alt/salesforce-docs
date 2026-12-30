@@ -2,9 +2,9 @@
 
 Source: [llms-commerce-cloud.txt](https://developer.salesforce.com/docs/llms-commerce-cloud.txt).
 
-Full link list extracted programmatically from the live source file (6864 page links across 15 sections). Last refreshed 2026-11-06 by `scripts/refresh_from_llms.py`.
+Full link list extracted programmatically from the live source file (6973 page links across 15 sections). Last refreshed 2026-12-30 by `scripts/refresh_from_llms.py`.
 
-## B2C Commerce (1271 pages)
+## B2C Commerce (1298 pages)
 
 | Page | URL |
 |---|---|
@@ -79,6 +79,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Customer Service Center | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-customer-service-center.md |
 | Customizable Grids | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-customizable-grids.md |
 | Customize Business Manager | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-customize-business-manager.md |
+| Customize Checkout | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-customizing-checkout.md |
 | Customize SFRA | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-customizing-sfra.md |
 | Delfile.ds | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-del-file-ds.md |
 | Development Best Practices | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-dev-best-practices.md |
@@ -161,6 +162,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Explicit Recommendations | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-recommendations-for-developers.md |
 | RenameFile.ds | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-rename-file-ds.md |
 | Reporting to Support | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-reporting-to-support.md |
+| Reserving Basket Inventory | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-reserving-basket-inventory.md |
 | Search and Navigation Implementation Considerations | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-search-and-navigation-implementation-considerations.md |
 | Search and Navigation | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-search-and-navigation.md |
 | Set Up Search Mode A/B Testing | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-search-mode-ab-testing.md |
@@ -176,6 +178,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | SFRA Modules | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-sfra-modules.md |
 | SFRA Standards Compliance | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-sfra-standards-compliance.md |
 | SFRA Versions and Releases | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-sfra-versions.md |
+| Build a Cartridge to Integrate Express Checkout with the B2C Shopper Agent on SFRA Storefronts | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-shopper-agent-express-checkout-cartridge.md |
 | Site Performance | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-site-performance.md |
 | Specify Customer Service Center Settings | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-specifying-customer-service-center-settings.md |
 | Start Customer Service Center | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/b2c-starting-customer-service-center.md |
@@ -277,11 +280,13 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Announcements | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/doc-announcement.md |
 | CDN Routing Rules for Hybrid Implementations | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/ecdn-rules-for-phased-headless-rollout.md |
 | Einstein Activities for Hybrid Implementations | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/einstein-activities-for-phased-headless-rollouts.md |
+| Track Shopper Activity with Einstein Events | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/einstein-analytics-storefronts.md |
 | Enable Your Merchant Team | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/enable-merchant-team.md |
 | Access Protected Resources | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/env-var-3rd-party-CMS.md |
 | Use Environment Variables in React.js | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/env-var-feature-access.md |
 | Environment Variables | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/environment-variables.md |
 | HTTP Status Codes and Errors | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/error-response-codes.md |
+| Integrate Express Checkout with the B2C Shopper Agent on PWA Kit Storefronts | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/express-checkout.md |
 | Extend | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/extend.md |
 | Extensibility via Hooks | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/extensibility_via_hooks.md |
 | Fraud Commerce Apps | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/fraud.md |
@@ -443,6 +448,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Remote Includes | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/remote-includes.md |
 | Rendering | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/rendering.md |
 | Reports & Dashboards | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/reports-and-dashboards.md |
+| How Reports & Dashboards Counts Visits | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/reports-dashboards-visits.md |
 | SCAPI Response Compression | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/response-compression.md |
 | Maintenance Response Codes | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/response-handling.md |
 | Retail React App | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/retail-react-app.md |
@@ -470,8 +476,11 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Build the Shopping Experience | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/sfnext-build-shopping-section.md |
 | Build Tools | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/sfnext-build-tools.md |
 | Content Caching | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/sfnext-caching-content.md |
+| Configure and Customize Checkout | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/sfnext-checkout-section.md |
 | CLI Reference | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/sfnext-cli.md |
+| Use Client Context Tokens for Guest Shoppers | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/sfnext-client-context-tokens.md |
 | Customization Best Practices and Upgrades | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/sfnext-component-extend-upgrade.md |
+| Show Contentful Content on Storefront Next Pages | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/sfnext-contentful-app.md |
 | Add a Component That Fetches Data | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/sfnext-customize-data.md |
 | Customize Storefront Next | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/sfnext-customize-sf.md |
 | Add a Page and a Component | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/sfnext-customize.md |
@@ -526,10 +535,9 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Deploy and Manage Storefront Next on Managed Runtime | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/sfnext-mrt-section.md |
 | Configure Multisite URLs | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/sfnext-multi-site.md |
 | Default Security Rules on On-Demand Sandbox (ODS) Instances | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/sfnext-ods-security-rules.md |
-| Configure Checkout for Storefront Next | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/sfnext-one-click-checkout.md |
+| Streamline Checkout with One-Time Passwords | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/sfnext-one-click-checkout.md |
 | Integrate Storefront Next with Salesforce Order Management | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/sfnext-order-mgmt.md |
 | Manage Content for Site-Wide Regions with Content Blocks | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/sfnext-page-designer-content-blocks.md |
-| Migrate Content Slots from SFRA to Storefront Next | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/sfnext-page-designer-content-slots.md |
 | Page Designer Content Management for Merchants | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/sfnext-page-designer-customize-sf.md |
 | Page Designer Integration with Storefront Next | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/sfnext-page-designer.md |
 | Passwordless Login with Passkeys for Storefront Next | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/sfnext-passkey-login.md |
@@ -660,12 +668,14 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Traffic Management for Flash Sales | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/traffic-management-sk.md |
 | Troubleshoot | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/troubleshoot.md |
 | Checkout Session Authentication | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/ucp-authentication.md |
+| Catalog Lookup | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/ucp-catalog-lookup.md |
 | Configuration and Discovery | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/ucp-configuration.md |
 | Enabling Google as a Platform | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/ucp-google-gmc-configuration.md |
 | Implementation Considerations | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/ucp-implementation-considerations.md |
 | Universal Commerce Protocol (UCP) Integration | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/ucp-index.md |
 | How the UCP Order Is Built from the Shopper Order Document | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/ucp-order-built-from-shopper-order.md |
 | Order Post-Processing Events | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/ucp-order-post-processing-events.md |
+| Troubleshooting UCP Order Updates | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/ucp-order-troubleshooting.md |
 | UCP Order Updates from Salesforce Order Management | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/ucp-salesforce-oms-order-updates.md |
 | Technical Audit | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/ucp-technical-audit.md |
 | Transaction Management | https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/ucp-transaction-management.md |
@@ -904,6 +914,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | CMSRecord | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.experience.cms.CMSRecord.md |
 | dw.experience.cms | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.experience.cms.md |
 | Component | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.experience.Component.md |
+| ComponentMgr | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.experience.ComponentMgr.md |
 | ComponentRenderSettings | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.experience.ComponentRenderSettings.md |
 | ComponentScriptContext | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.experience.ComponentScriptContext.md |
 | CustomEditor | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.experience.CustomEditor.md |
@@ -934,12 +945,25 @@ Full link list extracted programmatically from the live source file (6864 page l
 | dw.extensions.payments | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.md |
 | SalesforceAdyenPaymentIntent | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforceAdyenPaymentIntent.md |
 | SalesforceAdyenSavedPaymentMethod | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforceAdyenSavedPaymentMethod.md |
+| SalesforceAffirmPaymentDetails | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforceAffirmPaymentDetails.md |
+| SalesforceAffirmTransactionDetails | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforceAffirmTransactionDetails.md |
+| SalesforceAlipayPaymentDetails | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforceAlipayPaymentDetails.md |
+| SalesforceAlipayTransactionDetails | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforceAlipayTransactionDetails.md |
+| SalesforceAlmaTransactionDetails | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforceAlmaTransactionDetails.md |
+| SalesforceAtomePaymentDetails | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforceAtomePaymentDetails.md |
+| SalesforceAtomeTransactionDetails | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforceAtomeTransactionDetails.md |
 | SalesforceBancontactPaymentDetails | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforceBancontactPaymentDetails.md |
 | SalesforceCardPaymentDetails | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforceCardPaymentDetails.md |
 | SalesforceCardTransactionDetails | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforceCardTransactionDetails.md |
 | SalesforceEpsPaymentDetails | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforceEpsPaymentDetails.md |
 | SalesforceIdealPaymentDetails | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforceIdealPaymentDetails.md |
+| SalesforceKakaoPayPaymentDetails | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforceKakaoPayPaymentDetails.md |
+| SalesforceKakaoPayTransactionDetails | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforceKakaoPayTransactionDetails.md |
 | SalesforceKlarnaPaymentDetails | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforceKlarnaPaymentDetails.md |
+| SalesforceMobilePayPaymentDetails | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforceMobilePayPaymentDetails.md |
+| SalesforceMobilePayTransactionDetails | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforceMobilePayTransactionDetails.md |
+| SalesforceNaverPayPaymentDetails | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforceNaverPayPaymentDetails.md |
+| SalesforceNaverPayTransactionDetails | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforceNaverPayTransactionDetails.md |
 | SalesforcePaymentDetails | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforcePaymentDetails.md |
 | SalesforcePaymentIntent | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforcePaymentIntent.md |
 | SalesforcePaymentMethod | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforcePaymentMethod.md |
@@ -953,7 +977,10 @@ Full link list extracted programmatically from the live source file (6864 page l
 | SalesforcePayPalOrder | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforcePayPalOrder.md |
 | SalesforcePayPalOrderAddress | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforcePayPalOrderAddress.md |
 | SalesforcePayPalOrderPayer | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforcePayPalOrderPayer.md |
+| SalesforcePayPalOrderShippingOption | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforcePayPalOrderShippingOption.md |
 | SalesforcePayPalPaymentDetails | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforcePayPalPaymentDetails.md |
+| SalesforceScalapayPaymentDetails | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforceScalapayPaymentDetails.md |
+| SalesforceScalapayTransactionDetails | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforceScalapayTransactionDetails.md |
 | SalesforceSepaDebitPaymentDetails | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforceSepaDebitPaymentDetails.md |
 | SalesforceTransactionDetails | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforceTransactionDetails.md |
 | SalesforceVenmoPaymentDetails | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.extensions.payments.SalesforceVenmoPaymentDetails.md |
@@ -1224,7 +1251,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Port | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.ws.Port.md |
 | WebReference2 | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.ws.WebReference2.md |
 | WSUtil | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/dw.ws.WSUtil.md |
-| B2C Commerce Script API 26.10 | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/index.md |
+| B2C Commerce Script API 27.1 | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/index.md |
 | APIException | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/TopLevel.APIException.md |
 | arguments | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/TopLevel.arguments.md |
 | Array | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/TopLevel.Array.md |
@@ -1280,7 +1307,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | XMLList | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/TopLevel.XMLList.md |
 | XMLStreamError | https://developer.salesforce.com/docs/commerce/b2c-commerce/references/b2c-script-api/TopLevel.XMLStreamError.md |
 
-## B2C Commerce API (681 pages)
+## B2C Commerce API (691 pages)
 
 | Page | URL |
 |---|---|
@@ -1355,6 +1382,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Customer Service Center | https://developer.salesforce.com/docs/commerce/commerce-api/guide/b2c-customer-service-center.md |
 | Customizable Grids | https://developer.salesforce.com/docs/commerce/commerce-api/guide/b2c-customizable-grids.md |
 | Customize Business Manager | https://developer.salesforce.com/docs/commerce/commerce-api/guide/b2c-customize-business-manager.md |
+| Customize Checkout | https://developer.salesforce.com/docs/commerce/commerce-api/guide/b2c-customizing-checkout.md |
 | Customize SFRA | https://developer.salesforce.com/docs/commerce/commerce-api/guide/b2c-customizing-sfra.md |
 | Delfile.ds | https://developer.salesforce.com/docs/commerce/commerce-api/guide/b2c-del-file-ds.md |
 | Development Best Practices | https://developer.salesforce.com/docs/commerce/commerce-api/guide/b2c-dev-best-practices.md |
@@ -1437,6 +1465,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Explicit Recommendations | https://developer.salesforce.com/docs/commerce/commerce-api/guide/b2c-recommendations-for-developers.md |
 | RenameFile.ds | https://developer.salesforce.com/docs/commerce/commerce-api/guide/b2c-rename-file-ds.md |
 | Reporting to Support | https://developer.salesforce.com/docs/commerce/commerce-api/guide/b2c-reporting-to-support.md |
+| Reserving Basket Inventory | https://developer.salesforce.com/docs/commerce/commerce-api/guide/b2c-reserving-basket-inventory.md |
 | Search and Navigation Implementation Considerations | https://developer.salesforce.com/docs/commerce/commerce-api/guide/b2c-search-and-navigation-implementation-considerations.md |
 | Search and Navigation | https://developer.salesforce.com/docs/commerce/commerce-api/guide/b2c-search-and-navigation.md |
 | Set Up Search Mode A/B Testing | https://developer.salesforce.com/docs/commerce/commerce-api/guide/b2c-search-mode-ab-testing.md |
@@ -1452,6 +1481,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | SFRA Modules | https://developer.salesforce.com/docs/commerce/commerce-api/guide/b2c-sfra-modules.md |
 | SFRA Standards Compliance | https://developer.salesforce.com/docs/commerce/commerce-api/guide/b2c-sfra-standards-compliance.md |
 | SFRA Versions and Releases | https://developer.salesforce.com/docs/commerce/commerce-api/guide/b2c-sfra-versions.md |
+| Build a Cartridge to Integrate Express Checkout with the B2C Shopper Agent on SFRA Storefronts | https://developer.salesforce.com/docs/commerce/commerce-api/guide/b2c-shopper-agent-express-checkout-cartridge.md |
 | Site Performance | https://developer.salesforce.com/docs/commerce/commerce-api/guide/b2c-site-performance.md |
 | Specify Customer Service Center Settings | https://developer.salesforce.com/docs/commerce/commerce-api/guide/b2c-specifying-customer-service-center-settings.md |
 | Start Customer Service Center | https://developer.salesforce.com/docs/commerce/commerce-api/guide/b2c-starting-customer-service-center.md |
@@ -1553,11 +1583,13 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Announcements | https://developer.salesforce.com/docs/commerce/commerce-api/guide/doc-announcement.md |
 | CDN Routing Rules for Hybrid Implementations | https://developer.salesforce.com/docs/commerce/commerce-api/guide/ecdn-rules-for-phased-headless-rollout.md |
 | Einstein Activities for Hybrid Implementations | https://developer.salesforce.com/docs/commerce/commerce-api/guide/einstein-activities-for-phased-headless-rollouts.md |
+| Track Shopper Activity with Einstein Events | https://developer.salesforce.com/docs/commerce/commerce-api/guide/einstein-analytics-storefronts.md |
 | Enable Your Merchant Team | https://developer.salesforce.com/docs/commerce/commerce-api/guide/enable-merchant-team.md |
 | Access Protected Resources | https://developer.salesforce.com/docs/commerce/commerce-api/guide/env-var-3rd-party-CMS.md |
 | Use Environment Variables in React.js | https://developer.salesforce.com/docs/commerce/commerce-api/guide/env-var-feature-access.md |
 | Environment Variables | https://developer.salesforce.com/docs/commerce/commerce-api/guide/environment-variables.md |
 | HTTP Status Codes and Errors | https://developer.salesforce.com/docs/commerce/commerce-api/guide/error-response-codes.md |
+| Integrate Express Checkout with the B2C Shopper Agent on PWA Kit Storefronts | https://developer.salesforce.com/docs/commerce/commerce-api/guide/express-checkout.md |
 | Extend | https://developer.salesforce.com/docs/commerce/commerce-api/guide/extend.md |
 | Extensibility via Hooks | https://developer.salesforce.com/docs/commerce/commerce-api/guide/extensibility_via_hooks.md |
 | Fraud Commerce Apps | https://developer.salesforce.com/docs/commerce/commerce-api/guide/fraud.md |
@@ -1719,6 +1751,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Remote Includes | https://developer.salesforce.com/docs/commerce/commerce-api/guide/remote-includes.md |
 | Rendering | https://developer.salesforce.com/docs/commerce/commerce-api/guide/rendering.md |
 | Reports & Dashboards | https://developer.salesforce.com/docs/commerce/commerce-api/guide/reports-and-dashboards.md |
+| How Reports & Dashboards Counts Visits | https://developer.salesforce.com/docs/commerce/commerce-api/guide/reports-dashboards-visits.md |
 | SCAPI Response Compression | https://developer.salesforce.com/docs/commerce/commerce-api/guide/response-compression.md |
 | Maintenance Response Codes | https://developer.salesforce.com/docs/commerce/commerce-api/guide/response-handling.md |
 | Retail React App | https://developer.salesforce.com/docs/commerce/commerce-api/guide/retail-react-app.md |
@@ -1746,8 +1779,11 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Build the Shopping Experience | https://developer.salesforce.com/docs/commerce/commerce-api/guide/sfnext-build-shopping-section.md |
 | Build Tools | https://developer.salesforce.com/docs/commerce/commerce-api/guide/sfnext-build-tools.md |
 | Content Caching | https://developer.salesforce.com/docs/commerce/commerce-api/guide/sfnext-caching-content.md |
+| Configure and Customize Checkout | https://developer.salesforce.com/docs/commerce/commerce-api/guide/sfnext-checkout-section.md |
 | CLI Reference | https://developer.salesforce.com/docs/commerce/commerce-api/guide/sfnext-cli.md |
+| Use Client Context Tokens for Guest Shoppers | https://developer.salesforce.com/docs/commerce/commerce-api/guide/sfnext-client-context-tokens.md |
 | Customization Best Practices and Upgrades | https://developer.salesforce.com/docs/commerce/commerce-api/guide/sfnext-component-extend-upgrade.md |
+| Show Contentful Content on Storefront Next Pages | https://developer.salesforce.com/docs/commerce/commerce-api/guide/sfnext-contentful-app.md |
 | Add a Component That Fetches Data | https://developer.salesforce.com/docs/commerce/commerce-api/guide/sfnext-customize-data.md |
 | Customize Storefront Next | https://developer.salesforce.com/docs/commerce/commerce-api/guide/sfnext-customize-sf.md |
 | Add a Page and a Component | https://developer.salesforce.com/docs/commerce/commerce-api/guide/sfnext-customize.md |
@@ -1802,10 +1838,9 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Deploy and Manage Storefront Next on Managed Runtime | https://developer.salesforce.com/docs/commerce/commerce-api/guide/sfnext-mrt-section.md |
 | Configure Multisite URLs | https://developer.salesforce.com/docs/commerce/commerce-api/guide/sfnext-multi-site.md |
 | Default Security Rules on On-Demand Sandbox (ODS) Instances | https://developer.salesforce.com/docs/commerce/commerce-api/guide/sfnext-ods-security-rules.md |
-| Configure Checkout for Storefront Next | https://developer.salesforce.com/docs/commerce/commerce-api/guide/sfnext-one-click-checkout.md |
+| Streamline Checkout with One-Time Passwords | https://developer.salesforce.com/docs/commerce/commerce-api/guide/sfnext-one-click-checkout.md |
 | Integrate Storefront Next with Salesforce Order Management | https://developer.salesforce.com/docs/commerce/commerce-api/guide/sfnext-order-mgmt.md |
 | Manage Content for Site-Wide Regions with Content Blocks | https://developer.salesforce.com/docs/commerce/commerce-api/guide/sfnext-page-designer-content-blocks.md |
-| Migrate Content Slots from SFRA to Storefront Next | https://developer.salesforce.com/docs/commerce/commerce-api/guide/sfnext-page-designer-content-slots.md |
 | Page Designer Content Management for Merchants | https://developer.salesforce.com/docs/commerce/commerce-api/guide/sfnext-page-designer-customize-sf.md |
 | Page Designer Integration with Storefront Next | https://developer.salesforce.com/docs/commerce/commerce-api/guide/sfnext-page-designer.md |
 | Passwordless Login with Passkeys for Storefront Next | https://developer.salesforce.com/docs/commerce/commerce-api/guide/sfnext-passkey-login.md |
@@ -1936,12 +1971,14 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Traffic Management for Flash Sales | https://developer.salesforce.com/docs/commerce/commerce-api/guide/traffic-management-sk.md |
 | Troubleshoot | https://developer.salesforce.com/docs/commerce/commerce-api/guide/troubleshoot.md |
 | Checkout Session Authentication | https://developer.salesforce.com/docs/commerce/commerce-api/guide/ucp-authentication.md |
+| Catalog Lookup | https://developer.salesforce.com/docs/commerce/commerce-api/guide/ucp-catalog-lookup.md |
 | Configuration and Discovery | https://developer.salesforce.com/docs/commerce/commerce-api/guide/ucp-configuration.md |
 | Enabling Google as a Platform | https://developer.salesforce.com/docs/commerce/commerce-api/guide/ucp-google-gmc-configuration.md |
 | Implementation Considerations | https://developer.salesforce.com/docs/commerce/commerce-api/guide/ucp-implementation-considerations.md |
 | Universal Commerce Protocol (UCP) Integration | https://developer.salesforce.com/docs/commerce/commerce-api/guide/ucp-index.md |
 | How the UCP Order Is Built from the Shopper Order Document | https://developer.salesforce.com/docs/commerce/commerce-api/guide/ucp-order-built-from-shopper-order.md |
 | Order Post-Processing Events | https://developer.salesforce.com/docs/commerce/commerce-api/guide/ucp-order-post-processing-events.md |
+| Troubleshooting UCP Order Updates | https://developer.salesforce.com/docs/commerce/commerce-api/guide/ucp-order-troubleshooting.md |
 | UCP Order Updates from Salesforce Order Management | https://developer.salesforce.com/docs/commerce/commerce-api/guide/ucp-salesforce-oms-order-updates.md |
 | Technical Audit | https://developer.salesforce.com/docs/commerce/commerce-api/guide/ucp-technical-audit.md |
 | Transaction Management | https://developer.salesforce.com/docs/commerce/commerce-api/guide/ucp-transaction-management.md |
@@ -1997,7 +2034,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Use GDPR Delete | https://developer.salesforce.com/docs/commerce/einstein-api/guide/use-gdpr-delete.md |
 | Zone Component | https://developer.salesforce.com/docs/commerce/einstein-api/guide/zone-component.md |
 
-## B2C Commerce Solutions (679 pages)
+## B2C Commerce Solutions (689 pages)
 
 | Page | URL |
 |---|---|
@@ -2072,6 +2109,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Customer Service Center | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/b2c-customer-service-center.md |
 | Customizable Grids | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/b2c-customizable-grids.md |
 | Customize Business Manager | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/b2c-customize-business-manager.md |
+| Customize Checkout | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/b2c-customizing-checkout.md |
 | Customize SFRA | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/b2c-customizing-sfra.md |
 | Delfile.ds | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/b2c-del-file-ds.md |
 | Development Best Practices | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/b2c-dev-best-practices.md |
@@ -2154,6 +2192,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Explicit Recommendations | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/b2c-recommendations-for-developers.md |
 | RenameFile.ds | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/b2c-rename-file-ds.md |
 | Reporting to Support | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/b2c-reporting-to-support.md |
+| Reserving Basket Inventory | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/b2c-reserving-basket-inventory.md |
 | Search and Navigation Implementation Considerations | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/b2c-search-and-navigation-implementation-considerations.md |
 | Search and Navigation | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/b2c-search-and-navigation.md |
 | Set Up Search Mode A/B Testing | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/b2c-search-mode-ab-testing.md |
@@ -2169,6 +2208,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | SFRA Modules | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/b2c-sfra-modules.md |
 | SFRA Standards Compliance | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/b2c-sfra-standards-compliance.md |
 | SFRA Versions and Releases | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/b2c-sfra-versions.md |
+| Build a Cartridge to Integrate Express Checkout with the B2C Shopper Agent on SFRA Storefronts | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/b2c-shopper-agent-express-checkout-cartridge.md |
 | Site Performance | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/b2c-site-performance.md |
 | Specify Customer Service Center Settings | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/b2c-specifying-customer-service-center-settings.md |
 | Start Customer Service Center | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/b2c-starting-customer-service-center.md |
@@ -2270,11 +2310,13 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Announcements | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/doc-announcement.md |
 | CDN Routing Rules for Hybrid Implementations | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/ecdn-rules-for-phased-headless-rollout.md |
 | Einstein Activities for Hybrid Implementations | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/einstein-activities-for-phased-headless-rollouts.md |
+| Track Shopper Activity with Einstein Events | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/einstein-analytics-storefronts.md |
 | Enable Your Merchant Team | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/enable-merchant-team.md |
 | Access Protected Resources | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/env-var-3rd-party-CMS.md |
 | Use Environment Variables in React.js | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/env-var-feature-access.md |
 | Environment Variables | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/environment-variables.md |
 | HTTP Status Codes and Errors | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/error-response-codes.md |
+| Integrate Express Checkout with the B2C Shopper Agent on PWA Kit Storefronts | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/express-checkout.md |
 | Extend | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/extend.md |
 | Extensibility via Hooks | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/extensibility_via_hooks.md |
 | Fraud Commerce Apps | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/fraud.md |
@@ -2436,6 +2478,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Remote Includes | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/remote-includes.md |
 | Rendering | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/rendering.md |
 | Reports & Dashboards | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/reports-and-dashboards.md |
+| How Reports & Dashboards Counts Visits | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/reports-dashboards-visits.md |
 | SCAPI Response Compression | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/response-compression.md |
 | Maintenance Response Codes | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/response-handling.md |
 | Retail React App | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/retail-react-app.md |
@@ -2463,8 +2506,11 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Build the Shopping Experience | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/sfnext-build-shopping-section.md |
 | Build Tools | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/sfnext-build-tools.md |
 | Content Caching | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/sfnext-caching-content.md |
+| Configure and Customize Checkout | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/sfnext-checkout-section.md |
 | CLI Reference | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/sfnext-cli.md |
+| Use Client Context Tokens for Guest Shoppers | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/sfnext-client-context-tokens.md |
 | Customization Best Practices and Upgrades | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/sfnext-component-extend-upgrade.md |
+| Show Contentful Content on Storefront Next Pages | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/sfnext-contentful-app.md |
 | Add a Component That Fetches Data | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/sfnext-customize-data.md |
 | Customize Storefront Next | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/sfnext-customize-sf.md |
 | Add a Page and a Component | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/sfnext-customize.md |
@@ -2519,10 +2565,9 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Deploy and Manage Storefront Next on Managed Runtime | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/sfnext-mrt-section.md |
 | Configure Multisite URLs | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/sfnext-multi-site.md |
 | Default Security Rules on On-Demand Sandbox (ODS) Instances | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/sfnext-ods-security-rules.md |
-| Configure Checkout for Storefront Next | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/sfnext-one-click-checkout.md |
+| Streamline Checkout with One-Time Passwords | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/sfnext-one-click-checkout.md |
 | Integrate Storefront Next with Salesforce Order Management | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/sfnext-order-mgmt.md |
 | Manage Content for Site-Wide Regions with Content Blocks | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/sfnext-page-designer-content-blocks.md |
-| Migrate Content Slots from SFRA to Storefront Next | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/sfnext-page-designer-content-slots.md |
 | Page Designer Content Management for Merchants | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/sfnext-page-designer-customize-sf.md |
 | Page Designer Integration with Storefront Next | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/sfnext-page-designer.md |
 | Passwordless Login with Passkeys for Storefront Next | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/sfnext-passkey-login.md |
@@ -2653,12 +2698,14 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Traffic Management for Flash Sales | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/traffic-management-sk.md |
 | Troubleshoot | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/troubleshoot.md |
 | Checkout Session Authentication | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/ucp-authentication.md |
+| Catalog Lookup | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/ucp-catalog-lookup.md |
 | Configuration and Discovery | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/ucp-configuration.md |
 | Enabling Google as a Platform | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/ucp-google-gmc-configuration.md |
 | Implementation Considerations | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/ucp-implementation-considerations.md |
 | Universal Commerce Protocol (UCP) Integration | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/ucp-index.md |
 | How the UCP Order Is Built from the Shopper Order Document | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/ucp-order-built-from-shopper-order.md |
 | Order Post-Processing Events | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/ucp-order-post-processing-events.md |
+| Troubleshooting UCP Order Updates | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/ucp-order-troubleshooting.md |
 | UCP Order Updates from Salesforce Order Management | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/ucp-salesforce-oms-order-updates.md |
 | Technical Audit | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/ucp-technical-audit.md |
 | Transaction Management | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/ucp-transaction-management.md |
@@ -2681,7 +2728,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Why Use SCAPI | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/why-use-scapi.md |
 | Build Baskets and Place Orders | https://developer.salesforce.com/docs/commerce/commerce-solutions/guide/work-with-baskets-orders.md |
 
-## B2C Commerce Storefront Reference Architecture (679 pages)
+## B2C Commerce Storefront Reference Architecture (689 pages)
 
 | Page | URL |
 |---|---|
@@ -2756,6 +2803,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Customer Service Center | https://developer.salesforce.com/docs/commerce/sfra/guide/b2c-customer-service-center.md |
 | Customizable Grids | https://developer.salesforce.com/docs/commerce/sfra/guide/b2c-customizable-grids.md |
 | Customize Business Manager | https://developer.salesforce.com/docs/commerce/sfra/guide/b2c-customize-business-manager.md |
+| Customize Checkout | https://developer.salesforce.com/docs/commerce/sfra/guide/b2c-customizing-checkout.md |
 | Customize SFRA | https://developer.salesforce.com/docs/commerce/sfra/guide/b2c-customizing-sfra.md |
 | Delfile.ds | https://developer.salesforce.com/docs/commerce/sfra/guide/b2c-del-file-ds.md |
 | Development Best Practices | https://developer.salesforce.com/docs/commerce/sfra/guide/b2c-dev-best-practices.md |
@@ -2838,6 +2886,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Explicit Recommendations | https://developer.salesforce.com/docs/commerce/sfra/guide/b2c-recommendations-for-developers.md |
 | RenameFile.ds | https://developer.salesforce.com/docs/commerce/sfra/guide/b2c-rename-file-ds.md |
 | Reporting to Support | https://developer.salesforce.com/docs/commerce/sfra/guide/b2c-reporting-to-support.md |
+| Reserving Basket Inventory | https://developer.salesforce.com/docs/commerce/sfra/guide/b2c-reserving-basket-inventory.md |
 | Search and Navigation Implementation Considerations | https://developer.salesforce.com/docs/commerce/sfra/guide/b2c-search-and-navigation-implementation-considerations.md |
 | Search and Navigation | https://developer.salesforce.com/docs/commerce/sfra/guide/b2c-search-and-navigation.md |
 | Set Up Search Mode A/B Testing | https://developer.salesforce.com/docs/commerce/sfra/guide/b2c-search-mode-ab-testing.md |
@@ -2853,6 +2902,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | SFRA Modules | https://developer.salesforce.com/docs/commerce/sfra/guide/b2c-sfra-modules.md |
 | SFRA Standards Compliance | https://developer.salesforce.com/docs/commerce/sfra/guide/b2c-sfra-standards-compliance.md |
 | SFRA Versions and Releases | https://developer.salesforce.com/docs/commerce/sfra/guide/b2c-sfra-versions.md |
+| Build a Cartridge to Integrate Express Checkout with the B2C Shopper Agent on SFRA Storefronts | https://developer.salesforce.com/docs/commerce/sfra/guide/b2c-shopper-agent-express-checkout-cartridge.md |
 | Site Performance | https://developer.salesforce.com/docs/commerce/sfra/guide/b2c-site-performance.md |
 | Specify Customer Service Center Settings | https://developer.salesforce.com/docs/commerce/sfra/guide/b2c-specifying-customer-service-center-settings.md |
 | Start Customer Service Center | https://developer.salesforce.com/docs/commerce/sfra/guide/b2c-starting-customer-service-center.md |
@@ -2954,11 +3004,13 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Announcements | https://developer.salesforce.com/docs/commerce/sfra/guide/doc-announcement.md |
 | CDN Routing Rules for Hybrid Implementations | https://developer.salesforce.com/docs/commerce/sfra/guide/ecdn-rules-for-phased-headless-rollout.md |
 | Einstein Activities for Hybrid Implementations | https://developer.salesforce.com/docs/commerce/sfra/guide/einstein-activities-for-phased-headless-rollouts.md |
+| Track Shopper Activity with Einstein Events | https://developer.salesforce.com/docs/commerce/sfra/guide/einstein-analytics-storefronts.md |
 | Enable Your Merchant Team | https://developer.salesforce.com/docs/commerce/sfra/guide/enable-merchant-team.md |
 | Access Protected Resources | https://developer.salesforce.com/docs/commerce/sfra/guide/env-var-3rd-party-CMS.md |
 | Use Environment Variables in React.js | https://developer.salesforce.com/docs/commerce/sfra/guide/env-var-feature-access.md |
 | Environment Variables | https://developer.salesforce.com/docs/commerce/sfra/guide/environment-variables.md |
 | HTTP Status Codes and Errors | https://developer.salesforce.com/docs/commerce/sfra/guide/error-response-codes.md |
+| Integrate Express Checkout with the B2C Shopper Agent on PWA Kit Storefronts | https://developer.salesforce.com/docs/commerce/sfra/guide/express-checkout.md |
 | Extend | https://developer.salesforce.com/docs/commerce/sfra/guide/extend.md |
 | Extensibility via Hooks | https://developer.salesforce.com/docs/commerce/sfra/guide/extensibility_via_hooks.md |
 | Fraud Commerce Apps | https://developer.salesforce.com/docs/commerce/sfra/guide/fraud.md |
@@ -3120,6 +3172,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Remote Includes | https://developer.salesforce.com/docs/commerce/sfra/guide/remote-includes.md |
 | Rendering | https://developer.salesforce.com/docs/commerce/sfra/guide/rendering.md |
 | Reports & Dashboards | https://developer.salesforce.com/docs/commerce/sfra/guide/reports-and-dashboards.md |
+| How Reports & Dashboards Counts Visits | https://developer.salesforce.com/docs/commerce/sfra/guide/reports-dashboards-visits.md |
 | SCAPI Response Compression | https://developer.salesforce.com/docs/commerce/sfra/guide/response-compression.md |
 | Maintenance Response Codes | https://developer.salesforce.com/docs/commerce/sfra/guide/response-handling.md |
 | Retail React App | https://developer.salesforce.com/docs/commerce/sfra/guide/retail-react-app.md |
@@ -3147,8 +3200,11 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Build the Shopping Experience | https://developer.salesforce.com/docs/commerce/sfra/guide/sfnext-build-shopping-section.md |
 | Build Tools | https://developer.salesforce.com/docs/commerce/sfra/guide/sfnext-build-tools.md |
 | Content Caching | https://developer.salesforce.com/docs/commerce/sfra/guide/sfnext-caching-content.md |
+| Configure and Customize Checkout | https://developer.salesforce.com/docs/commerce/sfra/guide/sfnext-checkout-section.md |
 | CLI Reference | https://developer.salesforce.com/docs/commerce/sfra/guide/sfnext-cli.md |
+| Use Client Context Tokens for Guest Shoppers | https://developer.salesforce.com/docs/commerce/sfra/guide/sfnext-client-context-tokens.md |
 | Customization Best Practices and Upgrades | https://developer.salesforce.com/docs/commerce/sfra/guide/sfnext-component-extend-upgrade.md |
+| Show Contentful Content on Storefront Next Pages | https://developer.salesforce.com/docs/commerce/sfra/guide/sfnext-contentful-app.md |
 | Add a Component That Fetches Data | https://developer.salesforce.com/docs/commerce/sfra/guide/sfnext-customize-data.md |
 | Customize Storefront Next | https://developer.salesforce.com/docs/commerce/sfra/guide/sfnext-customize-sf.md |
 | Add a Page and a Component | https://developer.salesforce.com/docs/commerce/sfra/guide/sfnext-customize.md |
@@ -3203,10 +3259,9 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Deploy and Manage Storefront Next on Managed Runtime | https://developer.salesforce.com/docs/commerce/sfra/guide/sfnext-mrt-section.md |
 | Configure Multisite URLs | https://developer.salesforce.com/docs/commerce/sfra/guide/sfnext-multi-site.md |
 | Default Security Rules on On-Demand Sandbox (ODS) Instances | https://developer.salesforce.com/docs/commerce/sfra/guide/sfnext-ods-security-rules.md |
-| Configure Checkout for Storefront Next | https://developer.salesforce.com/docs/commerce/sfra/guide/sfnext-one-click-checkout.md |
+| Streamline Checkout with One-Time Passwords | https://developer.salesforce.com/docs/commerce/sfra/guide/sfnext-one-click-checkout.md |
 | Integrate Storefront Next with Salesforce Order Management | https://developer.salesforce.com/docs/commerce/sfra/guide/sfnext-order-mgmt.md |
 | Manage Content for Site-Wide Regions with Content Blocks | https://developer.salesforce.com/docs/commerce/sfra/guide/sfnext-page-designer-content-blocks.md |
-| Migrate Content Slots from SFRA to Storefront Next | https://developer.salesforce.com/docs/commerce/sfra/guide/sfnext-page-designer-content-slots.md |
 | Page Designer Content Management for Merchants | https://developer.salesforce.com/docs/commerce/sfra/guide/sfnext-page-designer-customize-sf.md |
 | Page Designer Integration with Storefront Next | https://developer.salesforce.com/docs/commerce/sfra/guide/sfnext-page-designer.md |
 | Passwordless Login with Passkeys for Storefront Next | https://developer.salesforce.com/docs/commerce/sfra/guide/sfnext-passkey-login.md |
@@ -3337,12 +3392,14 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Traffic Management for Flash Sales | https://developer.salesforce.com/docs/commerce/sfra/guide/traffic-management-sk.md |
 | Troubleshoot | https://developer.salesforce.com/docs/commerce/sfra/guide/troubleshoot.md |
 | Checkout Session Authentication | https://developer.salesforce.com/docs/commerce/sfra/guide/ucp-authentication.md |
+| Catalog Lookup | https://developer.salesforce.com/docs/commerce/sfra/guide/ucp-catalog-lookup.md |
 | Configuration and Discovery | https://developer.salesforce.com/docs/commerce/sfra/guide/ucp-configuration.md |
 | Enabling Google as a Platform | https://developer.salesforce.com/docs/commerce/sfra/guide/ucp-google-gmc-configuration.md |
 | Implementation Considerations | https://developer.salesforce.com/docs/commerce/sfra/guide/ucp-implementation-considerations.md |
 | Universal Commerce Protocol (UCP) Integration | https://developer.salesforce.com/docs/commerce/sfra/guide/ucp-index.md |
 | How the UCP Order Is Built from the Shopper Order Document | https://developer.salesforce.com/docs/commerce/sfra/guide/ucp-order-built-from-shopper-order.md |
 | Order Post-Processing Events | https://developer.salesforce.com/docs/commerce/sfra/guide/ucp-order-post-processing-events.md |
+| Troubleshooting UCP Order Updates | https://developer.salesforce.com/docs/commerce/sfra/guide/ucp-order-troubleshooting.md |
 | UCP Order Updates from Salesforce Order Management | https://developer.salesforce.com/docs/commerce/sfra/guide/ucp-salesforce-oms-order-updates.md |
 | Technical Audit | https://developer.salesforce.com/docs/commerce/sfra/guide/ucp-technical-audit.md |
 | Transaction Management | https://developer.salesforce.com/docs/commerce/sfra/guide/ucp-transaction-management.md |
@@ -3374,7 +3431,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Marketplace Integration Toolkit Configuration | https://developer.salesforce.com/docs/commerce/marketplace/guide/marketplace-toolkit-config.md |
 | About the API | https://developer.salesforce.com/docs/commerce/marketplace/references/marketplace-about/about.md |
 
-## Agentforce Commerce Vibes (679 pages)
+## Agentforce Commerce Vibes (689 pages)
 
 | Page | URL |
 |---|---|
@@ -3449,6 +3506,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Customer Service Center | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/b2c-customer-service-center.md |
 | Customizable Grids | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/b2c-customizable-grids.md |
 | Customize Business Manager | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/b2c-customize-business-manager.md |
+| Customize Checkout | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/b2c-customizing-checkout.md |
 | Customize SFRA | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/b2c-customizing-sfra.md |
 | Delfile.ds | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/b2c-del-file-ds.md |
 | Development Best Practices | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/b2c-dev-best-practices.md |
@@ -3531,6 +3589,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Explicit Recommendations | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/b2c-recommendations-for-developers.md |
 | RenameFile.ds | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/b2c-rename-file-ds.md |
 | Reporting to Support | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/b2c-reporting-to-support.md |
+| Reserving Basket Inventory | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/b2c-reserving-basket-inventory.md |
 | Search and Navigation Implementation Considerations | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/b2c-search-and-navigation-implementation-considerations.md |
 | Search and Navigation | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/b2c-search-and-navigation.md |
 | Set Up Search Mode A/B Testing | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/b2c-search-mode-ab-testing.md |
@@ -3546,6 +3605,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | SFRA Modules | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/b2c-sfra-modules.md |
 | SFRA Standards Compliance | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/b2c-sfra-standards-compliance.md |
 | SFRA Versions and Releases | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/b2c-sfra-versions.md |
+| Build a Cartridge to Integrate Express Checkout with the B2C Shopper Agent on SFRA Storefronts | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/b2c-shopper-agent-express-checkout-cartridge.md |
 | Site Performance | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/b2c-site-performance.md |
 | Specify Customer Service Center Settings | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/b2c-specifying-customer-service-center-settings.md |
 | Start Customer Service Center | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/b2c-starting-customer-service-center.md |
@@ -3647,11 +3707,13 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Announcements | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/doc-announcement.md |
 | CDN Routing Rules for Hybrid Implementations | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/ecdn-rules-for-phased-headless-rollout.md |
 | Einstein Activities for Hybrid Implementations | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/einstein-activities-for-phased-headless-rollouts.md |
+| Track Shopper Activity with Einstein Events | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/einstein-analytics-storefronts.md |
 | Enable Your Merchant Team | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/enable-merchant-team.md |
 | Access Protected Resources | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/env-var-3rd-party-CMS.md |
 | Use Environment Variables in React.js | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/env-var-feature-access.md |
 | Environment Variables | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/environment-variables.md |
 | HTTP Status Codes and Errors | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/error-response-codes.md |
+| Integrate Express Checkout with the B2C Shopper Agent on PWA Kit Storefronts | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/express-checkout.md |
 | Extend | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/extend.md |
 | Extensibility via Hooks | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/extensibility_via_hooks.md |
 | Fraud Commerce Apps | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/fraud.md |
@@ -3813,6 +3875,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Remote Includes | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/remote-includes.md |
 | Rendering | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/rendering.md |
 | Reports & Dashboards | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/reports-and-dashboards.md |
+| How Reports & Dashboards Counts Visits | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/reports-dashboards-visits.md |
 | SCAPI Response Compression | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/response-compression.md |
 | Maintenance Response Codes | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/response-handling.md |
 | Retail React App | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/retail-react-app.md |
@@ -3840,8 +3903,11 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Build the Shopping Experience | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/sfnext-build-shopping-section.md |
 | Build Tools | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/sfnext-build-tools.md |
 | Content Caching | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/sfnext-caching-content.md |
+| Configure and Customize Checkout | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/sfnext-checkout-section.md |
 | CLI Reference | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/sfnext-cli.md |
+| Use Client Context Tokens for Guest Shoppers | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/sfnext-client-context-tokens.md |
 | Customization Best Practices and Upgrades | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/sfnext-component-extend-upgrade.md |
+| Show Contentful Content on Storefront Next Pages | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/sfnext-contentful-app.md |
 | Add a Component That Fetches Data | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/sfnext-customize-data.md |
 | Customize Storefront Next | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/sfnext-customize-sf.md |
 | Add a Page and a Component | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/sfnext-customize.md |
@@ -3896,10 +3962,9 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Deploy and Manage Storefront Next on Managed Runtime | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/sfnext-mrt-section.md |
 | Configure Multisite URLs | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/sfnext-multi-site.md |
 | Default Security Rules on On-Demand Sandbox (ODS) Instances | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/sfnext-ods-security-rules.md |
-| Configure Checkout for Storefront Next | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/sfnext-one-click-checkout.md |
+| Streamline Checkout with One-Time Passwords | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/sfnext-one-click-checkout.md |
 | Integrate Storefront Next with Salesforce Order Management | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/sfnext-order-mgmt.md |
 | Manage Content for Site-Wide Regions with Content Blocks | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/sfnext-page-designer-content-blocks.md |
-| Migrate Content Slots from SFRA to Storefront Next | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/sfnext-page-designer-content-slots.md |
 | Page Designer Content Management for Merchants | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/sfnext-page-designer-customize-sf.md |
 | Page Designer Integration with Storefront Next | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/sfnext-page-designer.md |
 | Passwordless Login with Passkeys for Storefront Next | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/sfnext-passkey-login.md |
@@ -4030,12 +4095,14 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Traffic Management for Flash Sales | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/traffic-management-sk.md |
 | Troubleshoot | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/troubleshoot.md |
 | Checkout Session Authentication | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/ucp-authentication.md |
+| Catalog Lookup | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/ucp-catalog-lookup.md |
 | Configuration and Discovery | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/ucp-configuration.md |
 | Enabling Google as a Platform | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/ucp-google-gmc-configuration.md |
 | Implementation Considerations | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/ucp-implementation-considerations.md |
 | Universal Commerce Protocol (UCP) Integration | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/ucp-index.md |
 | How the UCP Order Is Built from the Shopper Order Document | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/ucp-order-built-from-shopper-order.md |
 | Order Post-Processing Events | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/ucp-order-post-processing-events.md |
+| Troubleshooting UCP Order Updates | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/ucp-order-troubleshooting.md |
 | UCP Order Updates from Salesforce Order Management | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/ucp-salesforce-oms-order-updates.md |
 | Technical Audit | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/ucp-technical-audit.md |
 | Transaction Management | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/ucp-transaction-management.md |
@@ -4058,7 +4125,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Why Use SCAPI | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/why-use-scapi.md |
 | Build Baskets and Place Orders | https://developer.salesforce.com/docs/commerce/commerce-vibes/guide/work-with-baskets-orders.md |
 
-## Storefront Next (679 pages)
+## Storefront Next (689 pages)
 
 | Page | URL |
 |---|---|
@@ -4133,6 +4200,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Customer Service Center | https://developer.salesforce.com/docs/commerce/sfnext/guide/b2c-customer-service-center.md |
 | Customizable Grids | https://developer.salesforce.com/docs/commerce/sfnext/guide/b2c-customizable-grids.md |
 | Customize Business Manager | https://developer.salesforce.com/docs/commerce/sfnext/guide/b2c-customize-business-manager.md |
+| Customize Checkout | https://developer.salesforce.com/docs/commerce/sfnext/guide/b2c-customizing-checkout.md |
 | Customize SFRA | https://developer.salesforce.com/docs/commerce/sfnext/guide/b2c-customizing-sfra.md |
 | Delfile.ds | https://developer.salesforce.com/docs/commerce/sfnext/guide/b2c-del-file-ds.md |
 | Development Best Practices | https://developer.salesforce.com/docs/commerce/sfnext/guide/b2c-dev-best-practices.md |
@@ -4215,6 +4283,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Explicit Recommendations | https://developer.salesforce.com/docs/commerce/sfnext/guide/b2c-recommendations-for-developers.md |
 | RenameFile.ds | https://developer.salesforce.com/docs/commerce/sfnext/guide/b2c-rename-file-ds.md |
 | Reporting to Support | https://developer.salesforce.com/docs/commerce/sfnext/guide/b2c-reporting-to-support.md |
+| Reserving Basket Inventory | https://developer.salesforce.com/docs/commerce/sfnext/guide/b2c-reserving-basket-inventory.md |
 | Search and Navigation Implementation Considerations | https://developer.salesforce.com/docs/commerce/sfnext/guide/b2c-search-and-navigation-implementation-considerations.md |
 | Search and Navigation | https://developer.salesforce.com/docs/commerce/sfnext/guide/b2c-search-and-navigation.md |
 | Set Up Search Mode A/B Testing | https://developer.salesforce.com/docs/commerce/sfnext/guide/b2c-search-mode-ab-testing.md |
@@ -4230,6 +4299,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | SFRA Modules | https://developer.salesforce.com/docs/commerce/sfnext/guide/b2c-sfra-modules.md |
 | SFRA Standards Compliance | https://developer.salesforce.com/docs/commerce/sfnext/guide/b2c-sfra-standards-compliance.md |
 | SFRA Versions and Releases | https://developer.salesforce.com/docs/commerce/sfnext/guide/b2c-sfra-versions.md |
+| Build a Cartridge to Integrate Express Checkout with the B2C Shopper Agent on SFRA Storefronts | https://developer.salesforce.com/docs/commerce/sfnext/guide/b2c-shopper-agent-express-checkout-cartridge.md |
 | Site Performance | https://developer.salesforce.com/docs/commerce/sfnext/guide/b2c-site-performance.md |
 | Specify Customer Service Center Settings | https://developer.salesforce.com/docs/commerce/sfnext/guide/b2c-specifying-customer-service-center-settings.md |
 | Start Customer Service Center | https://developer.salesforce.com/docs/commerce/sfnext/guide/b2c-starting-customer-service-center.md |
@@ -4331,11 +4401,13 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Announcements | https://developer.salesforce.com/docs/commerce/sfnext/guide/doc-announcement.md |
 | CDN Routing Rules for Hybrid Implementations | https://developer.salesforce.com/docs/commerce/sfnext/guide/ecdn-rules-for-phased-headless-rollout.md |
 | Einstein Activities for Hybrid Implementations | https://developer.salesforce.com/docs/commerce/sfnext/guide/einstein-activities-for-phased-headless-rollouts.md |
+| Track Shopper Activity with Einstein Events | https://developer.salesforce.com/docs/commerce/sfnext/guide/einstein-analytics-storefronts.md |
 | Enable Your Merchant Team | https://developer.salesforce.com/docs/commerce/sfnext/guide/enable-merchant-team.md |
 | Access Protected Resources | https://developer.salesforce.com/docs/commerce/sfnext/guide/env-var-3rd-party-CMS.md |
 | Use Environment Variables in React.js | https://developer.salesforce.com/docs/commerce/sfnext/guide/env-var-feature-access.md |
 | Environment Variables | https://developer.salesforce.com/docs/commerce/sfnext/guide/environment-variables.md |
 | HTTP Status Codes and Errors | https://developer.salesforce.com/docs/commerce/sfnext/guide/error-response-codes.md |
+| Integrate Express Checkout with the B2C Shopper Agent on PWA Kit Storefronts | https://developer.salesforce.com/docs/commerce/sfnext/guide/express-checkout.md |
 | Extend | https://developer.salesforce.com/docs/commerce/sfnext/guide/extend.md |
 | Extensibility via Hooks | https://developer.salesforce.com/docs/commerce/sfnext/guide/extensibility_via_hooks.md |
 | Fraud Commerce Apps | https://developer.salesforce.com/docs/commerce/sfnext/guide/fraud.md |
@@ -4497,6 +4569,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Remote Includes | https://developer.salesforce.com/docs/commerce/sfnext/guide/remote-includes.md |
 | Rendering | https://developer.salesforce.com/docs/commerce/sfnext/guide/rendering.md |
 | Reports & Dashboards | https://developer.salesforce.com/docs/commerce/sfnext/guide/reports-and-dashboards.md |
+| How Reports & Dashboards Counts Visits | https://developer.salesforce.com/docs/commerce/sfnext/guide/reports-dashboards-visits.md |
 | SCAPI Response Compression | https://developer.salesforce.com/docs/commerce/sfnext/guide/response-compression.md |
 | Maintenance Response Codes | https://developer.salesforce.com/docs/commerce/sfnext/guide/response-handling.md |
 | Retail React App | https://developer.salesforce.com/docs/commerce/sfnext/guide/retail-react-app.md |
@@ -4524,8 +4597,11 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Build the Shopping Experience | https://developer.salesforce.com/docs/commerce/sfnext/guide/sfnext-build-shopping-section.md |
 | Build Tools | https://developer.salesforce.com/docs/commerce/sfnext/guide/sfnext-build-tools.md |
 | Content Caching | https://developer.salesforce.com/docs/commerce/sfnext/guide/sfnext-caching-content.md |
+| Configure and Customize Checkout | https://developer.salesforce.com/docs/commerce/sfnext/guide/sfnext-checkout-section.md |
 | CLI Reference | https://developer.salesforce.com/docs/commerce/sfnext/guide/sfnext-cli.md |
+| Use Client Context Tokens for Guest Shoppers | https://developer.salesforce.com/docs/commerce/sfnext/guide/sfnext-client-context-tokens.md |
 | Customization Best Practices and Upgrades | https://developer.salesforce.com/docs/commerce/sfnext/guide/sfnext-component-extend-upgrade.md |
+| Show Contentful Content on Storefront Next Pages | https://developer.salesforce.com/docs/commerce/sfnext/guide/sfnext-contentful-app.md |
 | Add a Component That Fetches Data | https://developer.salesforce.com/docs/commerce/sfnext/guide/sfnext-customize-data.md |
 | Customize Storefront Next | https://developer.salesforce.com/docs/commerce/sfnext/guide/sfnext-customize-sf.md |
 | Add a Page and a Component | https://developer.salesforce.com/docs/commerce/sfnext/guide/sfnext-customize.md |
@@ -4580,10 +4656,9 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Deploy and Manage Storefront Next on Managed Runtime | https://developer.salesforce.com/docs/commerce/sfnext/guide/sfnext-mrt-section.md |
 | Configure Multisite URLs | https://developer.salesforce.com/docs/commerce/sfnext/guide/sfnext-multi-site.md |
 | Default Security Rules on On-Demand Sandbox (ODS) Instances | https://developer.salesforce.com/docs/commerce/sfnext/guide/sfnext-ods-security-rules.md |
-| Configure Checkout for Storefront Next | https://developer.salesforce.com/docs/commerce/sfnext/guide/sfnext-one-click-checkout.md |
+| Streamline Checkout with One-Time Passwords | https://developer.salesforce.com/docs/commerce/sfnext/guide/sfnext-one-click-checkout.md |
 | Integrate Storefront Next with Salesforce Order Management | https://developer.salesforce.com/docs/commerce/sfnext/guide/sfnext-order-mgmt.md |
 | Manage Content for Site-Wide Regions with Content Blocks | https://developer.salesforce.com/docs/commerce/sfnext/guide/sfnext-page-designer-content-blocks.md |
-| Migrate Content Slots from SFRA to Storefront Next | https://developer.salesforce.com/docs/commerce/sfnext/guide/sfnext-page-designer-content-slots.md |
 | Page Designer Content Management for Merchants | https://developer.salesforce.com/docs/commerce/sfnext/guide/sfnext-page-designer-customize-sf.md |
 | Page Designer Integration with Storefront Next | https://developer.salesforce.com/docs/commerce/sfnext/guide/sfnext-page-designer.md |
 | Passwordless Login with Passkeys for Storefront Next | https://developer.salesforce.com/docs/commerce/sfnext/guide/sfnext-passkey-login.md |
@@ -4714,12 +4789,14 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Traffic Management for Flash Sales | https://developer.salesforce.com/docs/commerce/sfnext/guide/traffic-management-sk.md |
 | Troubleshoot | https://developer.salesforce.com/docs/commerce/sfnext/guide/troubleshoot.md |
 | Checkout Session Authentication | https://developer.salesforce.com/docs/commerce/sfnext/guide/ucp-authentication.md |
+| Catalog Lookup | https://developer.salesforce.com/docs/commerce/sfnext/guide/ucp-catalog-lookup.md |
 | Configuration and Discovery | https://developer.salesforce.com/docs/commerce/sfnext/guide/ucp-configuration.md |
 | Enabling Google as a Platform | https://developer.salesforce.com/docs/commerce/sfnext/guide/ucp-google-gmc-configuration.md |
 | Implementation Considerations | https://developer.salesforce.com/docs/commerce/sfnext/guide/ucp-implementation-considerations.md |
 | Universal Commerce Protocol (UCP) Integration | https://developer.salesforce.com/docs/commerce/sfnext/guide/ucp-index.md |
 | How the UCP Order Is Built from the Shopper Order Document | https://developer.salesforce.com/docs/commerce/sfnext/guide/ucp-order-built-from-shopper-order.md |
 | Order Post-Processing Events | https://developer.salesforce.com/docs/commerce/sfnext/guide/ucp-order-post-processing-events.md |
+| Troubleshooting UCP Order Updates | https://developer.salesforce.com/docs/commerce/sfnext/guide/ucp-order-troubleshooting.md |
 | UCP Order Updates from Salesforce Order Management | https://developer.salesforce.com/docs/commerce/sfnext/guide/ucp-salesforce-oms-order-updates.md |
 | Technical Audit | https://developer.salesforce.com/docs/commerce/sfnext/guide/ucp-technical-audit.md |
 | Transaction Management | https://developer.salesforce.com/docs/commerce/sfnext/guide/ucp-transaction-management.md |
@@ -4742,7 +4819,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Why Use SCAPI | https://developer.salesforce.com/docs/commerce/sfnext/guide/why-use-scapi.md |
 | Build Baskets and Place Orders | https://developer.salesforce.com/docs/commerce/sfnext/guide/work-with-baskets-orders.md |
 
-## Composable Storefront (682 pages)
+## Composable Storefront (692 pages)
 
 | Page | URL |
 |---|---|
@@ -4817,6 +4894,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Customer Service Center | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/b2c-customer-service-center.md |
 | Customizable Grids | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/b2c-customizable-grids.md |
 | Customize Business Manager | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/b2c-customize-business-manager.md |
+| Customize Checkout | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/b2c-customizing-checkout.md |
 | Customize SFRA | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/b2c-customizing-sfra.md |
 | Delfile.ds | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/b2c-del-file-ds.md |
 | Development Best Practices | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/b2c-dev-best-practices.md |
@@ -4899,6 +4977,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Explicit Recommendations | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/b2c-recommendations-for-developers.md |
 | RenameFile.ds | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/b2c-rename-file-ds.md |
 | Reporting to Support | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/b2c-reporting-to-support.md |
+| Reserving Basket Inventory | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/b2c-reserving-basket-inventory.md |
 | Search and Navigation Implementation Considerations | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/b2c-search-and-navigation-implementation-considerations.md |
 | Search and Navigation | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/b2c-search-and-navigation.md |
 | Set Up Search Mode A/B Testing | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/b2c-search-mode-ab-testing.md |
@@ -4914,6 +4993,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | SFRA Modules | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/b2c-sfra-modules.md |
 | SFRA Standards Compliance | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/b2c-sfra-standards-compliance.md |
 | SFRA Versions and Releases | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/b2c-sfra-versions.md |
+| Build a Cartridge to Integrate Express Checkout with the B2C Shopper Agent on SFRA Storefronts | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/b2c-shopper-agent-express-checkout-cartridge.md |
 | Site Performance | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/b2c-site-performance.md |
 | Specify Customer Service Center Settings | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/b2c-specifying-customer-service-center-settings.md |
 | Start Customer Service Center | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/b2c-starting-customer-service-center.md |
@@ -5015,11 +5095,13 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Announcements | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/doc-announcement.md |
 | CDN Routing Rules for Hybrid Implementations | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/ecdn-rules-for-phased-headless-rollout.md |
 | Einstein Activities for Hybrid Implementations | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/einstein-activities-for-phased-headless-rollouts.md |
+| Track Shopper Activity with Einstein Events | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/einstein-analytics-storefronts.md |
 | Enable Your Merchant Team | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/enable-merchant-team.md |
 | Access Protected Resources | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/env-var-3rd-party-CMS.md |
 | Use Environment Variables in React.js | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/env-var-feature-access.md |
 | Environment Variables | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/environment-variables.md |
 | HTTP Status Codes and Errors | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/error-response-codes.md |
+| Integrate Express Checkout with the B2C Shopper Agent on PWA Kit Storefronts | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/express-checkout.md |
 | Extend | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/extend.md |
 | Extensibility via Hooks | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/extensibility_via_hooks.md |
 | Fraud Commerce Apps | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/fraud.md |
@@ -5181,6 +5263,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Remote Includes | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/remote-includes.md |
 | Rendering | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/rendering.md |
 | Reports & Dashboards | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/reports-and-dashboards.md |
+| How Reports & Dashboards Counts Visits | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/reports-dashboards-visits.md |
 | SCAPI Response Compression | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/response-compression.md |
 | Maintenance Response Codes | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/response-handling.md |
 | Retail React App | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/retail-react-app.md |
@@ -5208,8 +5291,11 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Build the Shopping Experience | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/sfnext-build-shopping-section.md |
 | Build Tools | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/sfnext-build-tools.md |
 | Content Caching | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/sfnext-caching-content.md |
+| Configure and Customize Checkout | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/sfnext-checkout-section.md |
 | CLI Reference | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/sfnext-cli.md |
+| Use Client Context Tokens for Guest Shoppers | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/sfnext-client-context-tokens.md |
 | Customization Best Practices and Upgrades | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/sfnext-component-extend-upgrade.md |
+| Show Contentful Content on Storefront Next Pages | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/sfnext-contentful-app.md |
 | Add a Component That Fetches Data | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/sfnext-customize-data.md |
 | Customize Storefront Next | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/sfnext-customize-sf.md |
 | Add a Page and a Component | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/sfnext-customize.md |
@@ -5264,10 +5350,9 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Deploy and Manage Storefront Next on Managed Runtime | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/sfnext-mrt-section.md |
 | Configure Multisite URLs | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/sfnext-multi-site.md |
 | Default Security Rules on On-Demand Sandbox (ODS) Instances | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/sfnext-ods-security-rules.md |
-| Configure Checkout for Storefront Next | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/sfnext-one-click-checkout.md |
+| Streamline Checkout with One-Time Passwords | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/sfnext-one-click-checkout.md |
 | Integrate Storefront Next with Salesforce Order Management | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/sfnext-order-mgmt.md |
 | Manage Content for Site-Wide Regions with Content Blocks | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/sfnext-page-designer-content-blocks.md |
-| Migrate Content Slots from SFRA to Storefront Next | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/sfnext-page-designer-content-slots.md |
 | Page Designer Content Management for Merchants | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/sfnext-page-designer-customize-sf.md |
 | Page Designer Integration with Storefront Next | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/sfnext-page-designer.md |
 | Passwordless Login with Passkeys for Storefront Next | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/sfnext-passkey-login.md |
@@ -5398,12 +5483,14 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Traffic Management for Flash Sales | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/traffic-management-sk.md |
 | Troubleshoot | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/troubleshoot.md |
 | Checkout Session Authentication | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/ucp-authentication.md |
+| Catalog Lookup | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/ucp-catalog-lookup.md |
 | Configuration and Discovery | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/ucp-configuration.md |
 | Enabling Google as a Platform | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/ucp-google-gmc-configuration.md |
 | Implementation Considerations | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/ucp-implementation-considerations.md |
 | Universal Commerce Protocol (UCP) Integration | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/ucp-index.md |
 | How the UCP Order Is Built from the Shopper Order Document | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/ucp-order-built-from-shopper-order.md |
 | Order Post-Processing Events | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/ucp-order-post-processing-events.md |
+| Troubleshooting UCP Order Updates | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/ucp-order-troubleshooting.md |
 | UCP Order Updates from Salesforce Order Management | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/ucp-salesforce-oms-order-updates.md |
 | Technical Audit | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/ucp-technical-audit.md |
 | Transaction Management | https://developer.salesforce.com/docs/commerce/pwa-kit-managed-runtime/guide/ucp-transaction-management.md |
@@ -5440,7 +5527,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Mock the Base Apex Class | https://developer.salesforce.com/docs/commerce/extensions/guide/mock-the-base-apex-class.md |
 | Write Tests for an Extension Provider | https://developer.salesforce.com/docs/commerce/extensions/guide/write-tests-for-an-extension-provider.md |
 
-## B2B Commerce Developer Guide (1402 pages)
+## B2B Commerce Developer Guide (1423 pages)
 
 | Page | URL |
 |---|---|
@@ -5598,6 +5685,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Address | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/Address.md |
 | AdjustmentAmountScopeEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/AdjustmentAmountScopeEnum.md |
 | AdjustmentTypeEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/AdjustmentTypeEnum.md |
+| AssociatedItemPricingEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/AssociatedItemPricingEnum.md |
 | BaseEndpointExtension (Beta) | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/BaseEndpointExtension.md |
 | BatchInput | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/BatchInput.md |
 | BatchResult | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/BatchResult.md |
@@ -5634,6 +5722,8 @@ Full link list extracted programmatically from the live source file (6864 page l
 | CartDeliveryGroupMethodAdjList | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/CartDeliveryGroupMethodAdjList.md |
 | CartDeliveryGroupMethodList | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/CartDeliveryGroupMethodList.md |
 | CartItem | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/CartItem.md |
+| CartItemAttribute | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/CartItemAttribute.md |
+| CartItemAttributeList | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/CartItemAttributeList.md |
 | CartItemChange | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/CartItemChange.md |
 | CartItemList | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/CartItemList.md |
 | CartItemPriceAdjustment | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/CartItemPriceAdjustment.md |
@@ -5653,6 +5743,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | ClassTaxesResponse | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/ClassTaxesResponse.md |
 | ClassTaxesResponseCollection | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/ClassTaxesResponseCollection.md |
 | CommerceInventoryService | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/CommerceInventoryService.md |
+| ConfigureDuringSaleEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/ConfigureDuringSaleEnum.md |
 | Connect API Endpoint Reference | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/connectapi-reference.md |
 | ConnectApiException | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/ConnectApiException.md |
 | ConnectUtilities | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/ConnectUtilities.md |
@@ -5712,9 +5803,11 @@ Full link list extracted programmatically from the live source file (6864 page l
 | ProductIdCollection | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/ProductIdCollection.md |
 | PromotionsCartCalculator | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/PromotionsCartCalculator.md |
 | PsmIDCollection | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/PsmIDCollection.md |
+| QuantityScaleMethodEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/QuantityScaleMethodEnum.md |
 | RateLimitException | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/RateLimitException.md |
 | Reason | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/Reason.md |
 | ReservationChangeType | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/ReservationChangeType.md |
+| RoundingMethodEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/RoundingMethodEnum.md |
 | SalesItemTypeEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/SalesItemTypeEnum.md |
 | SellingModelType | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/SellingModelType.md |
 | ShippingCartCalculator | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/ShippingCartCalculator.md |
@@ -6368,6 +6461,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Address | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v65.0/Address.md |
 | AdjustmentAmountScopeEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v65.0/AdjustmentAmountScopeEnum.md |
 | AdjustmentTypeEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v65.0/AdjustmentTypeEnum.md |
+| AssociatedItemPricingEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v65.0/AssociatedItemPricingEnum.md |
 | BaseEndpointExtension (Beta) | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v65.0/BaseEndpointExtension.md |
 | BatchInput | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v65.0/BatchInput.md |
 | BatchResult | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v65.0/BatchResult.md |
@@ -6423,6 +6517,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | ClassTaxesResponse | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v65.0/ClassTaxesResponse.md |
 | ClassTaxesResponseCollection | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v65.0/ClassTaxesResponseCollection.md |
 | CommerceInventoryService | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v65.0/CommerceInventoryService.md |
+| ConfigureDuringSaleEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v65.0/ConfigureDuringSaleEnum.md |
 | Connect API Endpoint Reference | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v65.0/connectapi-reference.md |
 | ConnectApiException | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v65.0/ConnectApiException.md |
 | ConnectUtilities | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v65.0/ConnectUtilities.md |
@@ -6482,6 +6577,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | ProductIdCollection | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v65.0/ProductIdCollection.md |
 | PromotionsCartCalculator | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v65.0/PromotionsCartCalculator.md |
 | PsmIDCollection | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v65.0/PsmIDCollection.md |
+| QuantityScaleMethodEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v65.0/QuantityScaleMethodEnum.md |
 | RateLimitException | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v65.0/RateLimitException.md |
 | Reason | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v65.0/Reason.md |
 | ReservationChangeType | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v65.0/ReservationChangeType.md |
@@ -6528,6 +6624,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Address | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/Address.md |
 | AdjustmentAmountScopeEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/AdjustmentAmountScopeEnum.md |
 | AdjustmentTypeEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/AdjustmentTypeEnum.md |
+| AssociatedItemPricingEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/AssociatedItemPricingEnum.md |
 | BaseEndpointExtension (Beta) | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/BaseEndpointExtension.md |
 | BatchInput | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/BatchInput.md |
 | BatchResult | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/BatchResult.md |
@@ -6564,6 +6661,8 @@ Full link list extracted programmatically from the live source file (6864 page l
 | CartDeliveryGroupMethodAdjList | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/CartDeliveryGroupMethodAdjList.md |
 | CartDeliveryGroupMethodList | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/CartDeliveryGroupMethodList.md |
 | CartItem | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/CartItem.md |
+| CartItemAttribute | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/CartItemAttribute.md |
+| CartItemAttributeList | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/CartItemAttributeList.md |
 | CartItemChange | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/CartItemChange.md |
 | CartItemList | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/CartItemList.md |
 | CartItemPriceAdjustment | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/CartItemPriceAdjustment.md |
@@ -6583,6 +6682,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | ClassTaxesResponse | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/ClassTaxesResponse.md |
 | ClassTaxesResponseCollection | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/ClassTaxesResponseCollection.md |
 | CommerceInventoryService | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/CommerceInventoryService.md |
+| ConfigureDuringSaleEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/ConfigureDuringSaleEnum.md |
 | Connect API Endpoint Reference | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/connectapi-reference.md |
 | ConnectApiException | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/ConnectApiException.md |
 | ConnectUtilities | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/ConnectUtilities.md |
@@ -6642,9 +6742,11 @@ Full link list extracted programmatically from the live source file (6864 page l
 | ProductIdCollection | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/ProductIdCollection.md |
 | PromotionsCartCalculator | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/PromotionsCartCalculator.md |
 | PsmIDCollection | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/PsmIDCollection.md |
+| QuantityScaleMethodEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/QuantityScaleMethodEnum.md |
 | RateLimitException | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/RateLimitException.md |
 | Reason | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/Reason.md |
 | ReservationChangeType | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/ReservationChangeType.md |
+| RoundingMethodEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/RoundingMethodEnum.md |
 | SalesItemTypeEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/SalesItemTypeEnum.md |
 | SellingModelType | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/SellingModelType.md |
 | ShippingCartCalculator | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v66.0/ShippingCartCalculator.md |
@@ -6688,6 +6790,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Address | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/Address.md |
 | AdjustmentAmountScopeEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/AdjustmentAmountScopeEnum.md |
 | AdjustmentTypeEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/AdjustmentTypeEnum.md |
+| AssociatedItemPricingEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/AssociatedItemPricingEnum.md |
 | BaseEndpointExtension (Beta) | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/BaseEndpointExtension.md |
 | BatchInput | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/BatchInput.md |
 | BatchResult | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/BatchResult.md |
@@ -6724,6 +6827,8 @@ Full link list extracted programmatically from the live source file (6864 page l
 | CartDeliveryGroupMethodAdjList | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/CartDeliveryGroupMethodAdjList.md |
 | CartDeliveryGroupMethodList | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/CartDeliveryGroupMethodList.md |
 | CartItem | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/CartItem.md |
+| CartItemAttribute | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/CartItemAttribute.md |
+| CartItemAttributeList | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/CartItemAttributeList.md |
 | CartItemChange | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/CartItemChange.md |
 | CartItemList | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/CartItemList.md |
 | CartItemPriceAdjustment | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/CartItemPriceAdjustment.md |
@@ -6743,6 +6848,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | ClassTaxesResponse | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/ClassTaxesResponse.md |
 | ClassTaxesResponseCollection | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/ClassTaxesResponseCollection.md |
 | CommerceInventoryService | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/CommerceInventoryService.md |
+| ConfigureDuringSaleEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/ConfigureDuringSaleEnum.md |
 | Connect API Endpoint Reference | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/connectapi-reference.md |
 | ConnectApiException | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/ConnectApiException.md |
 | ConnectUtilities | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/ConnectUtilities.md |
@@ -6802,9 +6908,11 @@ Full link list extracted programmatically from the live source file (6864 page l
 | ProductIdCollection | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/ProductIdCollection.md |
 | PromotionsCartCalculator | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/PromotionsCartCalculator.md |
 | PsmIDCollection | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/PsmIDCollection.md |
+| QuantityScaleMethodEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/QuantityScaleMethodEnum.md |
 | RateLimitException | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/RateLimitException.md |
 | Reason | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/Reason.md |
 | ReservationChangeType | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/ReservationChangeType.md |
+| RoundingMethodEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/RoundingMethodEnum.md |
 | SalesItemTypeEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/SalesItemTypeEnum.md |
 | SellingModelType | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/SellingModelType.md |
 | ShippingCartCalculator | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/ShippingCartCalculator.md |
@@ -6847,7 +6955,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | WebStoreTypeEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/v67.0/WebStoreTypeEnum.md |
 | WebStoreTypeEnum | https://developer.salesforce.com/docs/commerce/salesforce-commerce/references/comm-apex-reference/WebStoreTypeEnum.md |
 
-## Point of Sale for Developers (46 pages)
+## Point of Sale for Developers (47 pages)
 
 | Page | URL |
 |---|---|
@@ -6868,6 +6976,7 @@ Full link list extracted programmatically from the live source file (6864 page l
 | Export Data When Suspending and Voiding Carts | https://developer.salesforce.com/docs/commerce/retail-cloud/guide/export-data-when-suspending-voiding-carts.md |
 | Export the Transaction Log (TLog) | https://developer.salesforce.com/docs/commerce/retail-cloud/guide/export-tlog.md |
 | External API Access Guide for Hyperforce Users | https://developer.salesforce.com/docs/commerce/retail-cloud/guide/external-api-access-guide-for-hyperforce-users.md |
+| Set Up Fiscal Integration Using SPI | https://developer.salesforce.com/docs/commerce/retail-cloud/guide/fiscal-integration-via-spi.md |
 | Get Order SPI Reference | https://developer.salesforce.com/docs/commerce/retail-cloud/guide/get-order-spi-reference.md |
 | Get Started | https://developer.salesforce.com/docs/commerce/retail-cloud/guide/get-started.md |
 | Integration Fundamentals | https://developer.salesforce.com/docs/commerce/retail-cloud/guide/integration-fundamentals.md |

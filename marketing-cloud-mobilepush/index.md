@@ -2,9 +2,9 @@
 
 Source: [llms-marketing-cloud-mobilepush.txt](https://developer.salesforce.com/docs/llms-marketing-cloud-mobilepush.txt).
 
-Full link list extracted programmatically from the live source file (607 page links across 1 sections). Last refreshed 2026-11-06 by `scripts/refresh_from_llms.py`.
+Full link list extracted programmatically from the live source file (628 page links across 1 sections). Last refreshed 2026-12-30 by `scripts/refresh_from_llms.py`.
 
-## Salesforce Engagement SDK (607 pages)
+## Salesforce Engagement SDK (628 pages)
 
 | Page | URL |
 |---|---|
@@ -29,9 +29,11 @@ Full link list extracted programmatically from the live source file (607 page li
 | Before You Begin | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/engagement_sdk_guides_before_you_begin.md |
 | API Reference | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/flutter-api-reference.md |
 | Installation | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/flutter-install-and-configure.md |
-| Migration Checklist | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/flutter-migration-checklist.md |
+| Upgrade Checklist for Version 2 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/flutter-migration-checklist-v2.md |
+| Upgrade Checklist for Version 1 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/flutter-migration-checklist.md |
 | Flutter Unified Plugin | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/flutter-setup.md |
-| Unified Platform Support | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/hybrid-platform-support-for-unified-mobile-sdk.md |
+| Changelog | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/flutter-unified-plugin-changelog.md |
+| Hybrid Platform Support | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/hybrid-platform-support-for-unified-mobile-sdk.md |
 | Installation | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/install-and-configure.md |
 | Analytics on Android | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_analytics_android_implement.md |
 | Track Cart Contents on Android | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_analytics_android_recommendations_integrate_cart_track.md |
@@ -172,13 +174,16 @@ Full link list extracted programmatically from the live source file (607 page li
 | Upgrade Location Messaging on Android | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_android_v10_location_messaging.md |
 | Upgrade Contact Registration on Android | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_android_v10_register_contacts.md |
 | Upgrade Runtime Toggles on Android | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_android_v10_runtime_toggles.md |
-| Upgrade Android to Version 10 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_android_v10.md |
+| Upgrade Android to SDK Version 10 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_android_v10.md |
 | Upgrade In-App Messaging on Android | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_android_v11_in_app_messaging.md |
 | Update Imports on Android | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_android_v11_update_imports.md |
-| Upgrade Android to Version 11 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_android_v11.md |
-| Upgrade Android to Version 8.2 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_android_v8_2.md |
-| Upgrade Android to Version 8 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_android_v8.md |
-| Upgrade Android to Version 9 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_android_v9.md |
+| Upgrade Android to SDK Version 11 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_android_v11.md |
+| Upgrade Inbox Messaging on Android | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_android_v12_inbox_messaging.md |
+| Update Imports on Android | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_android_v12_update_imports.md |
+| Upgrade Android to SDK Version 12 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_android_v12.md |
+| Upgrade Android to SDK Version 8.2 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_android_v8_2.md |
+| Upgrade Android to SDK Version 8 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_android_v8.md |
+| Upgrade Android to SDK Version 9 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_android_v9.md |
 | Upgrade Analytics on iOS | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_ios_v10_analytics.md |
 | Upgrade CocoaPods Configuration on iOS | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_ios_v10_cocoapods.md |
 | Upgrade Contact Attributes on iOS | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_ios_v10_contact_attributes.md |
@@ -188,14 +193,18 @@ Full link list extracted programmatically from the live source file (607 page li
 | Upgrade Location Messaging on iOS | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_ios_v10_location_messaging.md |
 | Upgrade Contact Registration on iOS | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_ios_v10_register_contacts.md |
 | Upgrade Runtime Toggles on iOS | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_ios_v10_runtime_toggles.md |
-| Upgrade iOS to Version 10 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_ios_v10.md |
+| Upgrade iOS to SDK Version 10 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_ios_v10.md |
 | Upgrade In-App Messaging on iOS | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_ios_v11_in_app_messaging.md |
 | Update Imports on iOS | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_ios_v11_update_imports.md |
-| Upgrade iOS to Version 11 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_ios_v11.md |
-| Upgrade iOS to Version 8 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_ios_v8.md |
-| Upgrade iOS to Version 9 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_ios_v9.md |
+| Upgrade iOS to SDK Version 11 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_ios_v11.md |
+| Upgrade Inbox Messaging on iOS | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_ios_v12_inbox_messaging.md |
+| Update Imports on iOS | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_ios_v12_update_imports.md |
+| Upgrade iOS to SDK Version 12 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_ios_v12.md |
+| Upgrade iOS to SDK Version 8 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_ios_v8.md |
+| Upgrade iOS to SDK Version 9 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_ios_v9.md |
 | Upgrade to SDK Version 10 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_v10.md |
 | Upgrade to SDK Version 11 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_v11.md |
+| Upgrade to SDK Version 12 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_v12.md |
 | Upgrade to SDK Version 8 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_v8.md |
 | Upgrade to SDK Version 9 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade_v9.md |
 | Upgrade the SDK | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_engagement_upgrade.md |
@@ -213,6 +222,9 @@ Full link list extracted programmatically from the live source file (607 page li
 | In-App Messages on Android | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_next_in-app_messages_android.md |
 | In-App Messages on iOS | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_next_in-app_messages_ios.md |
 | In-App Messages | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_next_in-app_messages.md |
+| Implement Mobile Inbox on Android | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_next_inbox_messages_android.md |
+| Implement Mobile Inbox on iOS | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_next_inbox_messages_ios.md |
+| Mobile Inbox | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_next_inbox_messages.md |
 | Integrate the Android SDK | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_next_integrate_android.md |
 | Add SDK Dependencies with CocoaPods | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_next_integrate_ios_cocoapods.md |
 | Configure the SDK for iOS | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_next_integrate_ios_configure.md |
@@ -231,6 +243,7 @@ Full link list extracted programmatically from the live source file (607 page li
 | Enable Push Notifications | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_next_push_notifications_android_enable.md |
 | Request Runtime Notification Permission | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_next_push_notifications_android_permission_request.md |
 | Push Notifications for Android | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_next_push_notifications_android.md |
+| Manage the App Icon Badge | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_next_push_notifications_ios_badging.md |
 | Enable iOS Push Notifications | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_next_push_notifications_ios_enable.md |
 | Display Interactive Notifications | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_next_push_notifications_ios_interactive_notifications.md |
 | Send Rich Notifications | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_next_push_notifications_ios_rich_notifications.md |
@@ -244,12 +257,20 @@ Full link list extracted programmatically from the live source file (607 page li
 | Register Contacts and Devices | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_next_register_contacts_devices.md |
 | Runtime Toggles | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_next_runtime_toggles.md |
 | Use the SDK with Marketing Cloud Next | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/mc_next.md |
-| Migrate to Flutter Unified Plugin | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/migrate-to-flutter-unified-plugin.md |
-| Migrate to React Native Unified Plugin | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/migrate-to-hybrid-react-native-plugin.md |
-| Migration Steps | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/migrate-to-unified-flutter-plugin-steps.md |
-| Migration Steps | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/migrate-to-unified-react-native-plugin-steps.md |
-| Migration Checklist | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/migration-checklist.md |
+| Upgrade Steps for Version 2 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/migrate-to-flutter-unified-plugin-v2-steps.md |
+| Upgrade to Flutter Version 2 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/migrate-to-flutter-unified-plugin-v2.md |
+| Upgrade to Flutter Version 1 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/migrate-to-flutter-unified-plugin.md |
+| Upgrade to React Native Version 1 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/migrate-to-hybrid-react-native-plugin.md |
+| Upgrade Steps for Version 2 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/migrate-to-react-native-unified-plugin-v2-steps.md |
+| Upgrade to React Native Version 2 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/migrate-to-react-native-unified-plugin-v2.md |
+| Upgrade Steps for Version 1 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/migrate-to-unified-flutter-plugin-steps.md |
+| Upgrade Steps for Version 1 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/migrate-to-unified-react-native-plugin-steps.md |
+| Upgrade Checklist for Version 2 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/migration-checklist-v2.md |
+| Upgrade Checklist for Version 1 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/migration-checklist.md |
+| Changelog | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/react-native-unified-plugin-changelog.md |
 | React Native Unified Plugin | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/unified-react-native-setup.md |
+| Upgrade to Flutter Unified Plugin | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/upgrade-to-flutter-unified-plugin.md |
+| Upgrade to React Native Unified Plugin | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/guide/upgrade-to-react-native-unified-plugin.md |
 | Classes | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/_classes_index.md |
 | com.salesforce.marketingcloud | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/_com-salesforce-marketingcloud_index.md |
 | Interfaces | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/_com-salesforce-marketingcloud_interfaces_index.md |
@@ -320,6 +341,7 @@ Full link list extracted programmatically from the live source file (607 page li
 | trackEvent | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/flutter_trackEvent.md |
 | unregisterInboxResponseListener | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/flutter_unregisterInboxResponseListener.md |
 | In-App Messaging | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/flutter-in-app-messaging.md |
+| Inbox | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/flutter-inbox.md |
 | Marketing Cloud Engagement SDK | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/flutter-marketing-cloud-engagement-sdk.md |
 | Marketing Cloud Mobile App Messaging SDK | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/flutter-marketing-cloud-mobile-app-messaging-sdk.md |
 | Flutter Plugin API Reference | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/flutter-plugin-api-reference.md |
@@ -381,6 +403,7 @@ Full link list extracted programmatically from the live source file (607 page li
 | com.salesforce.marketingcloud.inappmessagingfeature.config | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/inappmessagingfeature-config_index.md |
 | InAppMessagingFeature | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/inappmessagingfeature.md |
 | InAppMessagingFeatureConfigBuilder | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/inappmessagingfeatureconfigbuilder.md |
+| Inbox | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/inbox.md |
 | SDK for iOS, Version 11 | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/ios-sdk-v11_index.md |
 | isAnalyticsEnabled | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/isAnalyticsEnabled.md |
 | isPiAnalyticsEnabled | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/isPiAnalyticsEnabled.md |
@@ -401,7 +424,6 @@ Full link list extracted programmatically from the live source file (607 page li
 | MarketingCloudSDKConfigBuilder | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/marketingcloudsdkconfigbuilder.md |
 | Classes | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/mce-sdk_classes_index.md |
 | MarketingCloudSDK Module | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/mce-sdk_index.md |
-| MediaProviders | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/mediaproviders.md |
 | Classes | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/messages_classes_index.md |
 | com.salesforce.marketingcloud.messages | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/messages_index.md |
 | Interfaces | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/messages_interfaces_index.md |
@@ -614,4 +636,3 @@ Full link list extracted programmatically from the live source file (607 page li
 | MCCordovaPlugin~notificationOpenedCallback | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/typedef_notificationOpenedCallback.md |
 | MCCordovaPlugin~urlActionCallback | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/typedef_urlActionCallback.md |
 | URLHandlingDelegate | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/urlhandlingdelegate.md |
-| URLType | https://developer.salesforce.com/docs/marketing/mobile-unified-sdk/references/engagement-mobile-sdk-reference/urltype.md |

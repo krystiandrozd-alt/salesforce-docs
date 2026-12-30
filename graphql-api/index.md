@@ -2,9 +2,9 @@
 
 Source: [llms-graphql-api.txt](https://developer.salesforce.com/docs/llms-graphql-api.txt).
 
-Full link list extracted programmatically from the live source file (76 page links across 1 sections). Last refreshed 2026-11-06 by `scripts/refresh_from_llms.py`.
+Full link list extracted programmatically from the live source file (77 page links across 1 sections). Last refreshed 2026-12-30 by `scripts/refresh_from_llms.py`.
 
-## GraphQL API (76 pages)
+## GraphQL API (77 pages)
 
 | Page | URL |
 |---|---|
@@ -48,6 +48,7 @@ Full link list extracted programmatically from the live source file (76 page lin
 | When to Use the GraphQL Wire Adapter | https://developer.salesforce.com/docs/platform/graphql/guide/graphql-wire-lwc-when.md |
 | GraphQL API for Lightning Web Components | https://developer.salesforce.com/docs/platform/graphql/guide/graphql-wire-lwc.md |
 | What is GraphQL API? | https://developer.salesforce.com/docs/platform/graphql/guide/intro-graphql-api.md |
+| Localize Responses with the Accept-Language Header | https://developer.salesforce.com/docs/platform/graphql/guide/localization.md |
 | Create a Record | https://developer.salesforce.com/docs/platform/graphql/guide/mutations-create.md |
 | Delete a Record | https://developer.salesforce.com/docs/platform/graphql/guide/mutations-delete.md |
 | Mutations | https://developer.salesforce.com/docs/platform/graphql/guide/mutations-intro.md |

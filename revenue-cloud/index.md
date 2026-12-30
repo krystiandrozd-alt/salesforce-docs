@@ -2,7 +2,7 @@
 
 Source: [llms-revenue-cloud.txt](https://developer.salesforce.com/docs/llms-revenue-cloud.txt).
 
-Full link list extracted programmatically from the live source file (1870 page links across 7 sections). Last refreshed 2026-11-06 by `scripts/refresh_from_llms.py`.
+Full link list extracted programmatically from the live source file (1903 page links across 7 sections). Last refreshed 2026-12-30 by `scripts/refresh_from_llms.py`.
 
 ## Salesforce Subscription Management (15 pages)
 
@@ -119,7 +119,7 @@ Full link list extracted programmatically from the live source file (1870 page l
 | Configure Salesforce CPQ to Use the External Configurator | https://developer.salesforce.com/docs/revenue/cpq-plugins/guide/cpq-setup-auto-external-config.md |
 | Create an External Configurator | https://developer.salesforce.com/docs/revenue/cpq-plugins/guide/cpq-setup-web-app.md |
 
-## Revenue Management Developer Guide (1410 pages)
+## Revenue Management Developer Guide (1443 pages)
 
 | Page | URL |
 |---|---|
@@ -222,6 +222,9 @@ Full link list extracted programmatically from the live source file (1870 page l
 | PlaceQuoteRLMApexProcessor Class | https://developer.salesforce.com/docs/revenue/revenue-management/guide/apex-class-placequote-placequoterlmapexprocessor.md |
 | RecordResource Class | https://developer.salesforce.com/docs/revenue/revenue-management/guide/apex-class-placequote-recordresource.md |
 | RecordWithReferenceRequest Class | https://developer.salesforce.com/docs/revenue/revenue-management/guide/apex-class-placequote-recordwithreferencerequest.md |
+| ProcessRefundCreditMemoApplicationResponse Class | https://developer.salesforce.com/docs/revenue/revenue-management/guide/apex-class-processrefundcreditmemo-processrefundcreditmemoapplicationresponse.md |
+| ProcessRefundCreditMemoErrorResponse Class | https://developer.salesforce.com/docs/revenue/revenue-management/guide/apex-class-processrefundcreditmemo-processrefundcreditmemoerrorresponse.md |
+| ProcessRefundCreditMemoResponse Class | https://developer.salesforce.com/docs/revenue/revenue-management/guide/apex-class-processrefundcreditmemo-processrefundcreditmemoresponse.md |
 | RenewalOpptyDetail Class | https://developer.salesforce.com/docs/revenue/revenue-management/guide/apex-class-renew-assets-summary-renewalopptydetail.md |
 | RenewalPriceDetail Class | https://developer.salesforce.com/docs/revenue/revenue-management/guide/apex-class-renew-assets-summary-renewalpricedetail.md |
 | ConfigurationOptionsInput Class | https://developer.salesforce.com/docs/revenue/revenue-management/guide/apex-class-revsalestrxn-configurationoptionsinput.md |
@@ -361,6 +364,7 @@ Full link list extracted programmatically from the live source file (1870 page l
 | InvoiceWriteOff Namespace | https://developer.salesforce.com/docs/revenue/revenue-management/guide/apex-namespace-invoicewriteoff.md |
 | IssueCreditMemo Namespace | https://developer.salesforce.com/docs/revenue/revenue-management/guide/apex-namespace-issuecreditmemo.md |
 | PlaceQuote Namespace | https://developer.salesforce.com/docs/revenue/revenue-management/guide/apex-namespace-placequote.md |
+| ProcessRefundCreditMemo Namespace | https://developer.salesforce.com/docs/revenue/revenue-management/guide/apex-namespace-processrefundcreditmemo.md |
 | renew_assets_summary Namespace | https://developer.salesforce.com/docs/revenue/revenue-management/guide/apex-namespace-renew-assets-summary.md |
 | RevSalesTrxn Namespace | https://developer.salesforce.com/docs/revenue/revenue-management/guide/apex-namespace-revsalestrxn.md |
 | RevSignaling Namespace | https://developer.salesforce.com/docs/revenue/revenue-management/guide/apex-namespace-revsignaling.md |
@@ -418,24 +422,26 @@ Full link list extracted programmatically from the live source file (1870 page l
 | split Annotation | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-annotation-example-split.md |
 | Annotation Examples | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-annotation-examples.md |
 | Model Structure | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-appendix-model-structure.md |
+| Base Types | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-base-types.md |
 | Access Quantity in CML: Cardinality and Attribute Constraints | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-best-practice-access-quantity.md |
 | Automatically Add a Product: Define as a Separate Constraint | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-best-practice-add-product.md |
-| Configurator API: Include the Attribute Developer Name When Creating or Updating Attributes | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-best-practice-attribute-name.md |
+| Product Configurator Business API: Include the Attribute Developer Name When Creating or Updating Attributes | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-best-practice-attribute-name.md |
 | Calculating Values: Put Calculations Inside of Constraints | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-best-practice-calculations.md |
 | Relationship Cardinality: Specify the Smallest Range Required | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-best-practice-cardinality.md |
 | Relationships: Combine Relationships to Reduce Performance Impact | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-best-practice-combine-relationships.md |
-| Consolidate Multiple Default Configurations | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-best-practice-consolidate-defaults.md |
+| Default Quantities: Consolidate Multiple Defaults into a Single Rule | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-best-practice-consolidate-defaults.md |
 | Dependent Logic: Use Configurable Variable Annotation to Prevent Premature Default Assignment | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-best-practice-dependent-logic.md |
 | Variable Domains: Keep Domains as Small as Possible | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-best-practice-domains.md |
-| Configure Child or Grandchild Products Based on Parent Product | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-best-practice-parent-products.md |
+| Parent Products: Configure Child or Grandchild Products Based on the Parent Product | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-best-practice-parent-products.md |
 | PCG Group Relations: Follow Order in Constraints | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-best-practice-pcg-group-relations.md |
-| Pricing Fields Not Supported in CML | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-best-practice-pricing-fields.md |
+| Pricing Fields: Don't Reference Pricing Fields in CML | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-best-practice-pricing-fields.md |
 | Relation Aggregates: Stabilize Preferences Using Staged Variables | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-best-practice-relation-aggregates.md |
 | Relations Without PCG: Follow Order in Constraints | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-best-practice-relation-order.md |
 | Decimals and Doubles: Consider the Impact of Scale on Performance | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-best-practice-scale.md |
-| Sequence and Configurable | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-best-practice-sequence-configurable.md |
+| Sequence and Configurable: Control Whether the Solver Overrides User Input | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-best-practice-sequence-configurable.md |
 | Sequence: Use the Sequence Variable Annotation to Specify the Order of Execution | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-best-practice-sequence.md |
 | Virtual Quote Root: Model Cross-Bundle Logic Using a Shared Transaction Parent | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-best-practice-virtual-quote-root.md |
+| Virtual Root Relationships: Avoid Overlapping Types and Set the Sequence | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-best-practice-virtual-root-relations.md |
 | Business-Centric CML Examples | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-business-centric-cml-examples.md |
 | Business-Centric Constraint Modeling Language (CML) Guidelines | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-business-centric-cml-guidelines-quantity-and-aggregation-fun.md |
 | Constraint Modeling Language (CML) Best Practices | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-cml-best-practices.md |
@@ -453,6 +459,17 @@ Full link list extracted programmatically from the live source file (1870 page l
 | Logical Constraints | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-logical-constraints.md |
 | Mathematical Functions (Numerical Derivation) | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-mathematical-functions-numerical-derivation.md |
 | Message Rule | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-message-rule.md |
+| Active Models: Limit the Number of Active Models | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-optimize-active-models.md |
+| Relations: Declare Only the Relations Your Logic Uses | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-optimize-allow-missing-relations.md |
+| Table Rows: Load Only the Rows the Model Needs | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-optimize-filter-table-rows.md |
+| Group Types: Group Bundles That Have Different Relation Layouts | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-optimize-group-bundles.md |
+| Optimize Large Constraint Models | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-optimize-large-models.md |
+| Rules: Review Repeated Rules as a Separate Change | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-optimize-repeated-rules.md |
+| Roll Out Constraint Model Optimizations | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-optimize-rollout.md |
+| Table Constraints: Declare Tables on the Types That Use Them | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-optimize-scope-tables.md |
+| Shared Relations: Declare Identical Relations Once | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-optimize-share-relations.md |
+| Type Generation: Map Products Directly to Declared Types | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-optimize-skip-type-generation.md |
+| Type Associations: Include Only the Products and Attributes the Model Needs | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-optimize-type-associations.md |
 | Preference Rule | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-preference-rule.md |
 | Define Constraints for Quote Groups, Ramps, and Ramp Segments | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-quote-group-ramp-segment-constraints.md |
 | Recommendation Rule | https://developer.salesforce.com/docs/revenue/revenue-management/guide/cml-recommendation-rule.md |
@@ -1234,6 +1251,7 @@ Full link list extracted programmatically from the live source file (1870 page l
 | Product Catalog Management Fields on Product Selling Model Option | https://developer.salesforce.com/docs/revenue/revenue-management/guide/product-catalog-management-fields-on-product-selling-model-option.md |
 | Product Catalog Management Fields on Product2 | https://developer.salesforce.com/docs/revenue/revenue-management/guide/product-catalog-management-fields-on-product2.md |
 | Product Catalog Management Fields on Standard Objects | https://developer.salesforce.com/docs/revenue/revenue-management/guide/product-catalog-management-fields-on-standard-objects.md |
+| Call the Product Configurator Business API from a Custom Flow Component | https://developer.salesforce.com/docs/revenue/revenue-management/guide/product-configurator-business-api-custom-flow-component.md |
 | Product Configurator Business APIs | https://developer.salesforce.com/docs/revenue/revenue-management/guide/product-configurator-business-api-overview.md |
 | Request Bodies | https://developer.salesforce.com/docs/revenue/revenue-management/guide/product-configurator-business-apis-requests.md |
 | Resources | https://developer.salesforce.com/docs/revenue/revenue-management/guide/product-configurator-business-apis-resources.md |
@@ -1284,8 +1302,14 @@ Full link list extracted programmatically from the live source file (1870 page l
 | Rate Management Metadata API Types | https://developer.salesforce.com/docs/revenue/revenue-management/guide/rate-management-metadata-api-parent.md |
 | Rate Management | https://developer.salesforce.com/docs/revenue/revenue-management/guide/rate-management-overview.md |
 | Rate Management Standard Objects | https://developer.salesforce.com/docs/revenue/revenue-management/guide/rate-management-std-objects-parent.md |
+| Revenue Insights Fields on Quote | https://developer.salesforce.com/docs/revenue/revenue-management/guide/revenue-insights-fields-on-quote.md |
+| Revenue Insights Fields on Standard Objects | https://developer.salesforce.com/docs/revenue/revenue-management/guide/revenue-insights-fields-on-standard-objects.md |
+| Revenue Insights | https://developer.salesforce.com/docs/revenue/revenue-management/guide/revenue-insights-overview.md |
+| Revenue Insights Standard Objects | https://developer.salesforce.com/docs/revenue/revenue-management/guide/revenue-insights-std-objects-parent.md |
+| Revenue Insights Tooling API Objects | https://developer.salesforce.com/docs/revenue/revenue-management/guide/revenue-insights-tooling-api-parent.md |
 | Previous Versions | https://developer.salesforce.com/docs/revenue/revenue-management/guide/revenue-management-pdf-archive.md |
 | Get Started with Revenue Management Developer Resources | https://developer.salesforce.com/docs/revenue/revenue-management/guide/rlm-get-started.md |
+| EntpDealContract | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce_api_objects_entpdealcontract.md |
 | StandardObjectNameChangeEvent | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-associated-objects-change-event.md |
 | StandardObjectNameFeed | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-associated-objects-feed.md |
 | StandardObjectNameHistory | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-associated-objects-history.md |
@@ -1296,6 +1320,7 @@ Full link list extracted programmatically from the live source file (1870 page l
 | ApprovalSubmission | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-approvalsubmission.md |
 | AssetActionSrcPriceAdjustment | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-assetactionsrcpriceadjustment.md |
 | AssetFulfillmentDecomp | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-assetfulfillmentdecomp.md |
+| AssetStatePeriod | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-assetstateperiod.md |
 | AttributeAdjustmentCondition | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-attributeadjustmentcondition.md |
 | AttributeBasedAdjRule | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-attributebasedadjrule.md |
 | AttributeBasedAdjustment | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-attributebasedadjustment.md |
@@ -1343,6 +1368,8 @@ Full link list extracted programmatically from the live source file (1870 page l
 | DebitMemoAddress | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-debitmemoaddress.md |
 | DebitMemoLine | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-debitmemoline.md |
 | DebitMemoLineTax | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-debitmemolinetax.md |
+| EntpDeal | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-entpdeal.md |
+| EntpDealTeamMember | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-entpdealteammember.md |
 | Event | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-event.md |
 | FulfillmentAsset | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-fulfillmentasset.md |
 | FulfillmentAssetAttribute | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-fulfillmentassetattribute.md |
@@ -1365,6 +1392,7 @@ Full link list extracted programmatically from the live source file (1870 page l
 | FulfillmentTaskAssignmentRule | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-fulfillmenttaskassignmentrule.md |
 | FulfillmentWorkspace | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-fulfillmentworkspace.md |
 | FulfillmentWorkspaceItem | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-fulfillmentworkspaceitem.md |
+| GeneralLdgrAcctPrdRolSummary | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-generalldgracctprdrolsummary.md |
 | GeneralLdgrAcctPrdSummary | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-generalldgracctprdsummary.md |
 | GeneralLedgerAccount | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-generalledgeraccount.md |
 | GeneralLedgerAcctAsgntRule | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-generalledgeracctasgntrule.md |
@@ -1455,8 +1483,10 @@ Full link list extracted programmatically from the live source file (1870 page l
 | QuoteLineDetail | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-quotelinedetail.md |
 | QuoteLineGroup | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-quotelinegroup.md |
 | QuoteLineItemAttribute | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-quotelineitemattribute.md |
+| QuoteLineItemRecommendation | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-quotelineitemrecommendation.md |
 | QuoteLineRateAdjustment | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-quotelinerateadjustment.md |
 | QuoteLineRateCardEntry | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-quotelineratecardentry.md |
+| QuoteRecommendationSummary | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-quoterecommendationsummary.md |
 | QuoteSaveEvent | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-quotesaveevent.md |
 | QuoteToOpportunitySyncEvent | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-quotetoopportunitysyncevent.md |
 | QuotLineItmUsageRsrcPlcy | https://developer.salesforce.com/docs/revenue/revenue-management/guide/sforce-api-objects-quotlineitmusagersrcplcy.md |
@@ -1519,7 +1549,9 @@ Full link list extracted programmatically from the live source file (1870 page l
 | ProcedurePlanVariable | https://developer.salesforce.com/docs/revenue/revenue-management/guide/tooling-api-objects-procedureplanvariable.md |
 | ProductSpecificationRecType | https://developer.salesforce.com/docs/revenue/revenue-management/guide/tooling-api-objects-productspecificationrectype.md |
 | ProductSpecificationType | https://developer.salesforce.com/docs/revenue/revenue-management/guide/tooling-api-objects-productspecificationtype.md |
+| RevenueSignalDefinition | https://developer.salesforce.com/docs/revenue/revenue-management/guide/tooling-api-objects-revenuesignaldefinition.md |
 | TransactionProcessingType | https://developer.salesforce.com/docs/revenue/revenue-management/guide/tooling-api-objects-transactionprocessingtype.md |
+| UsageManagementSettings | https://developer.salesforce.com/docs/revenue/revenue-management/guide/tooling-api-objects-usagemanagementsettings.md |
 | ConnectApi Input Classes | https://developer.salesforce.com/docs/revenue/revenue-management/guide/transaction-management-apex-input-classes.md |
 | ConnectApi Namespace | https://developer.salesforce.com/docs/revenue/revenue-management/guide/transaction-management-connect-api-namespace.md |
 | Request Bodies | https://developer.salesforce.com/docs/revenue/revenue-management/guide/usage-management-business-apis-requests.md |
@@ -1533,6 +1565,7 @@ Full link list extracted programmatically from the live source file (1870 page l
 | Usage Management Metadata API Types | https://developer.salesforce.com/docs/revenue/revenue-management/guide/usage-management-metadata-api-parent.md |
 | Usage Management | https://developer.salesforce.com/docs/revenue/revenue-management/guide/usage-management-overview.md |
 | Usage Management Standard Objects | https://developer.salesforce.com/docs/revenue/revenue-management/guide/usage-management-std-objects-parent.md |
+| Usage Management Tooling API Objects | https://developer.salesforce.com/docs/revenue/revenue-management/guide/usage-management-tooling-api-parent.md |
 
 ## Salesforce Contracts (199 pages)
 

@@ -20,5 +20,10 @@ jobs:
         run: python3 scripts/check_views.py
       - name: Descriptions and counts agree with the indexes
         run: python3 scripts/check_catalog.py
-      - name: Search script works
-        run: python3 scripts/find.py TMF622 --limit 1
+      - name: Offline regression tests
+        run: python3 -m unittest discover -s scripts -p 'test_*.py'
+      - name: Search scripts work
+        run: |
+          python3 scripts/find.py TMF622 --limit 1
+          python3 scripts/find.py ascript --area genai --limit 1
+          python3 scripts/find.py "Reusable Skills" --area agentforce-coworker --limit 1

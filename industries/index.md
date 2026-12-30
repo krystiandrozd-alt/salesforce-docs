@@ -2,7 +2,7 @@
 
 Source: [llms-industries.txt](https://developer.salesforce.com/docs/llms-industries.txt).
 
-Full link list extracted programmatically from the live source file (4021 page links across 15 sections). Last refreshed 2026-11-06 by `scripts/refresh_from_llms.py`.
+Full link list extracted programmatically from the live source file (3860 page links across 15 sections). Last refreshed 2026-12-30 by `scripts/refresh_from_llms.py`.
 
 ## Communications, Media, Energy and Utilities APIs (Managed Package) (435 pages)
 
@@ -450,117 +450,119 @@ Full link list extracted programmatically from the live source file (4021 page l
 |---|---|
 | Order Management API | https://developer.salesforce.com/docs/industries/order-management/guide/om-jd.md |
 
-## Advanced Orders for Telesales Developer Guide (69 pages)
+## Advanced Orders for Telesales Developer Guide (71 pages)
 
 | Page | URL |
 |---|---|
+| AccountFlattenedHierarchy | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/account-flattened-hierarchy.md |
+| AccountInternalOrgUnit | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/account-internal-org-unit.md |
+| AccountRole | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/account-role.md |
+| Advanced Order — Assortment Input | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/advanced-order-assortment-input.md |
+| Advanced Order Delivery Date Input | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/advanced-order-delivery-date-input.md |
+| Advanced Order Delivery Date Output | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/advanced-order-delivery-date-output.md |
+| Advanced Order Product List Input | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/advanced-order-product-list-input.md |
+| Advanced Order Product List Output | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/advanced-order-product-list-output.md |
+| Advanced Order Product Recommendation Input | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/advanced-order-product-recommendation-input.md |
+| Advanced Order Product Recommendation Item | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/advanced-order-product-recommendation-item.md |
+| Advanced Order Product Recommendation Output | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/advanced-order-product-recommendation-output.md |
+| Advanced Order Product Search Input | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/advanced-order-product-search-input.md |
+| Advanced Order Product Search Output | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/advanced-order-product-search-output.md |
+| Advanced Order Recommended Quantity | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/advanced-order-recommended-quantity.md |
+| AssociatedLocation | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/associated-location.md |
+| Associated Objects | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/associated-objects.md |
+| Assortment Error | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/assortment-error.md |
+| Assortment Item | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/assortment-item.md |
+| Assortment Output | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/assortment-output.md |
+| Assortment Product | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/assortment-product-output.md |
+| AssortmentProduct | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/assortment-product.md |
+| AssortmentSpec | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/assortment-spec.md |
+| Assortment | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/assortment.md |
+| Assortments (POST) | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/assortments.md |
+| Business APIs | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/business-apis.md |
+| Category Hierarchy Output | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/category-hierarchy-output.md |
+| Category Path Node Output | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/category-path-node-output.md |
+| StandardObjectNameChangeEvent | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/change-event.md |
+| Data Model | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/data-model.md |
+| Delivery Date Range | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/delivery-date-range.md |
+| StandardObjectNameFeed | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/feed.md |
+| Get Instant Price (POST) | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/get-instant-price.md |
+| Get Instant Pricing Input | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/get-instant-pricing-input.md |
+| Get Instant Pricing Output | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/get-instant-pricing-output.md |
+| Historical Products (POST) | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/historical-products.md |
+| StandardObjectNameHistory | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/history.md |
+| IndustriesMfgAdvnOrderSettings | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/industries-mfg-advn-order-settings.md |
+| InternalOrgUnitUser | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/internal-org-unit-user.md |
+| LocationAssortment | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/location-assortment.md |
+| Location | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/location.md |
+| Metadata API Types | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/metadata-api-types.md |
+| Nonworking Days Configuration | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/nonworking-days-configuration.md |
+| Order Delivery Date (POST) | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/order-delivery-date.md |
+| OrderItemSpecRule | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/order-item-spec-rule.md |
+| OrderItemSpec | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/order-item-spec.md |
+| OrderItem | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/order-item.md |
+| Order Product Spec Listing Behaviour | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/order-product-spec-listing-behaviour.md |
+| OrderSpecOrderItemSpec | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/order-spec-order-item-spec.md |
+| OrderSpec | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/order-spec.md |
+| Order | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/order.md |
 | Introduction | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/overview.md |
-| AccountFlattenedHierarchy | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/account-flattened-hierarchy.md |
-| AccountInternalOrgUnit | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/account-internal-org-unit.md |
-| AccountRole | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/account-role.md |
-| AssociatedLocation | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/associated-location.md |
-| Associated Objects | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/associated-objects.md |
-| AssortmentProduct | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/assortment-product.md |
-| AssortmentSpec | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/assortment-spec.md |
-| Assortment | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/assortment.md |
-| StandardObjectNameChangeEvent | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/change-event.md |
-| Data Model | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/data-model.md |
-| StandardObjectNameFeed | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/feed.md |
-| StandardObjectNameHistory | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/history.md |
-| InternalOrgUnitUser | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/internal-org-unit-user.md |
-| LocationAssortment | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/location-assortment.md |
-| Location | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/location.md |
-| OrderItemSpecRule | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/order-item-spec-rule.md |
-| OrderItemSpec | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/order-item-spec.md |
-| OrderItem | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/order-item.md |
-| OrderSpecOrderItemSpec | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/order-spec-order-item-spec.md |
-| OrderSpec | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/order-spec.md |
-| Order | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/order.md |
-| StandardObjectNameOwnerSharingRule | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/owner-sharing-rule.md |
-| ProductCatalogQual | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/product-catalog-qual.md |
-| ProductCatalog | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/product-catalog.md |
-| ProductCategoryProduct | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/product-category-product.md |
-| ProductCategory | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/product-category.md |
-| ProductInternalOrgUnit | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/product-internal-org-unit.md |
-| ProductUnitOfMeasure | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/product-unit-of-measure.md |
-| StandardObjectNameShare | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/share.md |
-| Standard Objects | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/standard-objects.md |
-| StoreAssortment | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/store-assortment.md |
-| UnitofMeasure | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-objects/unit-of-measure.md |
-| Advanced Order â€” Assortment Input | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/advanced-order-assortment-input.md |
-| Advanced Order Delivery Date Input | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/advanced-order-delivery-date-input.md |
-| Advanced Order Delivery Date Output | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/advanced-order-delivery-date-output.md |
-| Advanced Order Product List Input | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/advanced-order-product-list-input.md |
-| Advanced Order Product List Output | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/advanced-order-product-list-output.md |
-| Advanced Order Product Recommendation Input | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/advanced-order-product-recommendation-input.md |
-| Advanced Order Product Recommendation Item | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/advanced-order-product-recommendation-item.md |
-| Advanced Order Product Recommendation Output | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/advanced-order-product-recommendation-output.md |
-| Advanced Order Product Search Input | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/advanced-order-product-search-input.md |
-| Advanced Order Product Search Output | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/advanced-order-product-search-output.md |
-| Advanced Order Recommended Quantity | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/advanced-order-recommended-quantity.md |
-| Assortment Error | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/assortment-error.md |
-| Assortment Item | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/assortment-item.md |
-| Assortment Output | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/assortment-output.md |
-| Assortment Product | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/assortment-product.md |
-| Assortments (POST) | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/assortments.md |
-| Business APIs | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/business-apis.md |
-| Category Hierarchy Output | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/category-hierarchy-output.md |
-| Category Path Node Output | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/category-path-node-output.md |
-| Delivery Date Range | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/delivery-date-range.md |
-| Get Instant Price (POST) | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/get-instant-price.md |
-| Get Instant Pricing Input | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/get-instant-pricing-input.md |
-| Get Instant Pricing Output | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/get-instant-pricing-output.md |
-| Historical Products (POST) | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/historical-products.md |
-| Nonworking Days Configuration | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/nonworking-days-configuration.md |
-| Order Delivery Date (POST) | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/order-delivery-date.md |
-| Order Product Spec Listing Behaviour | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/order-product-spec-listing-behaviour.md |
-| Place Advanced Order Input | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/place-advanced-order-input.md |
-| Place Advanced Order Output | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/place-advanced-order-output.md |
-| Place Order (POST) | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/place-order.md |
-| Product API Configuration Options | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/product-api-configuration-options.md |
-| Product Search (POST) | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/product-search.md |
-| Products (POST) | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/products.md |
-| Request Bodies | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/request-bodies.md |
-| Resources | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/resources.md |
-| Response Bodies | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/references/advanced-orders-for-telesales-rest/response-bodies.md |
+| StandardObjectNameOwnerSharingRule | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/owner-sharing-rule.md |
+| Place Advanced Order Input | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/place-advanced-order-input.md |
+| Place Advanced Order Output | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/place-advanced-order-output.md |
+| Place Order (POST) | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/place-order.md |
+| Product API Configuration Options | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/product-api-configuration-options.md |
+| ProductCatalogQual | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/product-catalog-qual.md |
+| ProductCatalog | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/product-catalog.md |
+| ProductCategoryProduct | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/product-category-product.md |
+| ProductCategory | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/product-category.md |
+| ProductInternalOrgUnit | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/product-internal-org-unit.md |
+| Product Search (POST) | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/product-search.md |
+| ProductUnitOfMeasure | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/product-unit-of-measure.md |
+| Products (POST) | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/products.md |
+| Request Bodies | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/request-bodies.md |
+| Resources | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/resources.md |
+| Response Bodies | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/response-bodies.md |
+| StandardObjectNameShare | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/share.md |
+| Standard Objects | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/standard-objects.md |
+| StoreAssortment | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/store-assortment.md |
+| UnitofMeasure | https://developer.salesforce.com/docs/industries/advanced-orders-for-telesales/guide/unit-of-measure.md |
 
 ## Penny Perfect Pricing Developer Guide (33 pages)
 
 | Page | URL |
 |---|---|
+| AccountFlattenedHierarchy | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/account-flattened-hierarchy.md |
+| AccountInternalOrgUnit | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/account-internal-org-unit.md |
+| AccountRole | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/account-role.md |
+| Associated Objects | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/associated-objects.md |
+| Business APIs | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/business-apis.md |
+| StandardObjectNameChangeEvent | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/change-event.md |
+| Data Model | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/data-model.md |
+| ExternalPricingKeyValTier | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/external-pricing-key-val-tier.md |
+| ExternalPricingKeyValue | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/external-pricing-key-value.md |
+| StandardObjectNameFeed | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/feed.md |
+| Flatten Account Internal Organization Unit Hierarchy Failed Record | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/flatten-account-iou-failed-record.md |
+| Flatten Account Internal Organization Unit Hierarchy Input | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/flatten-account-iou-hierarchy-input.md |
+| Flatten Account Internal Organization Unit Hierarchy Output | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/flatten-account-iou-hierarchy-output.md |
+| Flatten Account Internal Organization Unit Hierarchy (POST) | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/flatten-account-iou-hierarchy.md |
+| StandardObjectNameHistory | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/history.md |
+| IndustriesMaczPricingSettings | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/industries-macz-pricing-settings.md |
+| InternalOrgUnitUser | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/internal-org-unit-user.md |
+| Metadata API Types | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/metadata-api-types.md |
 | Introduction | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/overview.md |
-| IndustriesMaczPricingSettings | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-metadata/industries-macz-pricing-settings.md |
-| Metadata API Types | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-metadata/metadata-api-types.md |
-| AccountFlattenedHierarchy | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-objects/account-flattened-hierarchy.md |
-| AccountInternalOrgUnit | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-objects/account-internal-org-unit.md |
-| AccountRole | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-objects/account-role.md |
-| Associated Objects | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-objects/associated-objects.md |
-| StandardObjectNameChangeEvent | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-objects/change-event.md |
-| Data Model | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-objects/data-model.md |
-| ExternalPricingKeyValTier | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-objects/external-pricing-key-val-tier.md |
-| ExternalPricingKeyValue | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-objects/external-pricing-key-value.md |
-| StandardObjectNameFeed | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-objects/feed.md |
-| StandardObjectNameHistory | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-objects/history.md |
-| InternalOrgUnitUser | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-objects/internal-org-unit-user.md |
-| StandardObjectNameOwnerSharingRule | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-objects/owner-sharing-rule.md |
-| StandardObjectNameShare | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-objects/share.md |
-| Standard Objects | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-objects/standard-objects.md |
-| TrdeMobPrcCalcSchmDter | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-objects/trde-mob-prc-calc-schm-dter.md |
-| TrdeMobPrcCalcSchmStep | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-objects/trde-mob-prc-calc-schm-step.md |
-| TrdeMobPrcCalcSchm | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-objects/trde-mob-prc-calc-schm.md |
-| TrdeMobPrcKeyAttribute | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-objects/trde-mob-prc-key-attribute.md |
-| TrdeMobPrcKeyType | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-objects/trde-mob-prc-key-type.md |
-| TrdeMobPrcSpec | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-objects/trde-mob-prc-spec.md |
-| TrdeMobPrcSrchStrategy | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-objects/trde-mob-prc-srch-strategy.md |
-| TrdeMobPrcSrchStrtgyStp | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-objects/trde-mob-prc-srch-strtgy-stp.md |
-| Business APIs | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-rest/business-apis.md |
-| Flatten Account Internal Organization Unit Hierarchy Failed Record | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-rest/flatten-account-iou-failed-record.md |
-| Flatten Account Internal Organization Unit Hierarchy Input | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-rest/flatten-account-iou-hierarchy-input.md |
-| Flatten Account Internal Organization Unit Hierarchy Output | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-rest/flatten-account-iou-hierarchy-output.md |
-| Flatten Account Internal Organization Unit Hierarchy (POST) | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-rest/flatten-account-iou-hierarchy.md |
-| Request Bodies | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-rest/request-bodies.md |
-| Resources | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-rest/resources.md |
-| Response Bodies | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/references/penny-perfect-pricing-rest/response-bodies.md |
+| StandardObjectNameOwnerSharingRule | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/owner-sharing-rule.md |
+| Request Bodies | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/request-bodies.md |
+| Resources | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/resources.md |
+| Response Bodies | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/response-bodies.md |
+| StandardObjectNameShare | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/share.md |
+| Standard Objects | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/standard-objects.md |
+| TrdeMobPrcCalcSchmDter | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/trde-mob-prc-calc-schm-dter.md |
+| TrdeMobPrcCalcSchmStep | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/trde-mob-prc-calc-schm-step.md |
+| TrdeMobPrcCalcSchm | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/trde-mob-prc-calc-schm.md |
+| TrdeMobPrcKeyAttribute | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/trde-mob-prc-key-attribute.md |
+| TrdeMobPrcKeyType | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/trde-mob-prc-key-type.md |
+| TrdeMobPrcSpec | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/trde-mob-prc-spec.md |
+| TrdeMobPrcSrchStrategy | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/trde-mob-prc-srch-strategy.md |
+| TrdeMobPrcSrchStrtgyStp | https://developer.salesforce.com/docs/industries/penny-perfect-pricing/guide/trde-mob-prc-srch-strtgy-stp.md |
 
 ## Accounting Subledger Developer Guide (11 pages)
 
@@ -578,43 +580,21 @@ Full link list extracted programmatically from the live source file (4021 page l
 | AccountingModelConfig | https://developer.salesforce.com/docs/industries/asl-dev-guide/guide/sforce-api-objects-accountingmodelconfig.md |
 | TransactionJournal | https://developer.salesforce.com/docs/industries/asl-dev-guide/guide/sforce-api-objects-transactionjournal.md |
 
-## Education Cloud Developer Guide (391 pages)
+## Education Cloud Developer Guide (287 pages)
 
 | Page | URL |
 |---|---|
-| Close Gift Commitment Action | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/actions-obj-close-gift-commitment.md |
-| Manage Custom Gift Commitment Schedules Action | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/actions-obj-manage-custom-gift-cmt-schedule.md |
-| Manage Gift Default Designations Action | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/actions-obj-manage-gift-default-designations.md |
-| Manage Gift Transaction Designations Action | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/actions-obj-manage-gift-trxn-designations.md |
-| Manage Recurring Gift Commitment Schedule Action | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/actions-obj-manage-recurring-gift-cmt-schedule.md |
-| Pause Gift Commitment Schedule Action | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/actions-obj-pause-gift-commitment-schedule.md |
-| Process Gift Commitment Action | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/actions-obj-process-gift-commitment.md |
-| Process Gift Entries Action | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/actions-obj-process-gift-entries.md |
-| Resume Gift Commitment Schedule Action | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/actions-obj-resume-gift-commitment-schedule.md |
-| Update Processed Gift Entries Action | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/actions-obj-update-gift-entries.md |
 | Group Achievement Mapping Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-abstract-achievement-mappin.md |
 | Achievement Contributor Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-achievement-contributo.md |
 | Action Plan Template Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-action-plan-template-inpu.md |
-| Address Details | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-address-detail.md |
-| Campaign Details Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-campaign-detail.md |
-| Commitment Payment Updates Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-commitment-payment-updates-input.md |
-| Commitment Payment Updates Request Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-commitment-payment-updates-request.md |
 | Single Achievement Mapping Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-concrete-achievement-mappin.md |
 | Course Offering Details Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-course-offering-inpu.md |
 | Course Offering Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-course-offering-input.md |
 | Course Offering Schedule Details Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-course-offering-schedule-inpu.md |
 | Course Offering Schedule Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-course-offering-schedule-input.md |
-| Create Commitment Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-create-commitment-input.md |
-| Create Commitment Request Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-create-commitment-request.md |
-| Create Gift Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-create-gift-input.md |
-| Create Gift Request Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-create-gift-request.md |
 | Create Learning Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-create-learning-input.md |
 | Create Learnings Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-create-learnings-input.md |
-| Custom Field Details Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-custom-field-detail.md |
 | Custom Field Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-custom-field-input.md |
-| Designation Details Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-designation-detail.md |
-| Donor Details Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-donor-detail.md |
-| Donor Options Details Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-donor-options-detail.md |
 | Edu External ID Details Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-edu-external-id-detail.md |
 | Hold Setup Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-hold-setup-input.md |
 | Hold Violation Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-hold-violation-input.md |
@@ -624,29 +604,13 @@ Full link list extracted programmatically from the live source file (4021 page l
 | Learning Foundation Item Lookup Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-learning-foundation-item-looku.md |
 | Learnings Mapping Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-learnings-mapping-input.md |
 | Mentoring Benefit Assignment Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-mentoring-benefit-assignment-input.md |
-| Outreach Source Code Details Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-outreach-source-code-detail.md |
-| Payment Instrument Details Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-payment-instrument-detail.md |
-| Processing Options Details Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-processing-options-detail.md |
 | Requirement Update Item Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-requirement-update-ite.md |
 | Skill Achievement Mapping Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-skill-achievement-mappin.md |
-| Transaction Details Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-transaction-detail.md |
-| Transaction Payment Update Request Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-transaction-payment-update-request.md |
-| Transaction Payment Updates Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-transaction-payment-updates-input.md |
-| Update Commitment Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-update-commitment-input.md |
 | Update Learning Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-update-learning-input.md |
 | Update Learnings Input | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-requests-update-learnings-input.md |
-| Gift Campaign Default Designations | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-resources-campaign-default-designations.md |
-| Gift Commitment Default Designations | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-resources-commitment-default-designations.md |
-| Commitments (PATCH) | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-resources-commitments-patch.md |
-| Commitments Payment Updates (POST) | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-resources-commitments-payment-update.md |
-| Commitments (POST) | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-resources-commitments-post.md |
 | Course Offering (POST) | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-resources-course-offering.md |
 | Course Offering Schedules (POST) | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-resources-course-schedule-modify.md |
 | Learnings Graph (GET) | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-resources-getlearnings.md |
-| Gift Commitment Transactions | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-resources-gift-commitments.md |
-| Gift Transaction Designations | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-resources-gift-designations.md |
-| Gifts Transactions (POST) | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-resources-gift-transaction-post.md |
-| Gift Transactions | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-resources-gift-transactions.md |
 | Hold Definition (POST) | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-resources-hold-definitions.md |
 | Learning Equivalency ID (GET, PUT) | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-resources-learning-equivalency-id.md |
 | Learning Equivalency (GET, POST) | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-resources-learning-equivalency.md |
@@ -656,44 +620,24 @@ Full link list extracted programmatically from the live source file (4021 page l
 | Student Academic Charges (GET) | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-resources-student-academic-charges.md |
 | Student Academic Invoices (GET) | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-resources-student-academic-invoices.md |
 | Student Financial Summary (GET) | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-resources-student-financial-summary.md |
-| Transactions Payment Updates (POST) | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-resources-transaction-payment-update.md |
 | Student Academic Charges | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-academic-charge-output.md |
 | Student Academic Invoice | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-academic-invoice.md |
 | Student Academic Invoices | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-academic-invoices.md |
 | Student Academic Order Item | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-academic-order-item-output.md |
 | Action Plan | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-action-pla.md |
 | Associated Rule | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-associated-rul.md |
-| Commitment Payment Updates | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-commitment-payment-updates-output.md |
-| Commitment Payment Updates | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-commitment-payment-updates-respons.md |
-| Commitment Payment Updates Response Link | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-commitment-payment-updates-response-link.md |
 | Course Offering Details | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-course-offering-output-detail.md |
 | Course Offering | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-course-offering-output.md |
 | Course Offering Error | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-course-offering-schedule-error-output.md |
 | Course Offering Schedule Details | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-course-offering-schedule-output-detail.md |
 | Course Offering Schedule | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-course-offering-schedule-output.md |
-| Create Commitment | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-create-commitment-output.md |
-| Create Commitment Response Details | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-create-commitment-response-detail.md |
-| Create Commitment Response Link | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-create-commitment-response-link.md |
-| Create Gift | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-create-gift-output.md |
-| Create Gift Response Details | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-create-gift-response-detail.md |
-| Create Gift Response Link | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-create-gift-response-link.md |
 | Manage Learning | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-create-learning-output.md |
 | Manage Learnings | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-create-learnings-output.md |
 | Custom Field | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-custom-field.md |
 | API Error Details | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-education-api-error-detail.md |
-| Error Details | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-error-detail.md |
 | Student Financial Summary by Currency | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-financial-summary-by-currency-output.md |
 | Student Financial Summary | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-financial-summary-output.md |
 | Get Learning | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-get-learning-output.md |
-| Gift Campaign Default Designation Record Output | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-gift-campaign-default-designation-record-output.md |
-| Gift Campaign Default Designations Output | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-gift-campaign-default-designations-output.md |
-| Gift Commitment Default Designation Record Output | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-gift-commitment-default-designation-record-output.md |
-| Gift Commitment Default Designations Output | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-gift-commitment-default-designations-output.md |
-| Gift Commitment Transaction Matching Output | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-gift-commitment-transaction-matching-output.md |
-| Gift Designation Record Output | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-gift-designation-record-output.md |
-| Gift Transaction Linked Designations Output | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-gift-transaction-linked-designations-output.md |
-| Gift Transaction Record Output | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-gift-transaction-record-output.md |
-| Gift Transactions Output | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-gift-transactions-output.md |
 | Hold Result Output Items | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-hold-result-output-item.md |
 | Hold Setup | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-hold-setup-output.md |
 | Hold Violation | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-hold-violation-output.md |
@@ -709,15 +653,9 @@ Full link list extracted programmatically from the live source file (4021 page l
 | Learning | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-learning-outpu.md |
 | Learning Status | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-learning-statu.md |
 | Learnings Mapping | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-learnings-mapping.md |
-| Link Details | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-link-detail.md |
 | Mentoring Benefit Assignment Details | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-mentoring-benefit-assignment-details.md |
 | Mentoring Benefit Assignment | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-mentoring-benefit-assignment-output.md |
 | Task | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-tas.md |
-| Transaction Payment Updates | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-transaction-payment-updates-output.md |
-| Transaction Payment Updates Response | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-transaction-payment-updates-respons.md |
-| Transaction Payment Updates Response Link | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-transaction-payment-updates-response-link.md |
-| Update Commitment | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-update-commitment-output.md |
-| Update Commitment Response Link | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/connect-responses-update-commitment-response-lin.md |
 | Request Bodies | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/edu-cloud-apis-requests.md |
 | Resources | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/edu-cloud-apis-resources.md |
 | Response Bodies | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/edu-cloud-apis-responses.md |
@@ -730,65 +668,21 @@ Full link list extracted programmatically from the live source file (4021 page l
 | Education Cloud Metadata API Types | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/edu-cloud-metadata-api-types.md |
 | Release Notes | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/edu-cloud-release-notes.md |
 | Education Cloud Fields on Standard Objects for MortarCAPS Compliance and Configuration | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/edu-cloud-standard-objects-for-mortarcaps-compliance.md |
+| Standard Objects for Publications | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/edu-cloud-standard-objects-for-publications.md |
 | Education Cloud Fields on Standard Objects for United Kingdom Compliance and Configuration | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/edu-cloud-standard-objects-for-uk-compliance.md |
 | Education Cloud Standard Objects | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/edu-cloud-standard-objects.md |
 | Education Cloud Standard Value Set Names and Standard Picklist Fields | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/edu-cloud-standard-valueset-names.md |
 | Education Cloud Tooling API Objects | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/education-cloud-tooling-api-objects.md |
-| Fundraising Invocable Actions | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/fundraising-actions-parent.md |
-| AffinityScoreDefinition | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/fundraising-affinityscoredefinition-metadata-api.md |
-| DonorGiftConcept | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/fundraising-api-objects-donorgiftconcept.md |
-| DonorGiftConceptOpportunity | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/fundraising-api-objects-donorgiftconceptopportunity.md |
-| GiftActuarialEntry | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/fundraising-api-objects-giftactuarialentry.md |
-| GiftAgreement | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/fundraising-api-objects-giftagreement.md |
-| GiftStewardship | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/fundraising-api-objects-giftstewardship.md |
-| GiftStewardshipActivity | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/fundraising-api-objects-giftstewardshipactivity.md |
-| GiftValueForecast | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/fundraising-api-objects-giftvalueforecast.md |
-| GratefulPersonInvolvement | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/fundraising-api-objects-gratefulpersoninvolvement.md |
-| PartyCategory | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/fundraising-api-objects-partycategory.md |
-| PartyPhilanthropicRsrchPrfl | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/fundraising-api-objects-partyphilanthropicrsrchprfl.md |
-| PlannedGift | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/fundraising-api-objects-plannedgift.md |
-| PlannedGiftAnnuityRate | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/fundraising-api-objects-plannedgiftannuityrate.md |
-| PlannedGiftPerformance | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/fundraising-api-objects-plannedgiftperformance.md |
-| FieldMappingConfig | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/fundraising-fieldmappingconfig-metadata-api.md |
-| Flow for Fundraising | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/fundraising-flow-metadata-api.md |
-| Fundraising Metadata API Types | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/fundraising-metadata-api-parent.md |
+| Fundraising | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/fundraising-in-education-cloud.md |
 | DelegateAccessDataSet | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/meta-delegateaccessdataset.md |
 | DelegateAccessDef | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/meta-delegateaccessdef.md |
 | DelegateAccsDataSetObj | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/meta-delegateaccsdatasetobj.md |
-| ContactPointAddress | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-api-objects-contactpointaddress.md |
-| ContactProfile | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-api-objects-contactprofile.md |
-| DocGenerationQueryResult | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-api-objects-docgenerationqueryresult.md |
-| DonorGiftSummary | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-api-objects-donorgiftsummary.md |
-| FieldMappingConfig | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-api-objects-fieldmappingconfig.md |
-| FieldMappingConfigItem | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-api-objects-fieldmappingconfigitem.md |
-| FundraisingConfig | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-api-objects-fundraisingconfig.md |
-| GiftBatch | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-api-objects-giftbatch.md |
-| GiftCmtChangeAttrLog | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-api-objects-giftcmtchangeattrlog.md |
-| GiftCommitment | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-api-objects-giftcommitment.md |
-| GiftCommitmentSchedule | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-api-objects-giftcommitmentschedule.md |
-| GiftDefaultDesignation | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-api-objects-giftdefaultdesignation.md |
-| GiftDefaultSoftCredit | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-api-objects-giftdefaultsoftcredit.md |
-| GiftDesignation | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-api-objects-giftdesignation.md |
-| GiftEntry | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-api-objects-giftentry.md |
-| GiftEntryGridTemplate | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-api-objects-giftentrygridtemplate.md |
-| GiftRefund | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-api-objects-giftrefund.md |
-| GiftSoftCredit | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-api-objects-giftsoftcredit.md |
-| GiftTransaction | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-api-objects-gifttransaction.md |
-| GiftTransactionDesignation | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-api-objects-gifttransactiondesignation.md |
-| GiftTribute | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-api-objects-gifttribute.md |
-| HouseholdNamingConfig | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-api-objects-householdnamingconfig.md |
-| ListEmail | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-api-objects-listemail.md |
-| OutreachSourceCode | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-api-objects-outreachsourcecode.md |
-| OutreachSummary | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-api-objects-outreachsummary.md |
-| PaymentInstrument | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-api-objects-paymentinstrument.md |
-| Request Bodies | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-apis-requests.md |
-| Resources | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-apis-resources.md |
-| Response Bodies | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-apis-responses.md |
-| Fundraising Business APIs | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-business-api-rest-reference.md |
-| Fundraising | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-dev-guide.md |
-| Fundraising Fields on Other Objects | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-fields-standard-objects.md |
-| Fundraising Standard Objects | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-standard-objects.md |
-| Fundraising Tooling API Objects | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/npc-fundraising-tooling-api-object.md |
+| BenefitDisbSettlement | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce_api_objects_benefitdisbsettlement.md |
+| BenefitPayment | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce_api_objects_benefitpayment.md |
+| PetitionableOutcome | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce_api_objects_petitionableoutcome.md |
+| PetitionDecision | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce_api_objects_petitiondecision.md |
+| PetitionType | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce_api_objects_petitiontype.md |
+| PetnTypePetitionableOtcm | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce_api_objects_petntypepetitionableotcm.md |
 | StandardObjectNameChangeEvent | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-associated-objects-change-event.md |
 | StandardObjectNameFeed | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-associated-objects-feed.md |
 | StandardObjectNameHistory | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-associated-objects-history.md |
@@ -870,8 +764,6 @@ Full link list extracted programmatically from the live source file (4021 page l
 | EducInstitutionOffering | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-educinstitutionoffering.md |
 | EducInstSearchableProfile | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-educinstsearchableprofile.md |
 | ExternalLearning | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-externallearning.md |
-| ExternalLearningPtcpResult | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-externallearningptcpresult.md |
-| ExtlPtcpRsltLrnrPgmRqmt | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-extlptcprsltlrnrpgmrqmt.md |
 | GiftCommitmentSchedule | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-giftcommitmentschedule.md |
 | GoalAssignment | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-goalassignment.md |
 | GoalDefinition | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-goaldefinition.md |
@@ -925,10 +817,6 @@ Full link list extracted programmatically from the live source file (4021 page l
 | PersonAcademicCredential | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-mortarcaps-personacademiccredential.md |
 | PartnershipAgreement | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-partnershipagreement.md |
 | PartnershipPersonPlacement | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-partnershippersonplacement.md |
-| PartyPhilanthropicAssessment | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-partyphilanthropicassessment.md |
-| PartyPhilanthropicIndicator | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-partyphilanthropicindicator.md |
-| PartyPhilanthropicMilestone | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-partyphilanthropicmilestone.md |
-| PartyPhilanthropicOccurrence | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-partyphilanthropicoccurrence.md |
 | PersonAcademicCredential | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-personacademiccredential.md |
 | PersonAffinity | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-personaffinity.md |
 | PersonCompetency | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-personcompetency.md |
@@ -946,6 +834,16 @@ Full link list extracted programmatically from the live source file (4021 page l
 | Program | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-program.md |
 | ProgramTermApplnTimeline | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-programtermapplntimeline.md |
 | ProviderOffering | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-provideroffering.md |
+| Publication | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-publication.md |
+| PublicationContributor | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-publicationcontributor.md |
+| PublicationCtrbAffl | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-publicationctrbaffl.md |
+| PublicationGiftCmt | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-publicationgiftcmt.md |
+| PublicationMngEvent | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-publicationmngevent.md |
+| PublicationOpportunity | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-publicationopportunity.md |
+| PublicationProduct | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-publicationproduct.md |
+| PublicationPtnrAgree | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-publicationptnragree.md |
+| PublicationRsrchStudy | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-publicationrsrchstudy.md |
+| PublicationVenue | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-publicationvenue.md |
 | PulseCheck | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-pulsecheck.md |
 | PulseCheckTemplate | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-pulsechecktemplate.md |
 | RecurrenceSchedule | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/sforce-api-objects-recurrenceschedule.md |
@@ -974,7 +872,7 @@ Full link list extracted programmatically from the live source file (4021 page l
 | DelegateAccessDef | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/tooling-api-objects-delegateaccessdef.md |
 | DelegateAccsDataSetObj | https://developer.salesforce.com/docs/industries/edu-cloud-dev-guide/guide/tooling-api-objects-delegateaccsdatasetobj.md |
 
-## Industries Common Resources Developer Guide (1467 pages)
+## Industries Common Resources Developer Guide (1480 pages)
 
 | Page | URL |
 |---|---|
@@ -1084,6 +982,7 @@ Full link list extracted programmatically from the live source file (4021 page l
 | ConnectApi.ComplianceProcedureEvaluationInfo | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/apex-connectapi-input-compliance-procedure-evaluation-info.md |
 | ConnectApi.ComplianceProcedureEvaluationRequest | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/apex-connectapi-input-compliance-procedure-evaluation-request.md |
 | ConnectApi.EngagementCustomFieldsInput | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/apex-connectapi-input-custom-fields.md |
+| ConnectApi.DecisionTableBulkLookupOptions | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/apex-connectapi-input-decision-table-bulk-lookup-options.md |
 | ConnectApi.DecisionTableCondition | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/apex-connectapi-input-decision-table-condition-representatio.md |
 | ConnectApi.DecisionTableInput | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/apex-connectapi-input-decision-table.md |
 | ConnectApi.EngagementAttendeeCreateInput | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/apex-connectapi-input-engagement-attendee-create.md |
@@ -1257,6 +1156,7 @@ Full link list extracted programmatically from the live source file (4021 page l
 | Decision Matrix Variable Input | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-requests-decision-matrix-variable.md |
 | Decision Model Export Input | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-requests-decision-model-export-input.md |
 | Decision Table Bulk Input | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-requests-decision-table-bulk-input.md |
+| Decision Table Bulk Lookup Options | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-requests-decision-table-bulk-lookup-options.md |
 | Decision Table Condition List Input | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-requests-decision-table-condition-list-input.md |
 | Decision Table Condition Input | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-requests-decision-table-condition.md |
 | Decision Table Definition Input | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-requests-decision-table-definition-input.md |
@@ -1265,6 +1165,7 @@ Full link list extracted programmatically from the live source file (4021 page l
 | Decision Table Row List Input | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-requests-decision-table-row-list-input.md |
 | Decision Table Rows List Input | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-requests-decision-table-rows-list-input.md |
 | Decision Table Source Criteria Input | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-requests-decision-table-source-criteria-input.md |
+| Decision Table Version Input | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-requests-decision-table-version-input.md |
 | Custom Fields Input | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-requests-digital-lending-custom-fields-input.md |
 | Dismiss Relationship Input | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-requests-dismiss-relationship-input.md |
 | Document Decision Input | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-requests-document-decision-input.md |
@@ -1319,6 +1220,7 @@ Full link list extracted programmatically from the live source file (4021 page l
 | Map Extracted Text Input | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-requests-map-extracted-text-input.md |
 | Member Record Input | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-requests-member-record-input.md |
 | Node Path and Tag Values Input | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-requests-node-path-and-tag-values.md |
+| Omni Analytics Log Input | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-requests-omni-analytics-log-input.md |
 | Expression Set Options Input | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-requests-options.md |
 | OrderBy Input | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-requests-order-by.md |
 | Party Expense Input | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-requests-party-expense-input.md |
@@ -1437,6 +1339,8 @@ Full link list extracted programmatically from the live source file (4021 page l
 | Decision Table Definitions (POST) | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-resources-decision-table-definition-details-post.md |
 | Decision Table Definitions (DELETE, GET) | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-resources-decision-table-definition-details.md |
 | Decision Table Execution | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-resources-decision-table-execution.md |
+| Decision Table Definition Version (GET, PATCH, DELETE) | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-resources-decision-table-version.md |
+| Decision Table Definition Versions (GET, POST) | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-resources-decision-table-versions.md |
 | Decision Table Invocation (POST) | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-resources-decisiontableid.md |
 | Interest Tags (DELETE, GET, POST) | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-resources-delete-get-create-tags.md |
 | Engagement Interaction (DELETE, GET) | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-resources-delete-get-engagement-interactions.md |
@@ -1480,6 +1384,8 @@ Full link list extracted programmatically from the live source file (4021 page l
 | Event Log (POST) | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-resources-log-event.md |
 | Context Node Mapping (POST, PATCH) | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-resources-node-mapping.md |
 | OCR Fields Mapping (GET) | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-resources-ocr-mapping-details.md |
+| Omni Analytics Logs (POST) | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-resources-omni-analytics-logs.md |
+| Omni Analytics Metadata (GET) | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-resources-omni-analytics-metadata.md |
 | Persist Context (POST) | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-resources-persist-context.md |
 | Actionable List Members Assignments Resource | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-resources-post-actionable-list-configuration-details.md |
 | Identity Verification Using Form Fields | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-resources-post-idv-inputs-submitted-through-form-fields.md |
@@ -1629,6 +1535,8 @@ Full link list extracted programmatically from the live source file (4021 page l
 | Decision Table Row | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-responses-decision-table-row-output.md |
 | Decision Table Rows List | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-responses-decision-table-rows-list-output.md |
 | Decision Table Source Criteria Output | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-responses-decision-table-source-criteria-output.md |
+| Decision Table Version Detail | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-responses-decision-table-version-detail.md |
+| Decision Table Version Output | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-responses-decision-table-version-output.md |
 | Dependency Detail Output | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-responses-dependency-detail-output.md |
 | Custom Fields Result | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-responses-digital-lending-custom-fields-result.md |
 | Dismiss Relationship | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-responses-dismiss-relationship.md |
@@ -1733,6 +1641,13 @@ Full link list extracted programmatically from the live source file (4021 page l
 | OCR Target Object Field Mapping | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-responses-ocr-target-object-field-mappin.md |
 | OCR Target Object Output | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-responses-ocr-target-object-output.md |
 | OCR Template Output | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-responses-ocr-template-output.md |
+| Omni Analytics Log Create Details | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-responses-omni-analytics-log-create.md |
+| Omni Analytics Metadata | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-responses-omni-analytics-metadata.md |
+| Omni Analytics Setting | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-responses-omni-analytics-setting.md |
+| Omni Analytics Tracking Component | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-responses-omni-analytics-tracking-component.md |
+| Omni Analytics External Tracking Definition | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-responses-omni-analytics-tracking-external-def.md |
+| Omni Analytics External Tracking Event Definition | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-responses-omni-analytics-tracking-external-event-def.md |
+| Omni Analytics Tracking Group | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-responses-omni-analytics-tracking-group.md |
 | Omniscript Elements List | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-responses-omniscript-elements-list.md |
 | Omniscript Output | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-responses-omniscript-output.md |
 | Omniscript Element Discovery Framework Output | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/connect-responses-os-element-discovery-framework-output.md |
@@ -2124,21 +2039,16 @@ Full link list extracted programmatically from the live source file (4021 page l
 | Response Bodies | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/omnistudio-integration-procedure-apis-responses.md |
 | Integration Procedure | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/omnistudio-integration-procedure-apis.md |
 | Omnistudio Metadata API Types | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/omnistudio-metadata-api-parent.md |
+| Request Bodies | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/omnistudio-omni-analytics-apis-requests.md |
+| Resources | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/omnistudio-omni-analytics-apis-resources.md |
+| Response Bodies | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/omnistudio-omni-analytics-apis-responses.md |
+| Omni Analytics | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/omnistudio-omni-analytics-apis.md |
 | Omnistudio | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/omnistudio-overview.md |
 | Omnistudio Standard Objects | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/omnistudio-standard-objects-parent.md |
-| ImpactStrategy | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/outcome-management-apis-impactstrategy.md |
-| ImpactStrategyAssignment | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/outcome-management-apis-impactstrategyassignment.md |
-| IndicatorAssignment | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/outcome-management-apis-indicatorassignment.md |
-| IndicatorDefinition | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/outcome-management-apis-indicatordefinition.md |
-| IndicatorPerformancePeriod | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/outcome-management-apis-indicatorperformanceperiod.md |
-| IndicatorResult | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/outcome-management-apis-indicatorresult.md |
-| Outcome | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/outcome-management-apis-outcome.md |
-| OutcomeActivity | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/outcome-management-apis-outcomeactivity.md |
-| TimePeriod | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/outcome-management-apis-timeperiod.md |
+| Omnistudio Tooling API Objects | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/omnistudio-tooling-objects-parent.md |
 | Outcome Management Data Model | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/outcome-management-data-model.md |
 | Outcome Management | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/outcome-management-developer-guide.md |
 | Introduction to Outcome Management | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/outcome-management-introduction.md |
-| Outcome Management Standard Objects | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/outome-management-standard-objects.md |
 | Outreach List API Resources | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/outreach-list-apis-resources.md |
 | Outreach List API Responses | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/outreach-list-apis-responses.md |
 | Outreach List Connect APIs | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/outreach-list-connect-apis.md |
@@ -2353,7 +2263,6 @@ Full link list extracted programmatically from the live source file (4021 page l
 | SuggestedAssessmentDef | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/sforce-api-objects-suggestedassessmentdef.md |
 | SuggestedAssessmentReason | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/sforce-api-objects-suggestedassessmentreason.md |
 | TimelineObjectDefinitionLocalization | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/sforce-api-objects-timelineobjectdefinitionlocalization.md |
-| UnitOfMeasure | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/sforce-api-objects-unitofmeasure.md |
 | VirtualVisitConfig | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/sforce-api-objects-virtualvisitconfig.md |
 | Apex Reference | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/srvprocstudio-apex-reference.md |
 | Service Process Studio Metadata Types | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/srvprocstudio-metadata-apis-parent.md |
@@ -2422,6 +2331,8 @@ Full link list extracted programmatically from the live source file (4021 page l
 | OcrTargetObjFieldMapping | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/tooling-api-objects-ocrtargetobjfieldmapping.md |
 | OcrTemplate | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/tooling-api-objects-ocrtemplate.md |
 | OcrTemplateSampleDocument | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/tooling-api-objects-ocrtemplatesampledocument.md |
+| OmniExtTrackingDef | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/tooling-api-objects-omniexttrackingdef.md |
+| OmniTrackingGroup | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/tooling-api-objects-omnitrackinggroup.md |
 | RecordAggregationDefinition | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/tooling-api-objects-recordaggregationdefinition.md |
 | RecordAggregationJoinCondition | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/tooling-api-objects-recordaggregationjoincondition.md |
 | RecordAggregationObject | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/tooling-api-objects-recordaggregationobject.md |
@@ -2446,7 +2357,7 @@ Full link list extracted programmatically from the live source file (4021 page l
 | Virtual Calls Standard Objects | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/virtual-calls-standard-objects.md |
 | Virtual Calls | https://developer.salesforce.com/docs/industries/industries-common-dev/guide/virtual-calls.md |
 
-## Energy and Utilities Cloud Developer Guide (129 pages)
+## Energy and Utilities Cloud Developer Guide (137 pages)
 
 | Page | URL |
 |---|---|
@@ -2510,22 +2421,19 @@ Full link list extracted programmatically from the live source file (4021 page l
 | Energy and Utilities Cloud Fields on Standard Objects | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/eu-fields-on-standard-objects.md |
 | Energy and Utilities Cloud | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/eu-intro.md |
 | Energy and Utilities Cloud Standard Objects | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/eu-objects-overview.md |
+| Grantmaking in Energy and Utilities Cloud | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/grantmaking-in-energy-utilities.md |
 | Benefit | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/npc-pm-objects-benefit-standard-fields.md |
-| BenefitDisbursement | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/npc-pm-objects-benefitdisbursement-standard-fields.md |
 | BenefitType | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/npc-pm-objects-benefittype-standard-fields.md |
 | Invocable Actions | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/resources-actions-invocable.md |
 | Energy and Utilities Associated Objects | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-associated-objects-list.md |
 | AccountBillingAccount | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-accountbillingaccount.md |
 | Address | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-address.md |
+| Asset | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-asset.md |
 | AssetTimesheet | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-assettimesheet.md |
 | BalanceAdjustmentRequest | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-balanceadjustmentrequest.md |
-| BenefitSchedule | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-benefitschedule.md |
-| BenefitSession | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-benefitsession.md |
 | BillingAccount | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-billingaccount.md |
 | BillingAccountContact | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-billingaccountcontact.md |
-| Budget | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-budget.md |
 | CartItemRecipient | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-cartitemrecipient.md |
-| CaseProgram | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-caseprogram.md |
 | CaseRelatedSubject | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-caserelatedsubject.md |
 | CostCenter | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-costcenter.md |
 | DifferentialShift | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-differentialshift.md |
@@ -2535,13 +2443,17 @@ Full link list extracted programmatically from the live source file (4021 page l
 | IndicatorAssignment | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-indicatorassignment.md |
 | IndividualApplication | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-individualapplication.md |
 | IndividualApplicationItem | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-individualapplicationitem.md |
+| IndvaAplnItemProdtAttr | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-indvapplnitemprodtattr.md |
 | JobExpenseType | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-jobexpensetype.md |
 | LaborUnion | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-laborunion.md |
 | Location | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-location.md |
+| MktAudienceList | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-mktaudiencelist.md |
 | ObjectMilestoneCreatedDtlEvent | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-objectmilestonecreateddtlevent.md |
 | ObjectMilestoneCreatedEvent | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-objectmilestonecreatedevent.md |
 | ObjectMilestoneTask | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-objectmilestonetask.md |
 | OpportunityProductRecipient | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-opportunityproductrecipient.md |
+| OrderItem | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-orderitem.md |
+| OrderItemRecipient | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-orderitemrecipient.md |
 | OvertimeApprover | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-overtimeapprover.md |
 | OvertimeType | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-overtimetype.md |
 | PayGrade | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-paygrade.md |
@@ -2553,19 +2465,26 @@ Full link list extracted programmatically from the live source file (4021 page l
 | ProgramApplnFormTemplate | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-programapplnformtemplate.md |
 | ProgramEnrollment | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-programenrollment.md |
 | ProgramProduct | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-programproduct.md |
+| QuoteLineItem | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-quotelineitem.md |
+| QuoteLineItemRecipient | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-quotelineitemrecipient.md |
 | QuoteLineRecipientPrice | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-quotelinerecipientprice.md |
 | ResourceAbsence | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-resourceabsence.md |
 | ResourceCallOut | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-resourcecallout.md |
 | ResourceCallOutAssignment | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-resourcecalloutassignment.md |
 | ResourceCallOutAttempt | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-resourcecalloutattempt.md |
 | ResourceCallOutRequirement | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-resourcecalloutrequirement.md |
+| ResourceCallOutRqmtRun | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-resourcecalloutrqmtrun.md |
+| SalesAgreement | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-salesagreement.md |
+| SalesAgreementProduct | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-salesagreementproduct.md |
+| SalesAgreementProductRecipient | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-salesagreementproductrecipient.md |
 | ServiceOutage | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-serviceoutage.md |
 | ServiceOutageIncident | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-serviceoutageincident.md |
 | ServiceOutageServicePoint | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-serviceoutageservicepoint.md |
 | ServicePoint | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-servicepoint.md |
-| serviceresource | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-serviceresource.md |
+| ServiceResource | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-serviceresource.md |
 | ServiceResourceCostRule | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-serviceresourcecostrule.md |
 | ServiceResourceLeaveBalance | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-serviceresourceleavebalance.md |
+| ServiceRsrcCallOutPref | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-servicersrccalloutpref.md |
 | SupplementalCompensation | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-supplementalcompensation.md |
 | TimeSheet | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-timesheet.md |
 | TimeSheetEntry | https://developer.salesforce.com/docs/industries/eu-developer-guide/guide/sforce-api-objects-timesheetentry.md |
@@ -2948,11 +2867,12 @@ Full link list extracted programmatically from the live source file (4021 page l
 | RequestForPrpsSummaryVer | https://developer.salesforce.com/docs/industries/media-developer-guide/guide/sforce-api-objects-requestforprpssummaryver.md |
 | Media Cloud Fields on UnitOfMeasure | https://developer.salesforce.com/docs/industries/media-developer-guide/guide/sforce-api-objects-unitofmeasure.md |
 
-## Nonprofit Cloud Developer Guide (331 pages)
+## Nonprofit Cloud Developer Guide (251 pages)
 
 | Page | URL |
 |---|---|
 | Close Gift Commitment Action | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/actions-obj-close-gift-commitment.md |
+| Create Households for Person Accounts Action | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/actions-obj-create-households-for-person-accounts.md |
 | Manage Custom Gift Commitment Schedules Action | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/actions-obj-manage-custom-gift-cmt-schedule.md |
 | Manage Gift Default Designations Action | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/actions-obj-manage-gift-default-designations.md |
 | Manage Gift Transaction Designations Action | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/actions-obj-manage-gift-trxn-designations.md |
@@ -2960,16 +2880,18 @@ Full link list extracted programmatically from the live source file (4021 page l
 | Pause Gift Commitment Schedule Action | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/actions-obj-pause-gift-commitment-schedule.md |
 | Process Gift Commitment Action | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/actions-obj-process-gift-commitment.md |
 | Process Gift Entries Action | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/actions-obj-process-gift-entries.md |
+| Recalculate Household Names Action | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/actions-obj-recalculate-household-names.md |
 | Resume Gift Commitment Schedule Action | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/actions-obj-resume-gift-commitment-schedule.md |
 | Update Processed Gift Entries Action | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/actions-obj-update-gift-entries.md |
+| HouseholdCreationApexOutput Class | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/apex-class-householdcreationapexoutput.md |
+| HouseholdNameApexOutput Class | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/apex-class-householdnameapexoutput.md |
+| HouseholdNamingApexOutput Class | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/apex-class-householdnamingapexoutput.md |
+| runtime_industries_household_automation_impl Namespace | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/apex-namespace-runtime-industries-household-automation-impl.md |
 | Requests | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/case-management-business-apis-requests.md |
 | Resources | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/case-management-business-apis-resources.md |
 | Responses | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/case-management-business-apis-responses.md |
 | Case Management Business API | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/case-management-business-apis.md |
-| Account Input | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-requests-account-input.md |
-| Account Relation Input | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-requests-account-relation-input.md |
 | Address Details | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-requests-address-detail.md |
-| Address Input | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-requests-address-input.md |
 | Benefit Disbursements Input | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-requests-benefit-disbursements-input.md |
 | Benefit Schedule Participants Input | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-requests-benefit-schedule-participants-input.md |
 | Benefit Session Participants Input | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-requests-benefit-session-participants-input.md |
@@ -2986,19 +2908,12 @@ Full link list extracted programmatically from the live source file (4021 page l
 | Designation Details Input | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-requests-designation-detail.md |
 | Donor Details Input | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-requests-donor-detail.md |
 | Donor Options Details Input | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-requests-donor-options-detail.md |
-| Record Aggregation Definition Input | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-requests-dpe-generation-input.md |
-| Group Definition Input | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-requests-group-definition-input.md |
-| Group Input | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-requests-group-input.md |
-| Group Merge Input | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-requests-group-merge-input.md |
-| Member Record Input | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-requests-member-record-input.md |
 | Outreach Source Code Details Input | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-requests-outreach-source-code-detail.md |
 | Payment Instrument Details Input | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-requests-payment-instrument-detail.md |
 | Preview Benefit Session Input | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-requests-preview-benefit-session-input.md |
 | Processing Options Details Input | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-requests-processing-options-detail.md |
 | Program Enrollment Input | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-requests-program-enrollment-input.md |
 | Program Enrollments Input | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-requests-program-enrollments-input.md |
-| Relationships Input | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-requests-relationships-input.md |
-| Record Rollup Result Input | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-requests-rollup-definitions-input.md |
 | Transaction Details Input | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-requests-transaction-detail.md |
 | Transaction Payment Update Request Input | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-requests-transaction-payment-update-request.md |
 | Transaction Payment Updates Input | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-requests-transaction-payment-updates-input.md |
@@ -3016,7 +2931,6 @@ Full link list extracted programmatically from the live source file (4021 page l
 | Commitments (POST) | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-resources-commitments-post.md |
 | Benefit Schedule Sessions (POST) | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-resources-create-benefit-schedule.md |
 | Create Care Plan Tasks | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-resources-create-care-plan-task.md |
-| Record Aggregation DPE Definition Generation (POST) | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-resources-dpe-generation.md |
 | Program Enrollments (POST) | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-resources-enroll-participants-in-program.md |
 | Benefit Disbursement Field Set API Names | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-resources-fieldset-names-benefit-disbursement.md |
 | Get Care Plan Tasks | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-resources-get-care-plan-task.md |
@@ -3024,12 +2938,7 @@ Full link list extracted programmatically from the live source file (4021 page l
 | Gift Transaction Designations | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-resources-gift-designations.md |
 | Gifts Transactions (POST) | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-resources-gift-transaction-post.md |
 | Gift Transactions | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-resources-gift-transactions.md |
-| Group Related Records (GET) | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-resources-group-accounts-related-records.md |
-| Group Definitions Merge (POST) | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-resources-group-definitions-merge.md |
-| Group Definitions (POST) | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-resources-group-definitions.md |
-| Group Fields (GET) | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-resources-group-fields-merge.md |
 | Benefit Schedule Participants (DELETE) | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-resources-remove-benefitschedule-participant.md |
-| Record Rollup Definitions (POST) | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-resources-rollup-definitions.md |
 | Transactions Payment Updates (POST) | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-resources-transaction-payment-update.md |
 | Update Care Plan Tasks | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-resources-update-care-plan-tasks.md |
 | Program Enrollments (PUT) | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-resources-update-enroll-participants-in-program.md |
@@ -3048,7 +2957,6 @@ Full link list extracted programmatically from the live source file (4021 page l
 | Create Gift | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-responses-create-gift-output.md |
 | Create Gift Response Details | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-responses-create-gift-response-detail.md |
 | Create Gift Response Link | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-responses-create-gift-response-link.md |
-| Data Processing Engine Definition List Output | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-responses-dpe-generation-output.md |
 | Error Details | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-responses-error-detail.md |
 | Field Set Output | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-responses-field-set-output.md |
 | Field Sets Output | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-responses-field-sets-output.md |
@@ -3063,16 +2971,9 @@ Full link list extracted programmatically from the live source file (4021 page l
 | Gift Transaction Linked Designations Output | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-responses-gift-transaction-linked-designations-output.md |
 | Gift Transaction Record Output | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-responses-gift-transaction-record-output.md |
 | Gift Transactions Output | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-responses-gift-transactions-output.md |
-| Group Definition | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-responses-group-output.md |
-| Group Related Entity | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-responses-group-related-entity-output.md |
 | Link Details | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-responses-link-detail.md |
-| Group Fields | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-responses-merge-group-fields-output.md |
 | Preview Benefit Sessions Output | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-responses-preview-benefit-sessions-output.md |
 | Program Enrollments Output | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-responses-program-enrollments-output.md |
-| Record Rollup Result Column | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-responses-record-rollup-result-column-output.md |
-| Record Rollup Result Last Updated Details | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-responses-record-rollup-result-last-updated-details-output.md |
-| Record Rollup Results | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-responses-record-rollup-result-output.md |
-| Record Rollup Result Row | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-responses-record-rollup-result-row-output.md |
 | Standard Field Details | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-responses-standard-field-detail.md |
 | Standard Object Details | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-responses-standard-object-detail.md |
 | Transaction Payment Updates | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-responses-transaction-payment-updates-output.md |
@@ -3083,6 +2984,7 @@ Full link list extracted programmatically from the live source file (4021 page l
 | Update Commitment Response Link | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/connect-responses-update-commitment-response-lin.md |
 | Fundraising Invocable Actions | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/fundraising-actions-parent.md |
 | AffinityScoreDefinition | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/fundraising-affinityscoredefinition-metadata-api.md |
+| Fundraising Apex Reference | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/fundraising-apex-reference.md |
 | DonorGiftConcept | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/fundraising-api-objects-donorgiftconcept.md |
 | DonorGiftConceptOpportunity | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/fundraising-api-objects-donorgiftconceptopportunity.md |
 | GiftActuarialEntry | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/fundraising-api-objects-giftactuarialentry.md |
@@ -3099,16 +3001,7 @@ Full link list extracted programmatically from the live source file (4021 page l
 | FieldMappingConfig | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/fundraising-fieldmappingconfig-metadata-api.md |
 | Flow for Fundraising | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/fundraising-flow-metadata-api.md |
 | Fundraising Metadata API Types | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/fundraising-metadata-api-parent.md |
-| IndustriesSettings | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/grantmaking-industriessettings.md |
-| Grantmaking Metadata API Types | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/grantmaking-metadata-api-types.md |
-| Request Bodies | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/group-membership-and-households-apis-requests.md |
-| Resources | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/group-membership-and-households-apis-resources.md |
-| Response Bodies | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/group-membership-and-households-apis-responses.md |
-| REST Reference | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/group-membership-and-households-apis-rest-references.md |
-| Group Membership and Households Business APIs | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/group-membership-and-households-business-apis.md |
-| Group Membership and Households Standard Objects | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/group-membership-and-households-standard-objects.md |
 | Previous Versions | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/nonprofit-cloud-pdf-archive.md |
-| Grantmaking Tooling API Object | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/nonprofit-cloud-tooling-api-parent.md |
 | StandardObjectNameChangeEvent | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/npc-associated-objects-change-event.md |
 | StandardObjectNameFeed | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/npc-associated-objects-feed.md |
 | StandardObjectNameHistory | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/npc-associated-objects-history.md |
@@ -3154,23 +3047,6 @@ Full link list extracted programmatically from the live source file (4021 page l
 | Fundraising Fields on Other Objects | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/npc-fundraising-fields-standard-objects.md |
 | Fundraising Standard Objects | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/npc-fundraising-standard-objects.md |
 | Fundraising Tooling API Objects | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/npc-fundraising-tooling-api-object.md |
-| Grantmaking Data Model | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/npc-grant-budget-data-model.md |
-| ApplicationForm | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/npc-grantmaking-applicationform.md |
-| ApplicationFormEvalSection | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/npc-grantmaking-applicationformevalsection.md |
-| ApplicationFormEvaluation | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/npc-grantmaking-applicationformevaluation.md |
-| ApplicationRenderMethod | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/npc-grantmaking-applicationrendermethod.md |
-| ApplicationStageDefinition | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/npc-grantmaking-applicationstagedefinition.md |
-| FundingAwardParticipant | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/npc-grantmaking-fundingawardparticipant.md |
-| FundingAwardRqmtSection | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/npc-grantmaking-fundingawardrqmtsection.md |
-| FundingOppParticipant | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/npc-grantmaking-fundingoppparticipant.md |
-| Grantmaking Fields on Other Objects | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/npc-grantmaking-grantmaking-fields-on-other-objects.md |
-| IndicatorAssignment | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/npc-grantmaking-indicatorassignment.md |
-| IndicatorPerformancePeriod | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/npc-grantmaking-indicatorperformanceperiod.md |
-| IndividualApplicationTask | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/npc-grantmaking-individualapplicationtask.md |
-| IndividualApplnParticipant | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/npc-grantmaking-individualapplnparticipant.md |
-| IndvApplicationTaskParticipant | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/npc-grantmaking-indvapplicationtaskparticipant.md |
-| OutcomeActivity | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/npc-grantmaking-outcomeactivity.md |
-| Program | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/npc-grantmaking-program.md |
 | Group Memberships and Households in Nonprofit Cloud | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/npc-group-memberships-households.md |
 | Introduction to Nonprofit Cloud | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/npc-intro.md |
 | Grantmaking | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/npc-introduction-to-grantmaking.md |
@@ -3193,37 +3069,17 @@ Full link list extracted programmatically from the live source file (4021 page l
 | Outcome | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/outcome-management-apis-outcome.md |
 | OutcomeActivity | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/outcome-management-apis-outcomeactivity.md |
 | TimePeriod | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/outcome-management-apis-timeperiod.md |
-| Outcome Management Data Model | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/outcome-management-data-model.md |
 | Outcome Management Standard Objects | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/outome-management-standard-objects.md |
 | Requests | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/program-mgmt-business-apis-requests.md |
 | Resources | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/program-mgmt-business-apis-resources.md |
 | Responses | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/program-mgmt-business-apis-responses.md |
 | REST Reference | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/program-mgmt-business-apis-rest-references.md |
 | Program Management Business APIs | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/program-mgmt-business-apis.md |
-| Group Membership and Households Data Model | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/psc-data-model-party-relationship-groups.md |
 | Provider Management Data Model | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/psc-provider-management-data-model.md |
-| Record Rollup Definitions Metadata API Types | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/record-rollup-definitions-metadata-api-parent.md |
-| Record Rollup Definitions Standard Objects | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/record-rollup-definitions-standard-objects.md |
-| Record Rollup Definitions Tooling API Objects | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/record-rollup-definitions-tooling-objects-parent.md |
+| Record Rollup in Nonprofit Cloud | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/record-rollup-in-nonprofit.md |
 | REST Reference | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/rest-apis-case-management.md |
-| Requests | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/rollup-definitions-apis-requests.md |
-| Resources | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/rollup-definitions-apis-resources.md |
-| Responses | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/rollup-definitions-apis-responses.md |
-| REST Reference | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/rollup-definitions-apis-rest-references.md |
-| Record Rollup Definitions Business APIs | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/rollup-definitions-apis.md |
-| Record Rollup Definitions | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/rollup-definitions.md |
-| AccountAccountRelation | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-accountaccountrelation.md |
-| ApplicationDecision | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-applicationdecision.md |
-| ApplicationReview | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-applicationreview.md |
-| ApplicationTimeline | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-applicationtimeline.md |
 | BenefitSchedule | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-benefitschedule.md |
 | BenefitSession | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-benefitsession.md |
-| Budget | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-budget.md |
-| BudgetAllocation | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-budgetallocation.md |
-| BudgetCategory | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-budgetcategory.md |
-| BudgetCategoryValue | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-budgetcategoryvalue.md |
-| BudgetParticipant | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-budgetparticipant.md |
-| BudgetPeriod | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-budgetperiod.md |
 | CarePlan | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-careplan.md |
 | CarePlanTemplate | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-careplantemplate.md |
 | CarePlanTemplateBenefit | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-careplantemplatebenefit.md |
@@ -3232,27 +3088,15 @@ Full link list extracted programmatically from the live source file (4021 page l
 | CaseProgram | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-caseprogram.md |
 | ComplaintCase | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-complaintcase.md |
 | ComplaintParticipant | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-complaintparticipant.md |
-| ContactContactRelation | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-contactcontactrelation.md |
-| FundingAward | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-fundingaward.md |
-| FundingAwardAmendment | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-fundingawardamendment.md |
-| FundingAwardRequirement | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-fundingawardrequirement.md |
-| FundingDisbursement | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-fundingdisbursement.md |
-| FundingOpportunity | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-fundingopportunity.md |
 | GoalAssignment | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-goalassignment.md |
 | GoalDefinition | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-goaldefinition.md |
-| IndividualApplication | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-individualapplication.md |
-| Grantmaking Object Reference | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-object-reference-parent.md |
 | PartyPhilanthropicAssessment | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-partyphilanthropicassessment.md |
 | PartyPhilanthropicIndicator | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-partyphilanthropicindicator.md |
 | PartyPhilanthropicMilestone | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-partyphilanthropicmilestone.md |
 | PartyPhilanthropicOccurrence | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-partyphilanthropicoccurrence.md |
-| PartyRelationshipGroup | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-partyrelationshipgroup.md |
-| PartyRoleRelation | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-partyrolerelation.md |
-| PreliminaryApplicationRef | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-preliminaryapplicationref.md |
 | Program | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-program.md |
 | ProgramEnrollment | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-programenrollment.md |
 | PublicComplaint | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-publiccomplaint.md |
-| RecordAggregationResult | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-recordaggregationresult.md |
 | RecurrenceSchedule | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-recurrenceschedule.md |
 | Referral | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-referral.md |
 | UnitOfMeasure | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-api-objects-unitofmeasure.md |
@@ -3261,11 +3105,6 @@ Full link list extracted programmatically from the live source file (4021 page l
 | InteractionRelatedAccount | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-psc-api-objects-interactionrelatedaccount.md |
 | InteractionSumDiscussedAccount | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-psc-api-objects-interactionsumdiscussedaccount.md |
 | InteractionSummary | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/sforce-psc-api-objects-interactionsummary.md |
-| ApplicationRecordTypeConfig | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/tooling-api-objects-applicationrecordtypeconfig.md |
-| RecordAggregationDefinition | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/tooling-api-objects-recordaggregationdefinition.md |
-| RecordAggregationJoinCondition | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/tooling-api-objects-recordaggregationjoincondition.md |
-| RecordAggregationObject | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/tooling-api-objects-recordaggregationobject.md |
-| RecordAggregationObjectFilter | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/tooling-api-objects-recordaggregationobjectfilter.md |
 | ApplicationStageDefinition | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/volunteer-mgmt-api-obect-applicationstagedefinition.md |
 | JobPositionAssignment | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/volunteer-mgmt-api-object-jobpositionassignment.md |
 | ApplicationRenderMethod | https://developer.salesforce.com/docs/industries/nonprofit-cloud/guide/volunteer-mgmt-api-objects-application-render-method.md |

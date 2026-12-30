@@ -133,7 +133,7 @@ All additional role/industry entries from the hub need discovery and validation;
 
 See [data/seed-eu-2026-11-22.yaml](data/seed-eu-2026-11-22.yaml). Its factual examples include:
 - Sales Cloud Core: EUR 195/user/month, billed annually; published bundle contains Slack Business+ and Tableau Next.
-- Communications Cloud Growth EUR 300/user/month; Advanced EUR 450/user/month (rechecked 2026-12-30; the 2026-11-22 seed recorded EUR 325 and EUR 475, kept as historical); B2B BSS Suite starting at EUR 4,000,000/org/year.
+- Communications Cloud Growth EUR 300/user/month; Advanced EUR 450/user/month (rechecked 2026-12-30; the 2026-11-22 seed recorded EUR 325 and EUR 475, kept as historical); Sales Max and Service Max EUR 800/user/month and Sales & Service Max EUR 825/user/month (observed 2026-12-30; not assumed to be a rename of the older Agentforce 1 editions); B2B BSS Suite starting at EUR 4,000,000/org/year.
 - Agentforce Flex Credits EUR 500 per 100,000 credits; Conversations EUR 2/conversation.
 - Marketing Cloud Next Growth EUR 1,500/org/month.
 - Data 360 Profiles USD 240 per 1,000 profiles/year; currency deliberately preserved despite the EU URL.

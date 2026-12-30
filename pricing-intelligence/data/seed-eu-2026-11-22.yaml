@@ -79,6 +79,21 @@ offers:
     name: Communications Cloud Advanced
     offer_type: EDITION
     sku: null
+  - id: offer-comms-sales-max
+    family_id: family-comms
+    name: Communications Cloud Sales Max
+    offer_type: EDITION
+    sku: null
+  - id: offer-comms-service-max
+    family_id: family-comms
+    name: Communications Cloud Service Max
+    offer_type: EDITION
+    sku: null
+  - id: offer-comms-sales-service-max
+    family_id: family-comms
+    name: Communications Cloud Sales & Service Max
+    offer_type: EDITION
+    sku: null
   - id: offer-comms-b2b-bss
     family_id: family-comms
     name: Communications Cloud B2B BSS Suite
@@ -195,6 +210,45 @@ price_observations:
     qualifier: PUBLIC_LIST_PRICE
     source_id: sf-comms-2026-12-30
     source_section: Communications Cloud Advanced
+    verification: SOURCE_VERIFIED
+    status: CURRENT
+  - id: price-comms-sales-max-eur-2026-12-30
+    offer_id: offer-comms-sales-max
+    amount: 800
+    currency: EUR
+    unit: USER
+    unit_quantity: 1
+    display_period: MONTH
+    billing_cadence: ANNUAL
+    qualifier: PUBLIC_LIST_PRICE
+    source_id: sf-comms-2026-12-30
+    source_section: Communications Cloud Sales Max
+    verification: SOURCE_VERIFIED
+    status: CURRENT
+  - id: price-comms-service-max-eur-2026-12-30
+    offer_id: offer-comms-service-max
+    amount: 800
+    currency: EUR
+    unit: USER
+    unit_quantity: 1
+    display_period: MONTH
+    billing_cadence: ANNUAL
+    qualifier: PUBLIC_LIST_PRICE
+    source_id: sf-comms-2026-12-30
+    source_section: Communications Cloud Service Max
+    verification: SOURCE_VERIFIED
+    status: CURRENT
+  - id: price-comms-sales-service-max-eur-2026-12-30
+    offer_id: offer-comms-sales-service-max
+    amount: 825
+    currency: EUR
+    unit: USER
+    unit_quantity: 1
+    display_period: MONTH
+    billing_cadence: UNKNOWN
+    qualifier: PUBLIC_LIST_PRICE
+    source_id: sf-comms-2026-12-30
+    source_section: "Compare editions: Communications Cloud Sales & Service Max (comparison table only; billing cadence not stated there)"
     verification: SOURCE_VERIFIED
     status: CURRENT
   - id: price-comms-b2b-bss-eur

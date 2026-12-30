@@ -64,7 +64,6 @@ ind.rm_headless_revenue_skills.htm	Revenue Cloud Skills with an AI Agent (Beta)	
 platform.aif_billing.htm	Billing Considerations for AIforce Agent Actions	264.0.0	read	2026-12-30
 platform.aif_flex_credits.htm	Flex Credits Billable Usage Types for Agent Actions	264.0.0	read	2026-12-30
 platform.aif_welcome.htm	Welcome to AIforce	264.0.0	search	2026-12-30
-platform.api_governance.htm	Release Note Changes	n/a	search	2026-12-30
 platform.claude_product_areas.htm	Product Areas in Salesforce in Claude	264.0.0	search	2026-12-30
 platform.headless_toolkit_app_org_prep.htm	Prepare Your Org for the Headless Toolkit App	264.0.0	read	2026-12-30
 platform.set_up_salesforce_in_claude.htm	Set Up Salesforce in Claude	264.0.0	read	2026-12-30
@@ -73,6 +72,7 @@ release-notes.rn_agentforce_multi_agent_orchestrate.htm	Multi-Agent Orchestratio
 release-notes.rn_agentforce_skills.htm	Reusable Skills for Agentforce Coworker	264.0.0	search	2026-12-30
 release-notes.rn_api_soap_login.htm	Use Any API Auth Permission	264.0.0	listed	2026-12-30
 release-notes.rn_api_soap_login_retirement.htm	SOAP login() Retirement	264.0.0	listed	2026-12-30
+release-notes.rn_change_log.htm	Release Note Changes	264.0.0	search	2026-12-30
 release-notes.rn_comms_apply_mass_discounts_on_large_quotes.htm	Mass Discounts	264.0.0	listed	2026-12-30
 release-notes.rn_comms_communications_tm_forum_api.htm	Communications TM Forum API	264.0.0	read	2026-12-30
 release-notes.rn_comms_enterprise_quote_automation_container.htm	Agentforce for Enterprise Quoting	264.0.0	read	2026-12-30

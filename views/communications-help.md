@@ -22,7 +22,7 @@ Markers: **[Doc]** is stated on the linked page. **[Inference]** is Enxoo interp
 | Consumer Sales | RevenueLifecycleManagementAddOn, CMERLMB2CAddOn |
 | Promotions | CMERLMB2CAddOn, CommsCloudSales, CMEMultiRecipient, RevenueLifecycleManagementAddOn |
 
-**[Inference]** These look like technical licence names, not order-form products. Do not quote them as SKUs in an RFP answer.
+**[Doc]** The four capability lists and edition requirements were independently corroborated against indexed Salesforce Help content on 2026-12-30. **[Inference]** Treat these technical licence names as prerequisites, not proof of purchased order-form SKUs, commercial inclusion, provisioned licences, assigned permission sets or runtime access. Check the customer's order form, Company Information, permission set licences, assignments and effective access separately.
 
 ## Track B — Salesforce Platform (core)
 
@@ -88,5 +88,5 @@ Markers: **[Doc]** is stated on the linked page. **[Inference]** is Enxoo interp
 
 1. Find the article with the Salesforce Docs connector. Do not write an article ID from memory.
 2. Add its ID, title, release, evidence and date to [`help-links.tsv`](help-links.tsv).
-   Evidence values: `read` (full page read), `search` (excerpt returned by the connector), `listed` (only seen as a link on a page that was read).
+   Evidence values: `read` (full article body retrieved), `search` (body excerpt from the connector or an official Salesforce page indexed in search; same article ID), `listed` (link/title only, even when a related article corroborates the feature). A listed URL or successful offline link check does not establish GA, licence eligibility or actual org access. Do not promote an article to read merely because its URL returns an HTML loading shell.
 3. Add the link here and run `python3 scripts/check_views.py`.

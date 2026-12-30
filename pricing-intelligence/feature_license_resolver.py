@@ -3,6 +3,7 @@
 import argparse
 import json
 import re
+from functools import lru_cache
 from pathlib import Path
 
 DEFAULT_DATA = Path(__file__).resolve().parent / "data" / "feature-entitlements-2026-12-30.json"
@@ -31,13 +32,18 @@ def _unique(items, label):
     return {row["id"]: row for row in items}
 
 
+@lru_cache(maxsize=None)
+def _seed_ids(seed):
+    """Record IDs in a committed seed file; cached because every query validates its references."""
+    return frozenset(re.findall(r"(?m)^\s*- id: ([\w.-]+)\s*$", seed.read_text(encoding="utf-8"))) if seed.is_file() else frozenset()
+
+
 def _seed_ref_exists(ref):
     """True if "pricing-intelligence/data/<file>.yaml#<id>" names a record in a committed seed file."""
     match = SEED_REF.fullmatch(str(ref))
     if not match:
         return False
-    seed = DEFAULT_DATA.parent / match[1]
-    return seed.is_file() and re.search(r"(?m)^\s*- id: " + re.escape(match[2]) + r"\s*$", seed.read_text(encoding="utf-8")) is not None
+    return match[2] in _seed_ids(DEFAULT_DATA.parent / match[1])
 
 
 def validate(graph):
@@ -140,8 +146,8 @@ def _edition_status(paths):
 def _status(all_paths, shown, holdings, inventory_supplied):
     """Customer status. Holdings are checked against every path, not only those the edition filter shows."""
     relevant = [p for p in all_paths if {p["offer_id"], *p.get("eligible_offer_ids", [])} & set(holdings)]
-    if any(p["verification"] == "CONFLICTED" for p in relevant):
-        return "CONFLICTED"
+    conflicted = [p for p in relevant if p["verification"] == "CONFLICTED"]
+    disputed_offers = {p["offer_id"] for p in conflicted}
     verified = [p for p in all_paths if p["verification"] == "SOURCE_VERIFIED"]
     # Contract evidence always outranks a self-reported holding.
     for level, relation, status in (
@@ -150,8 +156,12 @@ def _status(all_paths, shown, holdings, inventory_supplied):
         ("SELF_REPORTED", "INCLUDED_IN_EDITION", "SELF_REPORTED_HOLDING_TECHNICAL_CHECK_REQUIRED"),
         ("SELF_REPORTED", "AVAILABLE_AS_ADDON", "SELF_REPORTED_ADDON_TECHNICAL_CHECK_REQUIRED"),
     ):
-        if any(p["relation"] == relation and holdings.get(p["offer_id"], {}).get("verification") == level for p in verified):
+        if any(p["relation"] == relation and holdings.get(p["offer_id"], {}).get("verification") == level
+               and p["offer_id"] not in disputed_offers for p in verified):
             return status
+    # A conflict elsewhere must not cancel an undisputed holding, so it is checked only now.
+    if conflicted:
+        return "CONFLICTED"
     absent = {p["offer_id"] for p in verified if p["relation"] == "NOT_AVAILABLE_IN_EDITION"}
     usable = {o for p in verified if p["relation"] == "AVAILABLE_AS_ADDON" for o in p.get("eligible_offer_ids", [])}
     if usable & set(holdings):

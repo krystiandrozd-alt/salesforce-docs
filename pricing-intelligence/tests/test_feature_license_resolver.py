@@ -135,6 +135,15 @@ class FeatureLicensingTests(unittest.TestCase):
         def held(feature, offer):
             inv = {"holdings": [{"offer_id": offer, "verification": "CONTRACT_VERIFIED", "evidence_ref": "private:test"}]}
             return mod.resolve(d, feature, inventory=inv)["results"][0]["decision_status"]
+        both = {"holdings": [{"offer_id": o, "verification": v, "evidence_ref": "private:test"} for o, v in
+                             (("offer-enterprise", "CONTRACT_VERIFIED"), ("offer-professional", "SELF_REPORTED"))]}
+        self.assertEqual(mod.resolve(d, "Web Services API", inventory=both)["results"][0]["decision_status"],
+                         "COMMERCIAL_PATH_INCLUDED_TECHNICAL_CHECK_REQUIRED")
+        self.assertEqual(held("Web Services API", "addon-web-services-api"), "CONFLICTED")
+        disputed = copy.deepcopy(DATA)
+        same = next(p for p in disputed["feature_entitlement_paths"] if p["id"] == "path-web-services-enterprise")
+        disputed["feature_entitlement_paths"].append({**same, "id": "path-disputed", "verification": "CONFLICTED"})
+        self.assertEqual(mod.resolve(disputed, "Web Services API", inventory=both)["results"][0]["decision_status"], "CONFLICTED")
         self.assertEqual(held("Web Services API", "offer-enterprise"), "COMMERCIAL_PATH_INCLUDED_TECHNICAL_CHECK_REQUIRED")
         self.assertEqual(held("Web Services API", "offer-professional"), "CONFLICTED")
         self.assertEqual(held("B2B EPC", "offer-comms-advanced"), "CONFLICTED")

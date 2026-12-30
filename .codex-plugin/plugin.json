@@ -1,0 +1,25 @@
+{
+  "name": "salesforce-docs",
+  "version": "1.0.0",
+  "description": "Find official Salesforce developer documentation pages, with curated entry pages for telco and Revenue Cloud work.",
+  "author": { "name": "Krystian Drozd" },
+  "homepage": "https://github.com/krystiandrozd-alt/salesforce-docs",
+  "repository": "https://github.com/krystiandrozd-alt/salesforce-docs",
+  "keywords": ["salesforce", "documentation", "communications-cloud", "revenue-cloud", "tm-forum", "agentforce"],
+  "skills": "./skills/",
+  "mcpServers": "./.codex-plugin/mcp.json",
+  "interface": {
+    "displayName": "Salesforce Docs",
+    "shortDescription": "Find official Salesforce developer pages",
+    "longDescription": "Searches a catalog of links to the official Salesforce developer documentation and opens curated entry pages for telco, Revenue Cloud and Agent Script work. It returns links, not page text.",
+    "developerName": "Krystian Drozd",
+    "category": "Developer Tools",
+    "capabilities": ["Read"],
+    "websiteURL": "https://github.com/krystiandrozd-alt/salesforce-docs",
+    "defaultPrompt": [
+      "Which Salesforce page documents TMF622?",
+      "Find the Place Order API in Revenue Cloud",
+      "Which TM Forum APIs does Salesforce expose?"
+    ]
+  }
+}

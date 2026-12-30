@@ -42,5 +42,9 @@ jobs:
           cache-dependency-path: mcp/package-lock.json
       - run: npm ci
       - run: npm run build
+      - name: Plugin bundle matches the source
+        run: |
+          npm run bundle
+          git diff --exit-code --stat -- bundle/server.mjs
       - name: Call every tool over stdio and HTTP
         run: npm run smoke

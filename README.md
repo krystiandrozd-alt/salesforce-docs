@@ -28,6 +28,33 @@ Hand-written entry pages that bring together several catalog areas for one job. 
 
 [`mcp/`](mcp/README.md) holds a small read-only MCP server so an AI assistant can search the catalog through tools (`sfdocs_search_pages`, `sfdocs_list_areas`, `sfdocs_get_area`, `sfdocs_get_view`) instead of opening the index files. It runs locally from a clone or as an HTTP server.
 
+## Use it as a plugin (Claude Code and Codex)
+
+The repo is also a plugin with one skill and the read-only search server from [`mcp/`](mcp/). It needs Node.js 20.3 or newer and no build step.
+
+Claude Code:
+
+```
+/plugin marketplace add krystiandrozd-alt/salesforce-docs
+/plugin install salesforce-docs@salesforce-docs
+```
+
+Codex:
+
+```bash
+codex plugin marketplace add krystiandrozd-alt/salesforce-docs
+codex plugin add salesforce-docs@salesforce-docs
+```
+
+| File | Used by |
+|---|---|
+| `skills/` | Both. Edit skills only here |
+| `.claude-plugin/` | Claude Code |
+| `.codex-plugin/`, `.agents/plugins/marketplace.json` | Codex |
+| `mcp/bundle/server.mjs` | Both. Generated from `mcp/src`; run `npm run bundle` in `mcp/` after a change there |
+
+The Claude manifest has no `version`, because a fixed version would keep users on an old catalog. The Codex manifest has one: raise it in `.codex-plugin/plugin.json` when you publish a catalog refresh.
+
 ## Format per product folder
 
 - `index.md` — every page link from that product's `llms-{product}.txt`, extracted programmatically (not hand-copied) to make even the largest indexes tractable and accurate.

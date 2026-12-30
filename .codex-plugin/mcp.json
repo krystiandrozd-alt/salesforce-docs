@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "salesforce-docs": {
+      "command": "node",
+      "args": ["./mcp/bundle/server.mjs"],
+      "cwd": "."
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "salesforce-docs",
+  "description": "Salesforce developer documentation catalog as a plugin",
+  "owner": { "name": "Krystian Drozd" },
+  "plugins": [
+    {
+      "name": "salesforce-docs",
+      "source": "./",
+      "description": "Find official Salesforce developer documentation pages, with curated entry pages for telco and Revenue Cloud work."
+    }
+  ]
+}

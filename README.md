@@ -26,6 +26,11 @@ Hand-written entry pages that bring together several catalog areas for one job. 
 | [Spring '27 — Dates and Integration Deadlines](views/deadlines-spring-27.md) | Release calendar, login and OAuth retirements that can break integrations |
 | [Dreamforce 2026 — Announced versus Available](views/dreamforce-2026-status.md) | What was promised, what is GA, beta or late |
 | [Agent Script and Agentforce DX](views/agent-script.md) | Agent authoring, control flow, action contracts, metadata versions, testing and deployment references |
+| [Revenue Management](views/revenue-management.md) | Revenue Management capabilities (catalog, pricing, configurator, transactions, orchestration, usage, billing) by kind of reference: objects, APIs, actions, metadata, Apex; plus the other Revenue Cloud guides |
+
+## MCP server
+
+[`mcp/`](mcp/README.md) holds a small read-only MCP server so an AI assistant can search the catalog through tools (`sfdocs_search_pages`, `sfdocs_list_areas`, `sfdocs_get_area`, `sfdocs_get_view`) instead of opening the index files. It runs locally from a clone or as an HTTP server.
 
 ## Format per product folder
 

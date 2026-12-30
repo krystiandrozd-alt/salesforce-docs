@@ -1,0 +1,74 @@
+article_id	title	release	evidence	checked
+ind.admin_permission_sets.htm	Assign Revenue Cloud Permission Sets to System Admin	264.0.0	search	2026-12-30
+ind.billing_permission_sets.htm	Assign Permissions to Access Billing Features	264.0.0	search	2026-12-30
+ind.comms_agentforce_for_enterprise_quoting_in_esm.htm	Agentforce for Enterprise Quoting in Enterprise Sales Management (Managed Package)	264.0.0	search	2026-12-30
+ind.comms_clone_and_customize_managed_permission_sets.htm	Clone and Customize Managed Permission Sets	264.0.0	search	2026-12-30
+ind.comms_communications_cloud_sales.htm	Revenue Cloud for Communications	264.0.0	search	2026-12-30
+ind.comms_configure_feature_permissions_in_esm.htm	Configure Feature Permissions in Enterprise Sales Management (Managed Package)	264.0.0	search	2026-12-30
+ind.comms_esm_get_started_enterprise_sales_app.htm	Get Started with Enterprise Sales App (Managed Package)	264.0.0	search	2026-12-30
+ind.comms_get_started_with_psls.htm	Get Started with Permission Set Licenses	264.0.0	search	2026-12-30
+ind.comms_licenses_required_for_using_communications_cloud_sales.htm	Licenses Required for Using Revenue Cloud for Communications	264.0.0	read	2026-12-30
+ind.comms_manage_multisite_in_revenue_cloud_for_communications.htm	Manage Multisite in Revenue Cloud for Communications	264.0.0	search	2026-12-30
+ind.comms_multi_site_quote_and_order_capture.htm	Multi-Site Quote and Order Capture for Industries CPQ	264.0.0	search	2026-12-30
+ind.comms_revenue_cloud_for_communications_prerequisites.htm	Revenue Cloud for Communications Prerequisites	264.0.0	search	2026-12-30
+ind.comms_set_up_agentforce_for_enterprise_quoting_in_enterprise_sales_management.htm	Set Up Agentforce for Enterprise Quoting in Enterprise Sales Management	264.0.0	search	2026-12-30
+ind.comms_set_up_cart_management_and_order_fulfillment_for_consumer_sales.htm	Set Up Cart Management and Order Fulfillment for Consumer Sales	264.0.0	search	2026-12-30
+ind.comms_set_up_cpq_and_epc.htm	Set Up Industries CPQ and Enterprise Product Catalog (EPC) in Communications Cloud	264.0.0	search	2026-12-30
+ind.comms_set_up_dynamic_revenue_orchestrator_for_communications_cloud.htm	Set Up Dynamic Revenue Orchestrator in Revenue Cloud for Communications	264.0.0	search	2026-12-30
+ind.comms_set_up_multi_subscribers_in_revenue_cloud_for_communications.htm	Set Up Multi-Subscribers in Revenue Cloud for Communications	264.0.0	search	2026-12-30
+ind.comms_set_up_multisite_in_revenue_cloud_for_communications.htm	Set Up Multisite in Revenue Cloud for Communications	264.0.0	search	2026-12-30
+ind.comms_set_up_order_creation_from_quote_in_communications_cloud_sales.htm	Set Up Order Creation From Quote in Revenue Cloud for Communications	264.0.0	search	2026-12-30
+ind.comms_set_up_sandbox_environments_for_permission_set_licenses.htm	Set Up Sandbox Environments for Permission Set Licenses	264.0.0	search	2026-12-30
+ind.comms_t_business_processes_for_enterprise_salesmanagement_55139.htm	Business Processes for Enterprise Sales Management (Managed Package)	264.0.0	search	2026-12-30
+ind.comms_t_communications_cloud_permission_set_licenses_244044.htm	Communications Cloud Permission Set Licenses	264.0.0	search	2026-12-30
+ind.comms_t_communications_cloud_sample_permission_set_groups_244106.htm	Communications Cloud Sample Permission Set Groups	264.0.0	search	2026-12-30
+ind.comms_t_communications_cloud_sample_permission_sets_244238.htm	Communications Cloud Sample Permission Sets	264.0.0	search	2026-12-30
+ind.comms_t_permission_sets_reference_244038.htm	Permission Sets Reference	264.0.0	search	2026-12-30
+ind.comms_view_your_purchased_psls.htm	View Your Purchased Permission Set Licenses	264.0.0	search	2026-12-30
+ind.create_profiles.htm	Set Up Access for Revenue Cloud	264.0.0	search	2026-12-30
+ind.data_model_overview.htm	Explore the Revenue Cloud Data Model	264.0.0	search	2026-12-30
+ind.dro_add_a_fulfillment_user.htm	Create Fulfillment Users for Order Orchestration	264.0.0	search	2026-12-30
+ind.dro_advanced_setup.htm	Dynamic Revenue Orchestrator Advanced Setup	264.0.0	search	2026-12-30
+ind.dro_basic_set_up.htm	Dynamic Revenue Orchestrator Basic Setup	264.0.0	search	2026-12-30
+ind.dro_create_queues.htm	Create Queues for Dynamic Revenue Orchestrator	264.0.0	search	2026-12-30
+ind.dro_design_time_orchestration.htm	Design Your Order Orchestration	264.0.0	search	2026-12-30
+ind.dro_dynamic_revenue_orchestrator.htm	Order Orchestration in Revenue Cloud	264.0.0	search	2026-12-30
+ind.dro_dynamic_revenue_orchestrator_limits.htm	Dynamic Revenue Orchestrator Limits	264.0.0	search	2026-12-30
+ind.dro_order_submission_to_dro.htm	Automate Order Submission to Dynamic Revenue Orchestrator	264.0.0	search	2026-12-30
+ind.dro_permission_sets_in_dynamic_revenue_orchestrator.htm	Permission Sets in Dynamic Revenue Orchestrator	264.0.0	search	2026-12-30
+ind.dro_permissions_in_dynamic_revenue_orchestrator.htm	Permissions in Dynamic Revenue Orchestrator	264.0.0	search	2026-12-30
+ind.dro_provide_user_access.htm	Provide Dynamic Revenue Orchestrator Access	264.0.0	search	2026-12-30
+ind.dro_run_time_administration.htm	Submit Orders for Decomposition and Order Fulfillment	264.0.0	search	2026-12-30
+ind.dynamic_revenue_orchestrator_integration_in_industries_cpq.htm	Dynamic Revenue Orchestrator Integration in Industries CPQ	264.0.0	search	2026-12-30
+ind.pricing_permissions_salesforce_pricing.htm	Salesforce Pricing Editions, Permission Sets, and Personas	264.0.0	search	2026-12-30
+ind.product_catalog_product_catalog_management_permission_set_licenses.htm	Product Catalog Management Editions and Permission Sets	264.0.0	search	2026-12-30
+ind.product_configurator_product_configurator_permissions.htm	Product Configurator Permission Sets	264.0.0	search	2026-12-30
+ind.qocal_permissions_for_quote_and_order_capture.htm	Personas and Permissions Sets for Transaction Management	264.0.0	search	2026-12-30
+ind.rev_migration_architecture_integrations.htm	Dynamic Revenue Orchestrator as the Integration Orchestration Layer	264.0.0	search	2026-12-30
+ind.revenue_cloud_permission_sets_table.htm	Assign Revenue Cloud Permission Sets to Your Users	264.0.0	search	2026-12-30
+platform.aif_billing.htm	Billing Considerations for AIforce Agent Actions	264.0.0	read	2026-12-30
+platform.aif_flex_credits.htm	Flex Credits Billable Usage Types for Agent Actions	264.0.0	read	2026-12-30
+platform.aif_welcome.htm	Welcome to AIforce	264.0.0	search	2026-12-30
+platform.headless_toolkit_app_org_prep.htm	Prepare Your Org for the Headless Toolkit App	264.0.0	listed	2026-12-30
+release-notes.rn_comms_apply_mass_discounts_on_large_quotes.htm	Mass Discounts	264.0.0	listed	2026-12-30
+release-notes.rn_comms_communications_tm_forum_api.htm	Communications TM Forum API	264.0.0	read	2026-12-30
+release-notes.rn_comms_enterprise_quote_automation_container.htm	Agentforce for Enterprise Quoting	264.0.0	read	2026-12-30
+release-notes.rn_comms_extend_tmf622_productorder_resources_with_custom_data.htm	Extend TMF622 ProductOrder Resources with Custom Data	264.0.0	read	2026-12-30
+release-notes.rn_comms_offer_term_based_promotions_on_term_defined_products.htm	Offer Term-Based Promotions on Term-Defined Products	264.0.0	listed	2026-12-30
+release-notes.rn_comms_remove_promotions_from_large_quotes.htm	Remove Promotions	264.0.0	listed	2026-12-30
+release-notes.rn_comms_revenue_cloud_for_communications_on_salesforce_platform.htm	Revenue Cloud for Communications on Salesforce Platform	264.0.0	search	2026-12-30
+release-notes.rn_comms_speed_up_quoting_by_pdf_uploads.htm	PDF Uploads	264.0.0	listed	2026-12-30
+release-notes.rn_comms_split_quote_new_existing_quote.htm	Split a Quote	264.0.0	listed	2026-12-30
+release-notes.rn_communications_cloud.htm	Communications	264.0.0	read	2026-12-30
+release-notes.rn_dro_read_only_permission_set.htm	Read-Only Access to Dynamic Revenue Orchestrator	264.0.0	search	2026-12-30
+release-notes.rn_dynamic_revenue_orchestrator.htm	Dynamic Revenue Orchestrator	264.0.0	read	2026-12-30
+release-notes.rn_headless360.htm	AIforce	264.0.0	read	2026-12-30
+release-notes.rn_large_txn.htm	Large Transactions and Quote Processing	264.0.0	listed	2026-12-30
+release-notes.rn_multi_action_asset_changes_communications.htm	Multi-Action Asset Changes in Revenue Cloud for Communications	264.0.0	listed	2026-12-30
+release-notes.rn_product_configurator_constraint_studio.htm	Constraint Studio	264.0.0	listed	2026-12-30
+release-notes.rn_register_3p_agents.htm	Register Third-Party Agents to Connect to Salesforce MCP Servers	264.0.0	search	2026-12-30
+release-notes.rn_revenue.htm	Revenue Cloud	264.0.0	read	2026-12-30
+release-notes.rn_revenue_headless_quote_to_cash.htm	Revenue Cloud Skills (Beta)	264.0.0	search	2026-12-30
+release-notes.rn_salesforce_hosted_mcp.htm	Connect Any Agent to Salesforce with the Salesforce MCP Server	264.0.0	search	2026-12-30
+release-notes.rn_salesforce_in_claude.htm	Salesforce in Claude	264.0.0	listed	2026-12-30
+release-notes.rn_salesforce_in_claude_objects3.htm	Over 9,000 Objects	264.0.0	listed	2026-12-30

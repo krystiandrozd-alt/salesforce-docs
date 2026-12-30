@@ -4,7 +4,7 @@ This folder is a link catalog. It is not the Salesforce Docs service that SF Pi 
 
 Do not read oversized indexes whole. Search for page titles or object names and then open individual official pages. Use `platform-apex` for current Apex links and `platform-obj-meta-tool` for Metadata API, Tooling API and Object Reference. The content list identifies historical snapshots; these are excluded from normal search.
 
-For telco / Communications Cloud questions, open `views/communications.md` first. For Agent Script and Agentforce DX, open `views/agent-script.md` for current authoring, syntax, metadata version and testing references. A link catalog is not proof of syntax, feature gates, entitlements, deployment readiness or runtime behavior.
+For telco / Communications Cloud questions, open `views/communications.md` first; for setup, licences and permissions open `views/communications-help.md`, and for recent changes `views/release-notes-winter-27.md`. For Agent Script and Agentforce DX, open `views/agent-script.md` for current authoring, syntax, metadata version and testing references. A link catalog is not proof of syntax, feature gates, entitlements, deployment readiness or runtime behavior.
 
 If you can run commands, search the whole catalog in one step instead of opening an index: `python3 scripts/find.py TMF622` or `python3 scripts/find.py place order --area revenue-cloud`. Each result line is: area | section | page title | URL. Use `--include-archived` only for intentional historical research.
 

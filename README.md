@@ -16,11 +16,13 @@ Every currently listed product-specific `llms-*.txt` section has its own folder 
 
 ## Curated views
 
-Hand-written entry pages that bring together several catalog areas for one job. Every link (catalog pages, files in this repo, sections on the page) is checked by [`scripts/check_views.py`](scripts/check_views.py).
+Hand-written entry pages that bring together several catalog areas for one job. Every link (catalog pages, Salesforce Help articles listed in [`views/help-links.tsv`](views/help-links.tsv), files in this repo, sections on the page) is checked by [`scripts/check_views.py`](scripts/check_views.py).
 
 | View | For |
 |---|---|
 | [Communications Cloud — Telco Entry Page](views/communications.md) | Telco engagements: managed-package vs core track, CME APIs, TM Forum API availability, Revenue Management, Agentforce/MCP |
+| [Communications Cloud — Setup, Licences and Permissions](views/communications-help.md) | Selected Salesforce Help articles: editions, licences, permission sets, DRO setup |
+| [Winter '27 — Changes that Matter for Telco](views/release-notes-winter-27.md) | Communications, Revenue Cloud and AIforce release notes, with deadlines |
 | [Agent Script and Agentforce DX](views/agent-script.md) | Agent authoring, control flow, action contracts, metadata versions, testing and deployment references |
 
 ## Format per product folder

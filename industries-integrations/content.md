@@ -2,7 +2,7 @@
 
 Synthesis written independently from the source index below (not copied text).
 
-Documentation for Salesforce Industries Integration APIs, covering REST and RAML API references for developers integrating Automotive, Communications (TM Forum), Energy and Utilities, Financial Services, Healthcare (FHIR R4), Life Sciences, Loyalty Management, Manufacturing, and Media Cloud with external systems.
+Documentation for Salesforce Industries Integration APIs, covering REST and RAML API references for developers integrating the Communications Cloud TM Forum API (the largest part), Automotive, Employee Service, Energy and Utilities, Financial Services, Healthcare (FHIR R4), Life Sciences, Loyalty Management, Manufacturing, and Media Cloud with external systems.
 
 Section breakdown:
 - **Automotive Cloud Integrations API** — 16 pages

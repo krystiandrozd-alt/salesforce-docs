@@ -7,10 +7,13 @@ For every <area>/ folder it checks that:
 - every page count quoted in content.md equals the number of links in index.md;
 - the area has exactly one active row or exactly one archive marker;
 - an active row has a description and at most one accurate link-count note.
-Exits 1 and lists the problems if any check fails.
+It also warns when an active row or its content.md does not name the largest section
+(areas with two or more sections), a sign that the description is out of date.
+Exits 1 and lists the problems if any check fails; warnings do not change the exit code.
 """
 from __future__ import annotations
 
+import os
 import re
 import sys
 from pathlib import Path
@@ -27,8 +30,26 @@ LIST_ROW = re.compile(r"^\| \d+ \| [^|]+ \| [^|]+ \| \[folder\]\(([a-z0-9-]+)/\)
 TOTALS = re.compile(r"\b(\d[\d,]*)(?=-(?:page|link)(?: link)? list\b| page links\b| pages across \d+ sections\b| unique concepts\b)")
 
 
+SECTION = re.compile(r"^## (.+) \((\d+) pages\)$", re.M)
+
+
+def largest_section(index_text: str) -> str:
+    """Name of the largest section, or "" when the area has fewer than two sections."""
+    sections = SECTION.findall(index_text)
+    return max(sections, key=lambda s: int(s[1]))[0] if len(sections) > 1 else ""
+
+
+def names_section(text: str, section: str) -> bool:
+    """True if the text names the section, ignoring wording such as "Developer Guide"."""
+    name = re.sub(r"\s*\([^)]*\)", "", section)
+    name = re.sub(r"^Salesforce ", "", name)
+    name = re.sub(r"( REST)?( API)?( Developer| Implementation| Reference)*( Guide)?$", "", name)
+    return name.lower() in text.lower()
+
+
 def main() -> int:
     problems: list[str] = []
+    warnings: list[str] = []
     rows: dict[str, list[str]] = {}
     archived = archive_counts(ROOT)
     for line in (ROOT / LIST_NAME).read_text(encoding="utf-8").splitlines():
@@ -60,6 +81,12 @@ def main() -> int:
         if marks:
             continue  # historical snapshots keep their own count and description
         desc = got[0]
+        top = largest_section((ROOT / slug / "index.md").read_text(encoding="utf-8"))
+        if top:
+            if not names_section(desc, top):
+                warnings.append(f"{slug}: content list row does not name the largest section: {top}")
+            if cpath.exists() and not names_section(body, top):
+                warnings.append(f"{slug}: content.md description does not name the largest section: {top}")
         prose = re.sub(r"\*\*[\d,]+ links[^*]*\*\*", "", desc).strip(" .,")
         if PLACEHOLDER.search(desc) or len(prose) < 20:
             problems.append(f"{slug}: content list row has no description")
@@ -71,9 +98,12 @@ def main() -> int:
                 problems.append(f"{slug}: content list says {q} links, index.md has {n}")
     for slug in sorted((set(rows) | set(archived)) - set(areas)):
         problems.append(f"{slug}: listed in the content list but has no index.md")
-    print(f"{len(areas)} areas checked ({len(rows)} active, {len(archived)} archived), {len(problems)} problems")
+    print(f"{len(areas)} areas checked ({len(rows)} active, {len(archived)} archived), {len(problems)} problems, {len(warnings)} warnings")
     for p in problems:
         print(f"  {p}")
+    for w in warnings:
+        # "::warning::" makes GitHub Actions show the line on the pull request
+        print(f"::warning::{w}" if os.environ.get("GITHUB_ACTIONS") else f"  warning: {w}")
     return 1 if problems else 0
 
 

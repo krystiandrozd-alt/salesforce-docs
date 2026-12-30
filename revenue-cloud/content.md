@@ -2,7 +2,7 @@
 
 Synthesis written independently from the source index below (not copied text).
 
-Documentation for Revenue Cloud, covering Salesforce Subscription Management (REST API and developer guide for headless eCommerce, recurring billing, invoicing, payments, and subscription lifecycle management) and the Salesforce CPQ Developer Guide and Plugins reference for quote-to-order automation.
+Revenue Management Developer Guide (the largest part: product catalog, pricing, configurator, transactions, usage, billing and invoicing), Salesforce Contracts, Salesforce Billing, Salesforce CPQ developer guide and plugins, Subscription Management and Place Order REST API. *(Summary derived from the section and page titles in the index.)*
 
 Section breakdown:
 - **Salesforce Subscription Management** — 15 pages
@@ -19,4 +19,4 @@ Section breakdown:
 
 ## Extraction notes
 
-Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 1903-page link list.
+Built from the index file's section and page titles — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 1903-page link list.

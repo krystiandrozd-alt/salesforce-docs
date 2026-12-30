@@ -2,7 +2,7 @@
 
 Synthesis written independently from the source index below (not copied text).
 
-Developer documentation for Salesforce Service Cloud messaging integrations, covering Enhanced In-App Chat (iOS and Android SDK) and Enhanced Web Chat for persistent customer messaging, and the Messaging Object Model API and ConversationEntry schema for accessing and building on off-platform messaging data.
+Service Connector API and telephony (Salesforce Voice, Open CTI), Agentforce IT Service, Salesforce Console, Field Service, Salesforce Scheduler, Knowledge, Feedback Management, Omni-Channel and Work.com, plus messaging: Enhanced In-App and Web Chat, Bring Your Own Channel/Bot, Conversation Data API and the older chat SDKs. *(Summary derived from the section and page titles in the index.)*
 
 Section breakdown:
 - **Enhanced In-App Chat** — 72 pages
@@ -40,4 +40,4 @@ Section breakdown:
 
 ## Extraction notes
 
-Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 2588-page link list.
+Built from the index file's section and page titles — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 2588-page link list.

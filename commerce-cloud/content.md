@@ -2,7 +2,7 @@
 
 Synthesis written independently from the source index below (not copied text).
 
-Developer documentation for Salesforce Commerce Cloud, covering B2C Commerce headless REST APIs (SCAPI), Open Commerce APIs (OCAPI, deprecated), B2B Commerce developer guide, Commerce SDK, PWA Kit for React-based storefronts, and MCP server tools for agentic commerce integrations.
+B2B Commerce Developer Guide, B2C Commerce and B2C Commerce API (SCAPI, plus older OCAPI), Composable Storefront (PWA Kit), Storefront Next, Storefront Reference Architecture (SFRA), Agentforce Commerce Vibes, Order Management, Point of Sale, Marketplace and MCP tools. Several B2C guides repeat the same pages under different URLs. *(Summary derived from the section and page titles in the index.)*
 
 Section breakdown:
 - **B2C Commerce** — 1298 pages
@@ -27,4 +27,4 @@ Section breakdown:
 
 ## Extraction notes
 
-Built from the index file's own "Overview" blurb and section listing — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 6973-page link list.
+Built from the index file's section and page titles — one fetch, programmatic extraction, no deep page-by-page review. See [index.md](index.md) for the full 6973-page link list.

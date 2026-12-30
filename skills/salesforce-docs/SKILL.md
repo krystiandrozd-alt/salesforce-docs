@@ -15,7 +15,7 @@ This plugin holds a catalog of links to `developer.salesforce.com`. It has page 
 4. No results: use fewer or shorter words before saying that a page does not exist.
 5. Open the page URL and read it before stating what the feature does.
 
-If the `sfdocs_` tools are not available but you can run commands, use the search script. The plugin folder is two levels above the folder of this file: `python3 <plugin folder>/scripts/find.py TMF622`.
+If the `sfdocs_` tools are not available but you can run commands, use the search script. The plugin folder is two levels above the folder of this file: quote the script path (it can contain spaces). On Linux/macOS, run `python3 "<plugin folder>/scripts/find.py" TMF622`; on Windows PowerShell, run `python "<plugin folder>/scripts/find.py" TMF622` (or use `py -3` if that is your Python launcher).
 
 ## Answering
 

@@ -359,6 +359,30 @@
         "Included in Advanced and the Max editions (Max editions are not modelled here); not included in Growth",
         "Does not establish Revenue Cloud CPQ entitlement"
       ]
+    },
+    {
+      "id": "path-industries-cpq-growth-absent",
+      "feature_id": "feature-industries-cpq",
+      "offer_id": "offer-comms-growth",
+      "relation": "NOT_AVAILABLE_IN_EDITION",
+      "source_id": "source-comms-pricing",
+      "source_section": "Compare editions: Industries CPQ, Growth column marked as not included",
+      "verification": "SOURCE_VERIFIED",
+      "conditions": [
+        "Published edition comparison on 2026-12-30; a customer's own contract may differ"
+      ]
+    },
+    {
+      "id": "path-b2b-catalog-growth-absent",
+      "feature_id": "feature-b2b-enterprise-catalog",
+      "offer_id": "offer-comms-growth",
+      "relation": "NOT_AVAILABLE_IN_EDITION",
+      "source_id": "source-comms-pricing",
+      "source_section": "Compare editions: Communications Cloud - B2B BSS Suite, Growth column marked as not available",
+      "verification": "SOURCE_VERIFIED",
+      "conditions": [
+        "Published edition comparison on 2026-12-30; a customer's own contract may differ"
+      ]
     }
   ],
   "sku_records": [],

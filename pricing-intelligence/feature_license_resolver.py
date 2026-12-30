@@ -6,8 +6,9 @@ import re
 from pathlib import Path
 
 DEFAULT_DATA = Path(__file__).resolve().parent / "data" / "feature-entitlements-2026-12-30.json"
-RELATIONS = {"INCLUDED_IN_EDITION", "AVAILABLE_AS_ADDON", "DOCUMENTED_ELIGIBILITY", "REQUIRES", "INCOMPATIBLE_WITH"}
+RELATIONS = {"INCLUDED_IN_EDITION", "NOT_AVAILABLE_IN_EDITION", "AVAILABLE_AS_ADDON", "DOCUMENTED_ELIGIBILITY", "REQUIRES", "INCOMPATIBLE_WITH"}
 VERIFICATIONS = {"SOURCE_VERIFIED", "UNVERIFIED", "INFERRED", "CONFLICTED"}
+SEED_REF = re.compile(r"pricing-intelligence/data/([\w.-]+\.yaml)#([\w.-]+)")
 
 
 def key(value):
@@ -30,6 +31,15 @@ def _unique(items, label):
     return {row["id"]: row for row in items}
 
 
+def _seed_ref_exists(ref):
+    """True if "pricing-intelligence/data/<file>.yaml#<id>" names a record in a committed seed file."""
+    match = SEED_REF.fullmatch(str(ref))
+    if not match:
+        return False
+    seed = DEFAULT_DATA.parent / match[1]
+    return seed.is_file() and re.search(r"(?m)^\s*- id: " + re.escape(match[2]) + r"\s*$", seed.read_text(encoding="utf-8")) is not None
+
+
 def validate(graph):
     """Fail closed on missing refs, invented SKU evidence, and unsourced paths."""
     for field in ("features", "offers", "sources", "feature_entitlement_paths", "sku_records"):
@@ -47,14 +57,27 @@ def validate(graph):
             raise ValueError(f"missing source/section in {path.get('id')}")
         if path.get("relation") not in RELATIONS or path.get("verification") not in VERIFICATIONS:
             raise ValueError(f"invalid relation/verification in {path.get('id')}")
+        if path["verification"] == "SOURCE_VERIFIED" and not str(sources[path["source_id"]].get("url") or "").startswith("https://"):
+            raise ValueError(f"SOURCE_VERIFIED needs a source with an https URL: {path['id']}")
         if any(offer_id not in offers for offer_id in path.get("eligible_offer_ids", [])):
             raise ValueError(f"invalid eligible offer in {path.get('id')}")
         if path["relation"] == "AVAILABLE_AS_ADDON" and offers[path["offer_id"]]["type"] not in ("ADDON", "ORG_SUITE"):
             raise ValueError(f"add-on relation must point to an ADDON or ORG_SUITE: {path['id']}")
+        if path["relation"] == "NOT_AVAILABLE_IN_EDITION" and offers[path["offer_id"]]["type"] != "EDITION":
+            raise ValueError(f"NOT_AVAILABLE_IN_EDITION must point to an EDITION: {path['id']}")
+    positive = {(p["feature_id"], o) for p in graph["feature_entitlement_paths"] if p["relation"] in ("INCLUDED_IN_EDITION", "AVAILABLE_AS_ADDON")
+                for o in (p["offer_id"], *p.get("eligible_offer_ids", []))}
+    for path in graph["feature_entitlement_paths"]:
+        if path["relation"] == "NOT_AVAILABLE_IN_EDITION" and (path["feature_id"], path["offer_id"]) in positive:
+            raise ValueError(f"feature is both available and not available in one edition: {path['id']}")
     for offer in offers.values():
         billing = offer.get("billing")
         if billing and (not billing.get("unit") or not billing.get("display_period") or not billing.get("billing_cadence")):
             raise ValueError(f"incomplete billing metadata for {offer['id']}")
+        if billing and "price_observation_ref" in billing and not _seed_ref_exists(billing["price_observation_ref"]):
+            raise ValueError(f"price_observation_ref not found for {offer['id']}")
+        if billing and any(o.get("source_ref") not in sources for o in billing.get("regional_observations", [])):
+            raise ValueError(f"unknown source_ref in regional_observations for {offer['id']}")
     _unique(graph.get("price_conflicts", []), "price_conflicts")
     for conflict in graph.get("price_conflicts", []):
         observations = conflict.get("observations", [])
@@ -62,6 +85,8 @@ def validate(graph):
             raise ValueError(f"price conflict needs a known offer and two observations: {conflict['id']}")
         if any(not (o.get("amount") and o.get("currency") and o.get("observed_on") and o.get("source_ref")) for o in observations):
             raise ValueError(f"incomplete price observation in {conflict['id']}")
+        if any(o["source_ref"] not in sources and not _seed_ref_exists(o["source_ref"]) for o in observations):
+            raise ValueError(f"unknown source_ref in {conflict['id']}")
     for sku in graph["sku_records"]:
         if (sku.get("offer_id") not in offers or not sku.get("actual_sku") or
                 sku.get("verification") != "ORDERABLE_SKU_VERIFIED" or not sku.get("official_evidence")):
@@ -110,6 +135,15 @@ def _status(paths, holdings, inventory_supplied):
     for p in verified:
         if p["relation"] == "AVAILABLE_AS_ADDON" and holdings.get(p["offer_id"], {}).get("verification") == "CONTRACT_VERIFIED":
             return "ADDON_PURCHASE_CONFIRMED_TECHNICAL_CHECK_REQUIRED"
+    for p in verified:
+        if p["relation"] == "AVAILABLE_AS_ADDON" and p["offer_id"] in holdings:
+            return "SELF_REPORTED_ADDON_TECHNICAL_CHECK_REQUIRED"
+    absent = {p["offer_id"] for p in verified if p["relation"] == "NOT_AVAILABLE_IN_EDITION"}
+    usable = {o for p in verified if p["relation"] == "AVAILABLE_AS_ADDON" for o in p.get("eligible_offer_ids", [])}
+    if absent & set(holdings) and not usable & set(holdings):
+        return "NOT_AVAILABLE_IN_HELD_EDITION_PER_PUBLIC_SOURCE"
+    if absent and len(absent) == len({p["offer_id"] for p in paths}):
+        return "NOT_AVAILABLE_IN_EDITION_PER_PUBLIC_SOURCE"
     if verified and inventory_supplied:
         if any(p["relation"] == "AVAILABLE_AS_ADDON" for p in verified):
             return "PURCHASE_OPTION_NOT_CONFIRMED"
@@ -125,9 +159,9 @@ def resolve(graph, feature, product=None, edition=None, inventory=None):
     features, offers, sources = validate(graph)
     edition_id = _edition_id(edition, offers)
     holdings = _inventory_holdings(inventory, offers)
-    found = [f for f in features.values() if
-             (not product or key(f["product"]) == key(product)) and
-             _matches(feature, f)]
+    matching = [f for f in features.values() if _matches(feature, f)]
+    found = [f for f in matching if not product or key(f["product"]) == key(product)]
+    elsewhere = [{"feature_id": f["id"], "feature": f["name"], "product": f["product"]} for f in matching if f not in found]
     results = []
     for item in found:
         paths = []
@@ -156,8 +190,8 @@ def resolve(graph, feature, product=None, edition=None, inventory=None):
     return {
         "schema_version": graph["schema_version"], "as_of": graph["as_of"],
         "query": {"feature": feature, "product": product, "edition": edition, "inventory_supplied": inventory is not None},
-        "status": "MATCHES_FOUND" if found else "NO_EVIDENCE_NOT_PROOF_OF_ABSENCE",
-        "results": results, "sku_count": len(graph["sku_records"]),
+        "status": "MATCHES_FOUND" if found else "MATCHES_ONLY_IN_OTHER_PRODUCTS" if elsewhere else "NO_EVIDENCE_NOT_PROOF_OF_ABSENCE",
+        "results": results, "matches_in_other_products": elsewhere, "sku_count": len(graph["sku_records"]),
         "disclaimer": "Published offer relationships, not technical org validation or binding quote. UNKNOWN is not FALSE. No verified orderable SKU provided."
     }
 

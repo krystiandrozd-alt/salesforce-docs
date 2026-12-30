@@ -156,7 +156,8 @@
               "AVAILABLE_AS_ADDON",
               "DOCUMENTED_ELIGIBILITY",
               "REQUIRES",
-              "INCOMPATIBLE_WITH"
+              "INCOMPATIBLE_WITH",
+              "NOT_AVAILABLE_IN_EDITION"
             ]
           },
           "source_id": {

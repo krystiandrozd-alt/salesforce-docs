@@ -45,15 +45,72 @@ class FeatureLicensingTests(unittest.TestCase):
         telecom = mod.resolve(DATA, "CPQ", "communications")
         self.assertEqual([r["feature_id"] for r in revenue["results"]], ["feature-revenue-cpq"])
         self.assertEqual([r["feature_id"] for r in telecom["results"]], ["feature-industries-cpq"])
-        self.assertEqual([p["offer_id"] for p in telecom["results"][0]["paths"]], ["offer-comms-advanced"])
+        self.assertEqual([p["offer_id"] for p in telecom["results"][0]["paths"] if p["relation"] == "INCLUDED_IN_EDITION"],
+                         ["offer-comms-advanced"])
         self.assertNotIn("offer-comms-advanced", [p["offer_id"] for p in revenue["results"][0]["paths"]])
 
     def test_industries_cpq_and_bss_suite_are_not_offered_with_growth(self):
         for feature in ("Industries CPQ", "B2B EPC"):
             growth = mod.resolve(DATA, feature, edition="Communications Cloud Growth")["results"][0]
             advanced = mod.resolve(DATA, feature, edition="Communications Cloud Advanced")["results"][0]
-            self.assertEqual(growth["paths"], [])
+            self.assertEqual([p["relation"] for p in growth["paths"]], ["NOT_AVAILABLE_IN_EDITION"])
+            self.assertEqual(growth["decision_status"], "NOT_AVAILABLE_IN_EDITION_PER_PUBLIC_SOURCE")
             self.assertEqual(len(advanced["paths"]), 1)
+
+    def _held(self, feature, *offers, verification="SELF_REPORTED", edition=None):
+        inv = {"holdings": [{"offer_id": o, "verification": verification, "evidence_ref": "private:test"} for o in offers]}
+        return mod.resolve(DATA, feature, edition=edition, inventory=inv)["results"][0]["decision_status"]
+
+    def test_held_growth_edition_is_told_feature_is_not_available(self):
+        for feature in ("Industries CPQ", "B2B EPC"):
+            for verification in ("SELF_REPORTED", "CONTRACT_VERIFIED"):
+                self.assertEqual(self._held(feature, "offer-comms-growth", verification=verification),
+                                 "NOT_AVAILABLE_IN_HELD_EDITION_PER_PUBLIC_SOURCE")
+
+    def test_eligible_edition_or_no_edition_keeps_purchase_option(self):
+        self.assertEqual(self._held("B2B EPC", "offer-comms-advanced"), "PURCHASE_OPTION_NOT_CONFIRMED")
+        self.assertEqual(self._held("B2B EPC", "offer-comms-growth", "offer-comms-advanced"), "PURCHASE_OPTION_NOT_CONFIRMED")
+        self.assertEqual(self._held("B2B EPC"), "PURCHASE_OPTION_NOT_CONFIRMED")
+        self.assertEqual(self._held("Industries CPQ", "offer-comms-growth", "offer-comms-advanced"),
+                         "SELF_REPORTED_HOLDING_TECHNICAL_CHECK_REQUIRED")
+
+    def test_self_reported_addon_is_recognised_but_not_confirmed(self):
+        self.assertEqual(self._held("B2B EPC", "offer-comms-b2b-bss"), "SELF_REPORTED_ADDON_TECHNICAL_CHECK_REQUIRED")
+        self.assertEqual(self._held("B2B EPC", "offer-comms-b2b-bss", verification="CONTRACT_VERIFIED"),
+                         "ADDON_PURCHASE_CONFIRMED_TECHNICAL_CHECK_REQUIRED")
+
+    def test_absence_needs_verified_evidence_and_cannot_contradict_inclusion(self):
+        d = copy.deepcopy(DATA)
+        path = next(p for p in d["feature_entitlement_paths"] if p["id"] == "path-industries-cpq-growth-absent")
+        path["verification"] = "UNVERIFIED"
+        item = mod.resolve(d, "Industries CPQ", edition="Communications Cloud Growth")["results"][0]
+        self.assertEqual(item["decision_status"], "NO_EVIDENCE_NOT_PROOF_OF_ABSENCE")
+        path["offer_id"] = "offer-comms-advanced"
+        with self.assertRaises(ValueError):
+            mod.validate(d)
+
+    def test_verified_path_needs_source_url(self):
+        d = copy.deepcopy(DATA)
+        d["sources"][0]["url"] = None
+        with self.assertRaisesRegex(ValueError, "https URL"):
+            mod.validate(d)
+
+    def test_dangling_price_references_rejected(self):
+        for ref in ("nowhere.yaml#x", "pricing-intelligence/data/seed-eu-2026-11-22.yaml#price-comms-growth", ""):
+            d = copy.deepcopy(DATA)
+            d["offers"][0]["billing"]["price_observation_ref"] = ref
+            with self.assertRaisesRegex(ValueError, "price_observation_ref"):
+                mod.validate(d)
+        d = copy.deepcopy(DATA)
+        d["price_conflicts"][0]["observations"][0]["source_ref"] = "source-missing"
+        with self.assertRaisesRegex(ValueError, "source_ref"):
+            mod.validate(d)
+
+    def test_product_filter_points_to_matches_in_other_products(self):
+        result = mod.resolve(DATA, "Web Services API", "sales")
+        self.assertEqual((result["status"], result["results"]), ("MATCHES_ONLY_IN_OTHER_PRODUCTS", []))
+        self.assertEqual([m["product"] for m in result["matches_in_other_products"]], ["ai-app-dev"])
+        self.assertEqual(mod.resolve(DATA, "Web Services API")["matches_in_other_products"], [])
 
     def test_search_matches_word_starts_but_not_fragments(self):
         def ids(query):
@@ -126,7 +183,7 @@ class FeatureLicensingTests(unittest.TestCase):
 
     def test_export_graph_counts(self):
         graph = mod.export_graph(DATA)
-        self.assertEqual(graph["counts"], {"features": 5, "offers": 10, "edges": 9, "verified_orderable_skus": 0})
+        self.assertEqual(graph["counts"], {"features": 5, "offers": 10, "edges": 11, "verified_orderable_skus": 0})
 
 
 if __name__ == "__main__":

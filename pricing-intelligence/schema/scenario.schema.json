@@ -35,7 +35,8 @@
     },
     "allowance_source": {
       "type": "string",
-      "minLength": 1
+      "minLength": 1,
+      "pattern": "\\S"
     },
     "usage": {
       "type": "array",
@@ -86,10 +87,16 @@
       "if": {
         "properties": {
           "included_credits": {
-            "type": "string",
-            "not": {
-              "const": "0"
-            }
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 1
+              },
+              {
+                "type": "string",
+                "pattern": "[1-9]"
+              }
+            ]
           }
         },
         "required": [

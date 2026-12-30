@@ -133,7 +133,10 @@ def calculate(scenario, rate_card):
                       "tier_breakdown": tiers, "source_url": rate_card["source_url"]})
 
     allowance = number(scenario.get("included_credits", "0"), "included_credits")
-    if allowance > 0 and not scenario.get("allowance_source"):
+    source = scenario.get("allowance_source")
+    if "allowance_source" in scenario and (not isinstance(source, str) or not source.strip()):
+        raise ValueError("allowance_source must be a nonblank string")
+    if allowance > 0 and not source:
         raise ValueError("Nonzero included_credits requires allowance_source")
     net = max(priced - allowance, Decimal("0"))
     list_rate = rate_card["list_price"]

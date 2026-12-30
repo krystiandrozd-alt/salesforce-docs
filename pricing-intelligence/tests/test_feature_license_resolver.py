@@ -79,6 +79,37 @@ class FeatureLicensingTests(unittest.TestCase):
         self.assertEqual(self._held("B2B EPC", "offer-comms-b2b-bss", verification="CONTRACT_VERIFIED"),
                          "ADDON_PURCHASE_CONFIRMED_TECHNICAL_CHECK_REQUIRED")
 
+    def test_edition_filter_does_not_hide_holdings(self):
+        growth, advanced = "Communications Cloud Growth", "Communications Cloud Advanced"
+        contract = {"verification": "CONTRACT_VERIFIED"}
+        self.assertEqual(self._held("B2B EPC", "offer-comms-b2b-bss", edition=growth, **contract),
+                         "ADDON_PURCHASE_CONFIRMED_TECHNICAL_CHECK_REQUIRED")
+        self.assertEqual(self._held("B2B EPC", "offer-comms-growth", edition=advanced, **contract),
+                         "NOT_AVAILABLE_IN_HELD_EDITION_PER_PUBLIC_SOURCE")
+        self.assertEqual(self._held("TMF APIs", "offer-comms-advanced", edition=growth, **contract),
+                         "COMMERCIAL_PATH_INCLUDED_TECHNICAL_CHECK_REQUIRED")
+
+    def test_edition_status_is_separate_from_customer_status(self):
+        inv = {"holdings": [{"offer_id": "offer-comms-growth", "verification": "SELF_REPORTED"}]}
+        item = mod.resolve(DATA, "Industries CPQ", edition="Communications Cloud Advanced", inventory=inv)["results"][0]
+        self.assertEqual(item["edition_status"], "INCLUDED_IN_EDITION_NOT_CUSTOMER_VERIFIED")
+        self.assertEqual(item["decision_status"], "NOT_AVAILABLE_IN_HELD_EDITION_PER_PUBLIC_SOURCE")
+        self.assertEqual(item["held_path_ids"], ["path-industries-cpq-growth-absent"])
+        self.assertIsNone(mod.resolve(DATA, "Industries CPQ")["results"][0]["edition_status"])
+
+    def test_contract_addon_outranks_self_reported_edition(self):
+        inv = {"holdings": [{"offer_id": "offer-enterprise", "verification": "SELF_REPORTED"},
+                            {"offer_id": "addon-web-services-api", "verification": "CONTRACT_VERIFIED", "evidence_ref": "private:test"}]}
+        item = mod.resolve(DATA, "Web Services API", inventory=inv)["results"][0]
+        self.assertEqual(item["decision_status"], "ADDON_PURCHASE_CONFIRMED_TECHNICAL_CHECK_REQUIRED")
+
+    def test_exported_edges_keep_eligibility_conditions_and_section(self):
+        edges = {e["id"]: e for e in mod.export_graph(DATA)["edges"]}
+        for path in DATA["feature_entitlement_paths"]:
+            edge = edges[path["id"]]
+            self.assertEqual((edge["source_section"], edge["eligible_offer_ids"], edge["conditions"]),
+                             (path["source_section"], path.get("eligible_offer_ids", []), path.get("conditions", [])))
+
     def test_absence_needs_verified_evidence_and_cannot_contradict_inclusion(self):
         d = copy.deepcopy(DATA)
         path = next(p for p in d["feature_entitlement_paths"] if p["id"] == "path-industries-cpq-growth-absent")

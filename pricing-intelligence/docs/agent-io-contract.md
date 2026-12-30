@@ -55,7 +55,7 @@ Recommended response shape:
 {
   "status": "ESTIMATE_NOT_QUOTE",
   "source_status": "VERIFIED_OR_UNKNOWN",
-  "rate_card_version": "2026-11-03",
+  "rate_card_version": "2026-11-30",
   "credits": "100040",
   "evidence": [{"url": "https://www.salesforce.com/eu/agentforce/pricing/", "section": "Flex Credits"}],
   "assumptions": ["Customer applicability unverified"],

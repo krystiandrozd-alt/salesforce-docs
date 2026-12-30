@@ -6,9 +6,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from credit_calculator import calculate  # noqa: E402
+from credit_calculator import calculate, meter_catalog  # noqa: E402
 
-RATE_CARD = json.loads((ROOT / "data" / "rate-card-2026-11-03.json").read_text(encoding="utf-8"))
+RATE_CARD = json.loads((ROOT / "data" / "rate-card-2026-11-30.json").read_text(encoding="utf-8"))
 
 def estimate(meter, quantity, environment="production", month="2026-12", **other):
     input_data = {"pricing_model": "FLEX_CREDITS", "usage": [
@@ -52,6 +52,33 @@ class CreditCalculatorTests(unittest.TestCase):
         self.assertEqual(x["status"], "INCOMPLETE_UNPRICEABLE_USAGE")
         self.assertEqual(len(x["unpriceable_usage"]), 1)
         self.assertEqual(x["priced_credits_only"], "0")
+
+    def test_dynamic_context_assembly_tba_remains_unpriceable(self):
+        self.assertEqual(estimate("data360-dynamic-context-assembly", 10)["status"], "INCOMPLETE_UNPRICEABLE_USAGE")
+
+    def test_mulesoft_bridget_uses_its_own_tiers(self):
+        # 1,500 runs * 200 = 300,000 credits; the next 100 runs cost 140 each.
+        self.assertEqual(estimate("mulesoft-bridget-run", 1500)["priced_credits_only"], "300000")
+        self.assertEqual(estimate("mulesoft-bridget-run", 1600)["priced_credits_only"], "314000")
+
+    def test_mulesoft_bridget_pools_environments_within_a_month(self):
+        x = calculate({"pricing_model": "FLEX_CREDITS", "usage": [
+            {"month": "2026-12", "meter": "mulesoft-bridget-run", "environment": "production", "quantity": "1500"},
+            {"month": "2026-12", "meter": "mulesoft-bridget-run", "environment": "sandbox", "quantity": "100"},
+            {"month": "2027-01", "meter": "mulesoft-bridget-run", "environment": "sandbox", "quantity": "100"}]}, RATE_CARD)
+        self.assertEqual([(l["month"], l["environment"], l["credits"]) for l in x["priced_lines"]],
+                         [("2026-12", "all", "314000"), ("2027-01", "all", "20000")])
+
+    def test_meter_catalog_covers_new_meters(self):
+        meters = {m["id"]: m["environments"] for m in meter_catalog(RATE_CARD)["meters"]}
+        self.assertEqual(meters["mulesoft-bridget-run"], {"production": "TIERED", "sandbox": "TIERED"})
+        self.assertEqual(meters["data360-prep"], {"production": "TIERED", "sandbox": "AVAILABLE"})
+        self.assertEqual(meters["data360-dynamic-context-assembly"], {"production": "UNPRICEABLE", "sandbox": "UNPRICEABLE"})
+
+    def test_new_card_keeps_every_earlier_rate(self):
+        old = json.loads((ROOT / "data" / "rate-card-2026-11-03.json").read_text(encoding="utf-8"))
+        for meter, rates in old["rate_meters"].items():
+            self.assertEqual(RATE_CARD["rate_meters"][meter], rates, meter)
 
     def test_slackbot_sandbox_unknown(self):
         self.assertEqual(estimate("slackbot-standard-action", 100, "sandbox")["status"], "INCOMPLETE_UNPRICEABLE_USAGE")

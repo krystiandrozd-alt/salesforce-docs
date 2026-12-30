@@ -26,8 +26,8 @@
 
 ## Canonical paths and failure behavior
 - Current pricing research: verified official Salesforce product section.
-- Local seed: pricing-intelligence/data/seed-eu-2026-11-22.yaml (historical only).
-- Rate card: pricing-intelligence/data/rate-card-2026-11-03.json (source-transcription and contract applicability must be verified).
+- Local seed: pricing-intelligence/data/seed-eu-2026-11-22.yaml (dated observations; `status: HISTORICAL` marks superseded prices and `CURRENT` the latest recorded one. Recheck the official page before use).
+- Rate card: pricing-intelligence/data/rate-card-2026-11-30.json (tables checked against the official PDF on 2026-12-30; contract applicability must be verified). rate-card-2026-11-03.json is kept as history.
 - Tool: python pricing-intelligence/credit_calculator.py --list-meters
 - Scenario: python pricing-intelligence/credit_calculator.py --scenario <user-scenario.json>
 - Tests: python -m unittest discover -s pricing-intelligence/tests -v

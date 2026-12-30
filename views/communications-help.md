@@ -9,7 +9,7 @@ Companion to [Communications Cloud — Telco Entry Page](communications.md). Tha
 | Link check | Every Help link must be listed in [`help-links.tsv`](help-links.tsv). [`scripts/check_views.py`](../scripts/check_views.py) enforces that; it does not open the live page |
 | Not covered | Prices, contract terms, order-form product names. Confirm these with the Salesforce account executive |
 
-Markers: **[Doc]** is stated on the linked page. **[Inference]** is Enxoo interpretation; check it before using it with a customer.
+Markers: **[Doc]** denotes documented behavior or prerequisites; **[Inference]** is Enxoo interpretation. **[Unverified]** means the claim is not adequately supported by accessible evidence. A link or search excerpt is not proof of an entitlement. Verify the org's edition, contracted products, provisioned licenses, feature activation, permission sets, object/field access and sharing separately.
 
 ## Licences and editions
 
@@ -22,7 +22,7 @@ Markers: **[Doc]** is stated on the linked page. **[Inference]** is Enxoo interp
 | Consumer Sales | RevenueLifecycleManagementAddOn, CMERLMB2CAddOn |
 | Promotions | CMERLMB2CAddOn, CommsCloudSales, CMEMultiRecipient, RevenueLifecycleManagementAddOn |
 
-**[Doc]** The four capability lists and edition requirements were independently corroborated against indexed Salesforce Help content on 2026-12-30. **[Inference]** Treat these technical licence names as prerequisites, not proof of purchased order-form SKUs, commercial inclusion, provisioned licences, assigned permission sets or runtime access. Check the customer's order form, Company Information, permission set licences, assignments and effective access separately.
+**[Doc]** The four capability lists and edition requirements were independently corroborated against indexed Salesforce Help content on 2026-12-30. **[Inference]** Treat these technical licence names as prerequisites, not proof of purchased order-form SKUs, commercial inclusion, provisioned licences, assigned permission sets or runtime access. Check the customer's order form, Company Information, entitlement quantities, permission set licences, assignments and effective access separately; do not assume Communications Cloud Advanced includes every add-on.
 
 ## Track B — Salesforce Platform (core)
 
@@ -59,7 +59,7 @@ Markers: **[Doc]** is stated on the linked page. **[Inference]** is Enxoo interp
 | Design and run | [Design Your Order Orchestration](https://help.salesforce.com/s/articleView?id=ind.dro_design_time_orchestration.htm&type=5) · [Automate Order Submission to Dynamic Revenue Orchestrator](https://help.salesforce.com/s/articleView?id=ind.dro_order_submission_to_dro.htm&type=5) · [Submit Orders for Decomposition and Order Fulfillment](https://help.salesforce.com/s/articleView?id=ind.dro_run_time_administration.htm&type=5) |
 | Integration role | [Dynamic Revenue Orchestrator as the Integration Orchestration Layer](https://help.salesforce.com/s/articleView?id=ind.rev_migration_architecture_integrations.htm&type=5) |
 
-**[Doc]** For Communications, the DRO setup page names these permission sets: DRO Admin User, Fulfillment Designer, Fulfillment Manager/Operator, Submit Transactions and Fulfillment User, Submit Transaction User.
+**[Doc]** Consult the Communications prerequisites and DRO setup page for the role-specific permission sets. DRO Admin User is required to enable DRO. For read-only users, general DRO guidance specifies the DRO Read Only permission set license and Dynamic Revenue Orchestrator Read Only permission set, rather than Fulfillment User. Do not infer price, entitlement quantity, or inclusion in a customer contract.
 
 ## Track A — Industries CPQ (managed package)
 
@@ -73,7 +73,7 @@ Markers: **[Doc]** is stated on the linked page. **[Inference]** is Enxoo interp
 | Multi-site quotes and orders | [Multi-Site Quote and Order Capture for Industries CPQ](https://help.salesforce.com/s/articleView?id=ind.comms_multi_site_quote_and_order_capture.htm&type=5) |
 | Use DRO with Industries CPQ | [Dynamic Revenue Orchestrator Integration in Industries CPQ](https://help.salesforce.com/s/articleView?id=ind.dynamic_revenue_orchestrator_integration_in_industries_cpq.htm&type=5) |
 
-**[Doc]** New customers who bought Communications, Media or Energy licences after 17 May 2022 receive permission set licences instead of managed package licences. Earlier customers can keep managed package licences.
+**[Doc]** Salesforce says purchased Communications, Media or Energy Cloud licenses provision permission set licenses automatically; customers who purchased before 17 May 2022 can continue using their existing managed-package licenses. Verify which mechanism a particular org uses; this does not remove the need for feature permissions.
 
 ## AI and agents
 
@@ -84,9 +84,11 @@ Markers: **[Doc]** is stated on the linked page. **[Inference]** is Enxoo interp
 | Cost of third-party agents | [Billing Considerations for AIforce Agent Actions](https://help.salesforce.com/s/articleView?id=platform.aif_billing.htm&type=5) · [Flex Credits Billable Usage Types for Agent Actions](https://help.salesforce.com/s/articleView?id=platform.aif_flex_credits.htm&type=5) |
 | Register third-party agents | [Prepare Your Org for the Headless Toolkit App](https://help.salesforce.com/s/articleView?id=platform.headless_toolkit_app_org_prep.htm&type=5) |
 
+**[Doc]** Headless Toolkit prerequisites: production requires Flex Credits/Digital Wallet and an active contract; Developer Edition and sandboxes are exempt from that requirement. Enable Data 360, assign Manage Headless Toolkit to admins, and activate the hosted MCP services. Registration and agent scopes do not override the user's permissions. See [Prepare Your Org for the Headless Toolkit App](https://help.salesforce.com/s/articleView?id=platform.headless_toolkit_app_org_prep.htm&type=5). Agent Tracing is Beta. For Salesforce in Claude GA, see [Set Up Salesforce in Claude](https://help.salesforce.com/s/articleView?id=platform.set_up_salesforce_in_claude.htm&type=5); a direct Claude Team or Enterprise subscription, Salesforce-side setup and applicable product entitlements are separate prerequisites.
+
 ## How to maintain this page
 
 1. Find the article with the Salesforce Docs connector. Do not write an article ID from memory.
 2. Add its ID, title, release, evidence and date to [`help-links.tsv`](help-links.tsv).
-   Evidence values: `read` (full article body retrieved), `search` (body excerpt from the connector or an official Salesforce page indexed in search; same article ID), `listed` (link/title only, even when a related article corroborates the feature). A listed URL or successful offline link check does not establish GA, licence eligibility or actual org access. Do not promote an article to read merely because its URL returns an HTML loading shell.
+   Evidence values: `read` (full article body retrieved), `search` (body excerpt from the connector or an official Salesforce page indexed in search; same article ID), `listed` (link/title only, even when a related article corroborates the feature). A listed URL or successful offline link check does not establish GA, licence eligibility or actual org access. Do not promote an article to read merely because its URL returns an HTML loading shell. Record `n/a` release for unversioned KB articles. Distinguish GA, Beta, roadmap and org-specific entitlement independently of evidence level.
 3. Add the link here and run `python3 scripts/check_views.py`.

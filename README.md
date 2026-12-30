@@ -16,7 +16,7 @@ Every currently listed product-specific `llms-*.txt` section has its own folder 
 
 ## Curated views
 
-Hand-written entry pages that bring together several catalog areas for one job. Every link (catalog pages, Salesforce Help articles listed in [`views/help-links.tsv`](views/help-links.tsv), files in this repo, sections on the page) is checked by [`scripts/check_views.py`](scripts/check_views.py).
+Hand-written entry pages that bring together several catalog areas for one job. [`scripts/check_views.py`](scripts/check_views.py) performs offline checks of catalog membership, Help article IDs in [`views/help-links.tsv`](views/help-links.tsv), relative files and same-page anchors. It does not retrieve the live articles, confirm GA, verify licenses, or prove customer-specific availability.
 
 | View | For |
 |---|---|

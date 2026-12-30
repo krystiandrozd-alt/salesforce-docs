@@ -1,5 +1,12 @@
 article_id	title	release	evidence	checked
-005360285	Understand Agent Actions in Headless Use Cases	264.0.0	search	2026-12-30
+005132110	SOAP login() KB	n/a	search	2026-12-30
+005360285	Understand Agent Actions in Headless Use Cases	n/a	search	2026-12-30
+005391136	Migrate Cross-Org Adapter Auth to Named Credentials Before Spring '27	n/a	search	2026-12-30
+005461280	Device Flow KB	n/a	search	2026-12-30
+005461282	User-Agent Flow KB	n/a	search	2026-12-30
+005462347	SOAP security/retirement KB	n/a	search	2026-12-30
+005465526	Direct Login KB	n/a	search	2026-12-30
+005471176	MCP Servers 1.0 Retirement	n/a	read	2026-12-30
 ai.agent_optimize_dev.htm	Agent Optimizer in Agentforce Builder (Beta)	264.0.0	search	2026-12-30
 dro_permission_sets_in_dynamic_revenue_orchestrator.htm	Permission Sets in Dynamic Revenue Orchestrator	264.0.0	search	2026-12-30
 ind.admin_permission_sets.htm	Assign Revenue Cloud Permission Sets to System Admin	264.0.0	search	2026-12-30
@@ -46,8 +53,10 @@ ind.dro_run_time_administration.htm	Submit Orders for Decomposition and Order Fu
 ind.dynamic_revenue_orchestrator_integration_in_industries_cpq.htm	Dynamic Revenue Orchestrator Integration in Industries CPQ	264.0.0	search	2026-12-30
 ind.pricing_permissions_salesforce_pricing.htm	Salesforce Pricing Editions, Permission Sets, and Personas	264.0.0	search	2026-12-30
 ind.product_catalog_product_catalog_management_permission_set_licenses.htm	Product Catalog Management Editions and Permission Sets	264.0.0	search	2026-12-30
+ind.product_configurator_constraint_studio.htm	Use Constraint Studio	264.0.0	search	2026-12-30
 ind.product_configurator_product_configurator_permissions.htm	Product Configurator Permission Sets	264.0.0	search	2026-12-30
 ind.qocal_permissions_for_quote_and_order_capture.htm	Personas and Permissions Sets for Transaction Management	264.0.0	search	2026-12-30
+ind.rev_large_tran_large_transactions_in_revenue_management.htm	Large Transactions in Revenue Cloud	264.0.0	search	2026-12-30
 ind.rev_migration_architecture_integrations.htm	Dynamic Revenue Orchestrator as the Integration Orchestration Layer	264.0.0	search	2026-12-30
 ind.rev_migration_tools.htm	Migration Tools and Accelerators	264.0.0	read	2026-12-30
 ind.revenue_cloud_permission_sets_table.htm	Assign Revenue Cloud Permission Sets to Your Users	264.0.0	search	2026-12-30
@@ -55,9 +64,10 @@ ind.rm_headless_revenue_skills.htm	Revenue Cloud Skills with an AI Agent (Beta)	
 platform.aif_billing.htm	Billing Considerations for AIforce Agent Actions	264.0.0	read	2026-12-30
 platform.aif_flex_credits.htm	Flex Credits Billable Usage Types for Agent Actions	264.0.0	read	2026-12-30
 platform.aif_welcome.htm	Welcome to AIforce	264.0.0	search	2026-12-30
+platform.api_governance.htm	Release Note Changes	n/a	search	2026-12-30
 platform.claude_product_areas.htm	Product Areas in Salesforce in Claude	264.0.0	search	2026-12-30
-platform.headless_toolkit_app_org_prep.htm	Prepare Your Org for the Headless Toolkit App	264.0.0	listed	2026-12-30
-platform.set_up_salesforce_in_claude.htm	Set Up Salesforce in Claude	264.0.0	search	2026-12-30
+platform.headless_toolkit_app_org_prep.htm	Prepare Your Org for the Headless Toolkit App	264.0.0	read	2026-12-30
+platform.set_up_salesforce_in_claude.htm	Set Up Salesforce in Claude	264.0.0	read	2026-12-30
 release-notes.rn_agentforce_coworker_ga.htm	Agentforce Coworker GA	262.0.0	search	2026-12-30
 release-notes.rn_agentforce_multi_agent_orchestrate.htm	Multi-Agent Orchestration	264.0.0	search	2026-12-30
 release-notes.rn_agentforce_skills.htm	Reusable Skills for Agentforce Coworker	264.0.0	search	2026-12-30
@@ -94,9 +104,10 @@ release-notes.rn_salesforce_hosted_mcp.htm	Connect Any Agent to Salesforce with 
 release-notes.rn_salesforce_in_claude.htm	Salesforce in Claude	264.0.0	search	2026-12-30
 release-notes.rn_salesforce_in_claude_objects3.htm	Over 9,000 Objects	264.0.0	search	2026-12-30
 release-notes.rn_security_block_direct_login.htm	Block Direct Login	264.0.0	listed	2026-12-30
-release-notes.rn_security_migrate_all_connected_apps.htm	Migrate Connected Apps	264.0.0	listed	2026-12-30
+release-notes.rn_security_migrate_all_connected_apps.htm	Migrate Connected Apps	264.0.0	search	2026-12-30
 release-notes.rn_security_oauth_device.htm	OAuth 2.0 Device Flow	264.0.0	listed	2026-12-30
-release-notes.rn_security_oauth_unpw.htm	Username-Password Flow Retirement	264.0.0	listed	2026-12-30
+release-notes.rn_security_oauth_unpw.htm	Username-Password Flow Retirement	264.0.0	search	2026-12-30
 release-notes.rn_security_oauth_useragent.htm	User-Agent Flow Retirement	264.0.0	read	2026-12-30
 release-notes.rn_sf_connect_xorg_legacy_auth_retiring_ru.htm	Cross-Org Adapter Authentication	264.0.0	listed	2026-12-30
 release-notes.rn_update_instanced_urls_in_api_traffic.htm	Instanced URLs in API Traffic	264.0.0	listed	2026-12-30
+sf.dro_permission_sets_in_dynamic_revenue_orchestrator.htm	Permission Sets in Dynamic Revenue Orchestrator	264.0.0	search	2026-12-30

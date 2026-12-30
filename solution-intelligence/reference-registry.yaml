@@ -20,7 +20,7 @@ repositories:
   commercial_catalog:
     repository: krystiandrozd-alt/salesforce-docs
     ref_policy: resolve_at_run
-    discovery_ref: feature/pricing-licensing-knowledge-graph-20261122
+    discovery_ref: master
 references:
   - reference_id: SOLUTION_OVERVIEW
     repository_key: solution_checkout

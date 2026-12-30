@@ -1,6 +1,6 @@
 # Salesforce pricing intelligence — Claude Code quick start
 
-> **Current status (2026-11-22):** Six project-scoped Claude skills, a limited sourced price seed, a machine-readable 2026-11-03 Flex Credit rate card, and a deterministic Python credit-estimation CLI are committed to draft PR #8. No UI, comprehensive product collector, customer SKU book, or negotiated pricing module has been implemented. GitHub Actions run https://github.com/krystiandrozd-alt/salesforce-docs/actions/runs/45020898343 succeeded (13/13 initial calculator fixtures); a later [17/17 test run](https://github.com/krystiandrozd-alt/salesforce-docs/actions/runs/45021458675) checked five earlier skills; the unified sixth skill has additional CI tests; live Salesforce calculator parity and contract applicability remain unverified.
+> **Current status (2026-12-30):** Six project-scoped Claude skills, a limited sourced price seed, a machine-readable 2026-11-30 Flex Credit rate card, and a deterministic Python credit-estimation CLI are committed to draft PR #8. No UI, comprehensive product collector, customer SKU book, or negotiated pricing module has been implemented. GitHub Actions run https://github.com/krystiandrozd-alt/salesforce-docs/actions/runs/45020898343 succeeded (13/13 initial calculator fixtures); a later [17/17 test run](https://github.com/krystiandrozd-alt/salesforce-docs/actions/runs/45021458675) checked five earlier skills; the unified sixth skill has additional CI tests; live Salesforce calculator parity and contract applicability remain unverified.
 
 ## Use in Claude Code
 
@@ -36,11 +36,11 @@ Run fixtures:
 
 To create a new scenario, start from pricing-intelligence/examples/agentforce-example.json. Each usage record needs:
 - month YYYY-MM,
-- meter ID from pricing-intelligence/data/rate-card-2026-11-03.json,
+- meter ID from pricing-intelligence/data/rate-card-2026-11-30.json,
 - environment production/sandbox,
 - quantity as decimal string expressed in the published meter's native unit.
 
-Data 360 rows means individual rows (not millions of rows): a quantity of "1000000" corresponds to one million-row unit. Sandbox and production have separate rate rules. Data 360 tiering resets monthly for each meter. The CLI reports priced credit lines, missing/TBA lines, and an EU-list-price usage equivalent.
+Data 360 rows means individual rows (not millions of rows): a quantity of "1000000" corresponds to one million-row unit. Sandbox and production have separate rate rules. Data 360 tiering resets monthly for each meter. MuleSoft Bridget runs have their own tiers and are pooled across environments. The CLI reports priced credit lines, missing/TBA lines, and an EU-list-price usage equivalent.
 
 ### Interpret output correctly
 
@@ -63,7 +63,7 @@ See [Labs alignment audit](audits/2026-11-22-agentforce-labs-llms-alignment.md) 
 
 ## Planned architecture improvements (priority order)
 
-P0. Validate the official rate-card transcription visually against the PDF and run CI tests; verify sample against Salesforce's published calculator.  
+P0. Done 2026-12-30: rate-card tables checked against the official PDF. Remaining: verify sample against Salesforce's published calculator.  
 P1. Implement strict JSON Schema for prices, eligibility, purchasing models, meter rate versions, source snapshot and historical price observations.  
 P2. Build a source registry and bounded discovery across every EU pricing-hub product/industry link; explicitly surface CONTACT_SALES and conflicting pages.  
 P3. Add verified entitlement and bundle scopes to avoid double-counting across Sales, Slack, Tableau, Communications and Agentforce.  

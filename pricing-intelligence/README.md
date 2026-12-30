@@ -12,7 +12,7 @@ seed_data: data/seed-eu-2026-11-22.yaml
 
 # Salesforce Pricing & Licensing Knowledge Graph
 
-> **Implementation status (2026-11-22):** Four project Claude skills and an initial deterministic Flex Credit CLI are committed. See [USAGE_WITH_CLAUDE.md](USAGE_WITH_CLAUDE.md). The full licensing graph, source crawler, interactive calculator and commercial SKU database are still unimplemented; PR remains draft.
+> **Implementation status (2026-12-30):** Six project Claude skills and an initial deterministic Flex Credit CLI are committed. See [USAGE_WITH_CLAUDE.md](USAGE_WITH_CLAUDE.md). The full licensing graph, source crawler, interactive calculator and commercial SKU database are still unimplemented; PR remains draft.
 
 ## 1. Purpose and decision
 
@@ -133,7 +133,7 @@ All additional role/industry entries from the hub need discovery and validation;
 
 See [data/seed-eu-2026-11-22.yaml](data/seed-eu-2026-11-22.yaml). Its factual examples include:
 - Sales Cloud Core: EUR 195/user/month, billed annually; published bundle contains Slack Business+ and Tableau Next.
-- Communications Cloud Growth EUR 325/user/month; Advanced EUR 475/user/month; B2B BSS Suite starting at EUR 4,000,000/org/year.
+- Communications Cloud Growth EUR 300/user/month; Advanced EUR 450/user/month (rechecked 2026-12-30; the 2026-11-22 seed recorded EUR 325 and EUR 475, kept as historical); B2B BSS Suite starting at EUR 4,000,000/org/year.
 - Agentforce Flex Credits EUR 500 per 100,000 credits; Conversations EUR 2/conversation.
 - Marketing Cloud Next Growth EUR 1,500/org/month.
 - Data 360 Profiles USD 240 per 1,000 profiles/year; currency deliberately preserved despite the EU URL.
@@ -210,3 +210,9 @@ Use **[prompts/build-graph.md](prompts/build-graph.md)** in Claude Code or anoth
 - Track product rename/deprecation with identity-stable IDs and historical aliases.
 - Respect crawling limits, site terms, and public-page copyright; retain factual extraction and citations rather than reproducing full proprietary tables verbatim.
 - Escalate contested commercial and legal interpretations to Salesforce account team.
+
+## 11. Feature → Entitlement → SKU resolver pilot (updated 2026-12-30)
+
+The bounded, executable feature licensing pilot now lives in [feature_license_resolver.py](feature_license_resolver.py), with [verified/unknown feature paths](data/feature-entitlements-2026-12-30.json), [schema](schema/feature-entitlements.schema.json), [tests](tests/test_feature_license_resolver.py) and [runbook](docs/feature-license-mapping.md). It distinguishes inclusion vs optional add-on, allows private customer inventory comparisons, returns explicit evidence/status, and never guesses SKU codes. Coverage is deliberately 5 features / 10 offers / 11 paths / **0 verified SKU codes**. This does **not** complete the full graph/crawler/contract work described above.
+
+Run: `python pricing-intelligence/feature_license_resolver.py --feature "TMF APIs" --product communications --edition "Communications Cloud Advanced"`.

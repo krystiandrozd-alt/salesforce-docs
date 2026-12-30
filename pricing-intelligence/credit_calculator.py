@@ -8,7 +8,7 @@ from collections import defaultdict
 from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
 from pathlib import Path
 
-DEFAULT_RATES = Path(__file__).resolve().parent / "data" / "rate-card-2026-11-03.json"
+DEFAULT_RATES = Path(__file__).resolve().parent / "data" / "rate-card-2026-11-30.json"
 
 def number(value, name):
     if isinstance(value, bool) or not isinstance(value, (int, str, Decimal)):
@@ -53,6 +53,12 @@ def tiered_credits(units, multipliers, thresholds):
         raise ValueError("tiered usage not fully allocated")
     return consumed, breakdown
 
+def tier_rates(meter, environment):
+    """Tier multipliers that apply in this environment, or None for a flat rate."""
+    if "all_environment_tiers" in meter:
+        return meter["all_environment_tiers"]
+    return meter.get("production_tiers") if environment == "production" else None
+
 def meter_catalog(rate_card):
     """Tool-discoverable meter metadata; no implicit source-price extrapolation."""
     return {
@@ -63,7 +69,7 @@ def meter_catalog(rate_card):
         "meters": [
             {"id": meter_id, "unit": meter["unit"], "unit_size": meter["unit_size"],
              "environments": {
-                 env: ("TIERED" if env == "production" and "production_tiers" in meter
+                 env: ("TIERED" if tier_rates(meter, env)
                        else "AVAILABLE" if meter.get(env) is not None else "UNPRICEABLE")
                  for env in ("production", "sandbox")}}
             for meter_id, meter in sorted(rate_card["rate_meters"].items())
@@ -100,6 +106,8 @@ def calculate(scenario, rate_card):
             raise ValueError(f"usage[{i}]: unknown meter {meter!r}")
         if environment not in ("production", "sandbox"):
             raise ValueError(f"usage[{i}]: environment must be production or sandbox")
+        if "all_environment_tiers" in rates[meter]:
+            key = (month, meter, "all")
         grouped[key] += number(item.get("quantity"), f"usage[{i}].quantity")
 
     priced = Decimal("0")
@@ -107,8 +115,10 @@ def calculate(scenario, rate_card):
     for (month, meter_id, environment), quantity in sorted(grouped.items()):
         meter = rates[meter_id]
         units = credit_units(quantity, meter)
-        if environment == "production" and "production_tiers" in meter:
-            credits, tiers = tiered_credits(units, meter["production_tiers"], rate_card["data360_tier_thresholds_credits"])
+        multipliers = tier_rates(meter, environment)
+        if multipliers:
+            thresholds = meter.get("tier_thresholds_credits", rate_card["data360_tier_thresholds_credits"])
+            credits, tiers = tiered_credits(units, multipliers, thresholds)
         else:
             multiplier = meter.get(environment)
             if multiplier is None:

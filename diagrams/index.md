@@ -2,9 +2,9 @@
 
 Source: [llms-diagrams.txt](https://developer.salesforce.com/docs/llms-diagrams.txt).
 
-Full link list extracted programmatically from the live source file (283 page links across 1 sections). Last refreshed 2026-11-06 by `scripts/refresh_from_llms.py`.
+Full link list extracted programmatically from the live source file (295 page links across 1 sections). Last refreshed 2026-12-30 by `scripts/refresh_from_llms.py`.
 
-## Data Model Gallery (283 pages)
+## Data Model Gallery (295 pages)
 
 | Page | URL |
 |---|---|
@@ -16,11 +16,12 @@ Full link list extracted programmatically from the live source file (283 page li
 | Action Plan Framework | https://developer.salesforce.com/docs/platform/data-models/guide/action-plan-framework.md |
 | Activity Plans | https://developer.salesforce.com/docs/platform/data-models/guide/activity-plans.md |
 | Advanced Approvals | https://developer.salesforce.com/docs/platform/data-models/guide/advanced-approvals.md |
-| Advanced Orders for Telesales â€“ Account | https://developer.salesforce.com/docs/platform/data-models/guide/advanced-orders-account.md |
-| Advanced Orders for Telesales â€“ Assortment | https://developer.salesforce.com/docs/platform/data-models/guide/advanced-orders-assortment.md |
-| Advanced Orders for Telesales â€“ Internal Organization Unit | https://developer.salesforce.com/docs/platform/data-models/guide/advanced-orders-internal-organization-unit.md |
-| Advanced Orders for Telesales â€“ Order | https://developer.salesforce.com/docs/platform/data-models/guide/advanced-orders-order.md |
-| Advanced Orders for Telesales â€“ Product | https://developer.salesforce.com/docs/platform/data-models/guide/advanced-orders-product.md |
+| Advanced Exchange | https://developer.salesforce.com/docs/platform/data-models/guide/advanced-exchange.md |
+| Advanced Orders for Telesales – Account | https://developer.salesforce.com/docs/platform/data-models/guide/advanced-orders-account.md |
+| Advanced Orders for Telesales – Assortment | https://developer.salesforce.com/docs/platform/data-models/guide/advanced-orders-assortment.md |
+| Advanced Orders for Telesales – Internal Organization Unit | https://developer.salesforce.com/docs/platform/data-models/guide/advanced-orders-internal-organization-unit.md |
+| Advanced Orders for Telesales – Order | https://developer.salesforce.com/docs/platform/data-models/guide/advanced-orders-order.md |
+| Advanced Orders for Telesales – Product | https://developer.salesforce.com/docs/platform/data-models/guide/advanced-orders-product.md |
 | Advanced Therapy Management | https://developer.salesforce.com/docs/platform/data-models/guide/advanced-therapy-management.md |
 | Adverse Events | https://developer.salesforce.com/docs/platform/data-models/guide/adverse-events.md |
 | Advertising Campaign Opportunity | https://developer.salesforce.com/docs/platform/data-models/guide/advertising-campaign-opportunity.md |
@@ -32,8 +33,11 @@ Full link list extracted programmatically from the live source file (283 page li
 | App Alerts | https://developer.salesforce.com/docs/platform/data-models/guide/app-alerts.md |
 | Application & Authorization | https://developer.salesforce.com/docs/platform/data-models/guide/application-authorization.md |
 | Appointment Scheduling | https://developer.salesforce.com/docs/platform/data-models/guide/appointment-scheduling.md |
+| Asset Coverage View | https://developer.salesforce.com/docs/platform/data-models/guide/asset-coverage-view.md |
+| Asset Interactive Hierarchy | https://developer.salesforce.com/docs/platform/data-models/guide/asset-interactive-hierarchy.md |
 | Asset Management | https://developer.salesforce.com/docs/platform/data-models/guide/asset-management.md |
 | Attendance | https://developer.salesforce.com/docs/platform/data-models/guide/attendance.md |
+| Authorized Representative | https://developer.salesforce.com/docs/platform/data-models/guide/authorized-representative.md |
 | Automotive | https://developer.salesforce.com/docs/platform/data-models/guide/automotive-cloud-category.md |
 | Automotive Overview | https://developer.salesforce.com/docs/platform/data-models/guide/automotive-cloud-overview.md |
 | B2B Ad Sales | https://developer.salesforce.com/docs/platform/data-models/guide/b2b-ad-sales.md |
@@ -154,6 +158,7 @@ Full link list extracted programmatically from the live source file (283 page li
 | Intelligent Sales | https://developer.salesforce.com/docs/platform/data-models/guide/intelligent-sales.md |
 | Interaction Summaries | https://developer.salesforce.com/docs/platform/data-models/guide/interaction-summaries.md |
 | Interaction Summary | https://developer.salesforce.com/docs/platform/data-models/guide/interaction-summary.md |
+| Inventory Count | https://developer.salesforce.com/docs/platform/data-models/guide/inventory-count.md |
 | Inventory Management | https://developer.salesforce.com/docs/platform/data-models/guide/inventory-management.md |
 | Inventory Search | https://developer.salesforce.com/docs/platform/data-models/guide/inventory-search.md |
 | Inventory | https://developer.salesforce.com/docs/platform/data-models/guide/inventory.md |
@@ -161,6 +166,7 @@ Full link list extracted programmatically from the live source file (283 page li
 | Key Account Management - Account Plan | https://developer.salesforce.com/docs/platform/data-models/guide/key-account-management-account-plan.md |
 | Key Account Management - Territory Plan | https://developer.salesforce.com/docs/platform/data-models/guide/key-account-management-territory-plan.md |
 | Know Your Customer | https://developer.salesforce.com/docs/platform/data-models/guide/know-your-customer.md |
+| Knowledge Article Framework | https://developer.salesforce.com/docs/platform/data-models/guide/knowledge-article-framework.md |
 | Life Sciences | https://developer.salesforce.com/docs/platform/data-models/guide/life-sciences-cloud-category.md |
 | Life Sciences Consent Management | https://developer.salesforce.com/docs/platform/data-models/guide/life-sciences-consent-management.md |
 | Linear Media Planning | https://developer.salesforce.com/docs/platform/data-models/guide/linear-media-planning.md |
@@ -191,13 +197,16 @@ Full link list extracted programmatically from the live source file (283 page li
 | Orders | https://developer.salesforce.com/docs/platform/data-models/guide/orders.md |
 | Other Diagrams | https://developer.salesforce.com/docs/platform/data-models/guide/other-diagrams-category.md |
 | Participant Management | https://developer.salesforce.com/docs/platform/data-models/guide/participant-management.md |
+| Channel Partner Inventory Tracking | https://developer.salesforce.com/docs/platform/data-models/guide/partner-channel-partner-inventory-tracking.md |
 | Partner | https://developer.salesforce.com/docs/platform/data-models/guide/partner-cloud-category.md |
 | Party Overview | https://developer.salesforce.com/docs/platform/data-models/guide/party-overview.md |
 | Billing Payments | https://developer.salesforce.com/docs/platform/data-models/guide/payments.md |
 | Penny Perfect Pricing | https://developer.salesforce.com/docs/platform/data-models/guide/penny-perfect-pricing.md |
 | Pharmacy Benefits Verification | https://developer.salesforce.com/docs/platform/data-models/guide/pharmacy-benefits-verification.md |
+| Planning and Operations | https://developer.salesforce.com/docs/platform/data-models/guide/planning-and-operations.md |
 | Platform | https://developer.salesforce.com/docs/platform/data-models/guide/platform-category.md |
 | Flow Approval Process | https://developer.salesforce.com/docs/platform/data-models/guide/platform-flow-approval-process.md |
+| Price Protection | https://developer.salesforce.com/docs/platform/data-models/guide/price-protection.md |
 | Pricing | https://developer.salesforce.com/docs/platform/data-models/guide/pricing.md |
 | Privacy Consent | https://developer.salesforce.com/docs/platform/data-models/guide/privacy-consent.md |
 | Privacy | https://developer.salesforce.com/docs/platform/data-models/guide/privacy-overview.md |
@@ -227,6 +236,7 @@ Full link list extracted programmatically from the live source file (283 page li
 | Rate Management | https://developer.salesforce.com/docs/platform/data-models/guide/rate-management.md |
 | Real-Time Offer Management: Offers | https://developer.salesforce.com/docs/platform/data-models/guide/real-time-offer-mgmt-offers.md |
 | Real-Time Offer Management: Promotions | https://developer.salesforce.com/docs/platform/data-models/guide/real-time-offer-mgmt-promotions.md |
+| Rebate & Accrual Management | https://developer.salesforce.com/docs/platform/data-models/guide/rebate-accrual-management.md |
 | Recruitment and Admissions | https://developer.salesforce.com/docs/platform/data-models/guide/recruitment-and-admissions.md |
 | Regulatory Area, Fees, & Enforcement | https://developer.salesforce.com/docs/platform/data-models/guide/regulatory-area-fees-enforcement.md |
 | Remote Engagement | https://developer.salesforce.com/docs/platform/data-models/guide/remote-engagement.md |
@@ -254,6 +264,7 @@ Full link list extracted programmatically from the live source file (283 page li
 | Service Overview | https://developer.salesforce.com/docs/platform/data-models/guide/service-cloud-overview.md |
 | Support Overview | https://developer.salesforce.com/docs/platform/data-models/guide/service-cloud-support-overview.md |
 | Service Level Objective for Network Assets | https://developer.salesforce.com/docs/platform/data-models/guide/service-level-objective-for-network-assets.md |
+| Service Parts Return | https://developer.salesforce.com/docs/platform/data-models/guide/service-parts-return.md |
 | Site Management | https://developer.salesforce.com/docs/platform/data-models/guide/site-management.md |
 | Social Program Management | https://developer.salesforce.com/docs/platform/data-models/guide/social-program-management.md |
 | Stock Rotation Incentive | https://developer.salesforce.com/docs/platform/data-models/guide/stock-rotation-incentive.md |
@@ -282,6 +293,7 @@ Full link list extracted programmatically from the live source file (283 page li
 | Usage Management | https://developer.salesforce.com/docs/platform/data-models/guide/usage-management.md |
 | Utilization Management | https://developer.salesforce.com/docs/platform/data-models/guide/utilization-management.md |
 | Vehicle and Asset Appraisals | https://developer.salesforce.com/docs/platform/data-models/guide/vehicle-and-asset-appraisals.md |
+| Visit Execution | https://developer.salesforce.com/docs/platform/data-models/guide/visit-execution.md |
 | Visit Management | https://developer.salesforce.com/docs/platform/data-models/guide/visit-management.md |
 | Visits, Inspections & Dynamic Assessments | https://developer.salesforce.com/docs/platform/data-models/guide/visits-inspections-dynamic-assessments.md |
 | Visits | https://developer.salesforce.com/docs/platform/data-models/guide/visits.md |

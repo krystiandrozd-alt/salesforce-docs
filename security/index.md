@@ -2,7 +2,7 @@
 
 Source: [llms-security.txt](https://developer.salesforce.com/docs/llms-security.txt).
 
-Full link list extracted programmatically from the live source file (165 page links across 9 sections). Last refreshed 2026-11-06 by `scripts/refresh_from_llms.py`.
+Full link list extracted programmatically from the live source file (168 page links across 9 sections). Last refreshed 2026-12-30 by `scripts/refresh_from_llms.py`.
 
 ## Access Amazon RDS Data Sources Using Salesforce Connect (10 pages)
 
@@ -121,7 +121,7 @@ Full link list extracted programmatically from the live source file (165 page li
 | Configure Headless Identity Settings in Experience Cloud | https://developer.salesforce.com/docs/platform/headless-identity-impl-guide/guide/headless-identity-login-registration-settings.md |
 | Headless Login: Send a Token Request | https://developer.salesforce.com/docs/platform/headless-identity-impl-guide/guide/headless-identity-login-token-exchange.md |
 | Configure Experience Cloud Site Membership | https://developer.salesforce.com/docs/platform/headless-identity-impl-guide/guide/headless-identity-membership.md |
-| Headless Forgot Password Flow: Change the Userâ€™s Password | https://developer.salesforce.com/docs/platform/headless-identity-impl-guide/guide/headless-identity-postman-changepassword.md |
+| Headless Forgot Password Flow: Change the User’s Password | https://developer.salesforce.com/docs/platform/headless-identity-impl-guide/guide/headless-identity-postman-changepassword.md |
 | Headless Forgot Password Flow: Send a Password Reset Request | https://developer.salesforce.com/docs/platform/headless-identity-impl-guide/guide/headless-identity-postman-forgotpassword-initialize.md |
 | Headless Registration and Headless Login Flows: Get User Info | https://developer.salesforce.com/docs/platform/headless-identity-impl-guide/guide/headless-identity-postman-getuserinfo.md |
 | Headless Login: Send an Authorization Request | https://developer.salesforce.com/docs/platform/headless-identity-impl-guide/guide/headless-identity-postman-login-authorize.md |
@@ -170,9 +170,9 @@ Full link list extracted programmatically from the live source file (165 page li
 | Before You Start | https://developer.salesforce.com/docs/platform/scoping-rules-dev-guide/guide/scoping-rules-before-you-start.md |
 | Considerations for Scoping Rules | https://developer.salesforce.com/docs/platform/scoping-rules-dev-guide/guide/scoping-rules-considerations.md |
 | Previous Versions | https://developer.salesforce.com/docs/platform/scoping-rules-dev-guide/guide/scoping-rules-dev-guide-pdf-archive.md |
-| Display a Departmentâ€™s Records by Default | https://developer.salesforce.com/docs/platform/scoping-rules-dev-guide/guide/scoping-rules-example-dept.md |
-| Display a Divisionâ€™s Tasks by Default | https://developer.salesforce.com/docs/platform/scoping-rules-dev-guide/guide/scoping-rules-example-division.md |
-| Display a Branch Locationâ€™s Records by Default | https://developer.salesforce.com/docs/platform/scoping-rules-dev-guide/guide/scoping-rules-example-location.md |
+| Display a Department’s Records by Default | https://developer.salesforce.com/docs/platform/scoping-rules-dev-guide/guide/scoping-rules-example-dept.md |
+| Display a Division’s Tasks by Default | https://developer.salesforce.com/docs/platform/scoping-rules-dev-guide/guide/scoping-rules-example-division.md |
+| Display a Branch Location’s Records by Default | https://developer.salesforce.com/docs/platform/scoping-rules-dev-guide/guide/scoping-rules-example-location.md |
 | Scope Records Using Multiple String or ID Values in Record Criteria | https://developer.salesforce.com/docs/platform/scoping-rules-dev-guide/guide/scoping-rules-example-multiple-values.md |
 | Example Scenarios | https://developer.salesforce.com/docs/platform/scoping-rules-dev-guide/guide/scoping-rules-examples.md |
 | Scoping Rules Overview | https://developer.salesforce.com/docs/platform/scoping-rules-dev-guide/guide/scoping-rules-intro.md |
@@ -187,15 +187,18 @@ Full link list extracted programmatically from the live source file (165 page li
 | Metadata API Reference | https://developer.salesforce.com/docs/platform/scoping-rules-dev-guide/guide/scoping-rules-reference-metadata.md |
 | Tooling API Reference | https://developer.salesforce.com/docs/platform/scoping-rules-dev-guide/guide/scoping-rules-reference-tooling.md |
 
-## Secure Coding Guide (22 pages)
+## Secure Coding Guide (25 pages)
 
 | Page | URL |
 |---|---|
+| Enforce Access Control for Polymorphic Fields | https://developer.salesforce.com/docs/platform/secure-coding/guide/secure-coding-access-control-polymorphic-fields.md |
 | Protect Your Application from CRUD/FLS Vulnerabilities | https://developer.salesforce.com/docs/platform/secure-coding/guide/secure-coding-access-control-protect-from-crud-fls-vulnerabilities.md |
 | Protect Your Application from Sharing Violations | https://developer.salesforce.com/docs/platform/secure-coding/guide/secure-coding-access-control-protect-from-sharing-violations.md |
 | Test Your Application for Vulnerabilities | https://developer.salesforce.com/docs/platform/secure-coding/guide/secure-coding-access-control-test-for-vulnerabilities.md |
 | Open Redirect Vulnerabilities | https://developer.salesforce.com/docs/platform/secure-coding/guide/secure-coding-arbitrary-redirect.md |
 | Authorization and Access Control | https://developer.salesforce.com/docs/platform/secure-coding/guide/secure-coding-authorization-access-control.md |
+| Choose a Secure OAuth Flow | https://developer.salesforce.com/docs/platform/secure-coding/guide/secure-coding-choose-secure-oauth-flow.md |
+| Security Best Practices for Connected Apps and External Client Apps | https://developer.salesforce.com/docs/platform/secure-coding/guide/secure-coding-connected-apps-eca.md |
 | Security Considerations for Flow Design | https://developer.salesforce.com/docs/platform/secure-coding/guide/secure-coding-considerations-flow-design.md |
 | Security Considerations for Session IDs | https://developer.salesforce.com/docs/platform/secure-coding/guide/secure-coding-considerations-sessionid.md |
 | Secure Coding Cross Site Request Forgery | https://developer.salesforce.com/docs/platform/secure-coding/guide/secure-coding-cross-site-req-forgery.md |
@@ -206,7 +209,7 @@ Full link list extracted programmatically from the live source file (165 page li
 | Previous Versions | https://developer.salesforce.com/docs/platform/secure-coding/guide/secure-coding-pdf-archive.md |
 | Platform Security FAQs | https://developer.salesforce.com/docs/platform/secure-coding/guide/secure-coding-platform-securityfaqs.md |
 | Secure Coding PostMessage | https://developer.salesforce.com/docs/platform/secure-coding/guide/secure-coding-postmessage.md |
-| Secure Coding Secure Communications | https://developer.salesforce.com/docs/platform/secure-coding/guide/secure-coding-secure-communications.md |
+| Secure Your Communication Channels | https://developer.salesforce.com/docs/platform/secure-coding/guide/secure-coding-secure-communications.md |
 | Secure Coding SQL Injection | https://developer.salesforce.com/docs/platform/secure-coding/guide/secure-coding-sql-injection.md |
 | Storing Sensitive Data | https://developer.salesforce.com/docs/platform/secure-coding/guide/secure-coding-storing-sensitive-data.md |
 | Secure Coding WebSockets | https://developer.salesforce.com/docs/platform/secure-coding/guide/secure-coding-websockets.md |

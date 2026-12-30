@@ -2,9 +2,9 @@
 
 Source: [llms-hosted-mcp-servers.txt](https://developer.salesforce.com/docs/llms-hosted-mcp-servers.txt).
 
-Full link list extracted programmatically from the live source file (64 page links across 1 sections). Last refreshed 2026-11-06 by `scripts/refresh_from_llms.py`.
+Full link list extracted programmatically from the live source file (70 page links across 1 sections). Last refreshed 2026-12-30 by `scripts/refresh_from_llms.py`.
 
-## Hosted MCP Servers (64 pages)
+## Hosted MCP Servers (70 pages)
 
 | Page | URL |
 |---|---|
@@ -23,7 +23,7 @@ Full link list extracted programmatically from the live source file (64 page lin
 | Contact Support | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/contact-support.md |
 | Content Read-Only | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/content-readonly.md |
 | Content Write | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/content-write.md |
-| Create an External Client App | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/create-external-client-app.md |
+| About External Client Apps | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/create-external-client-app.md |
 | CRM Analytics (Beta) | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/crm-analytics-mcp.md |
 | Configure Cursor | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/cursor.md |
 | Build Custom MCP Servers | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/custom-servers.md |
@@ -38,12 +38,16 @@ Full link list extracted programmatically from the live source file (64 page lin
 | Insurance Design Advisor | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/insurance-design-advisor.md |
 | Invocable Actions | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/invocable-actions.md |
 | Log Into Your Org | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/log-into-org.md |
-| Metadata Grounding (Beta) | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/metadata-grounding.md |
+| MCP Solutions for Headless Development | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/mcp-solutions.md |
+| Metadata Grounding | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/metadata-grounding.md |
 | Test with Postman | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/postman-testing.md |
 | Configure Postman | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/postman.md |
 | Products Supporting MCP | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/products-supporting-mcp.md |
 | Prompt Builder | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/prompt-builder.md |
 | Reference | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/references-overview.md |
+| Reports (Beta) | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/reports-mcp.md |
+| About the Salesforce MCP Server | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/salesforce-mcp-server.md |
+| Salesforce | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/salesforce-mcp.md |
 | Security Best Practices | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/security-best-practices.md |
 | Find Your Server URL | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/server-urls.md |
 | Standard Servers | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/servers-reference.md |
@@ -64,8 +68,10 @@ Full link list extracted programmatically from the live source file (64 page lin
 | Data 360 | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/references/reference/data360-mcp.md |
 | Headless 360 (Beta) | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/references/reference/headless-360-mcp.md |
 | Insurance Design Advisor | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/references/reference/insurance-design-advisor.md |
-| Metadata Grounding (Beta) | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/references/reference/metadata-grounding.md |
+| Metadata Grounding | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/references/reference/metadata-grounding.md |
 | Overview | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/references/reference/references-overview.md |
+| Reports (Beta) | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/references/reference/reports-mcp.md |
+| Salesforce | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/references/reference/salesforce-mcp.md |
 | Standard Servers | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/references/reference/servers-reference.md |
 | SObject All | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/references/reference/sobject-all.md |
 | SObject Deletes | https://developer.salesforce.com/docs/platform/hosted-mcp-servers/references/reference/sobject-deletes.md |

@@ -2,6 +2,8 @@
 
 > **Status:** stdlib-only structural prototype with synthetic data, **not a production Salesforce licensing engine**. No live Salesforce org, vendor pricing, private contracts, authoritative commercial graph, pricing API or complete TCO estimator is connected here. The included fixture has fictional IDs/relationships, deliberately rated UNKNOWN/INFERRED.
 
+For sourced facts about real Salesforce features and editions, use [feature_license_resolver.py](../pricing-intelligence/feature_license_resolver.py) instead.
+
 ## Usage
 
 From the repo root, with Python 3.10+:

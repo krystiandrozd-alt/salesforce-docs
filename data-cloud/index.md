@@ -2,24 +2,27 @@
 
 Source: [llms-data-cloud.txt](https://developer.salesforce.com/docs/llms-data-cloud.txt).
 
-Full link list extracted programmatically from the live source file (4322 page links across 12 sections). Last refreshed 2026-11-06 by `scripts/refresh_from_llms.py`.
+Full link list extracted programmatically from the live source file (4413 page links across 12 sections). Last refreshed 2026-12-30 by `scripts/refresh_from_llms.py`.
 
-## Data 360 Connect REST API (10 pages)
+## Data 360 Connect REST API (13 pages)
 
 | Page | URL |
 |---|---|
-| Data Streams | https://developer.salesforce.com/docs/data/connectapi/guide/data-stream-use-case.md |
+| Data Streams: Bulk Disable Salesforce CRM Fields | https://developer.salesforce.com/docs/data/connectapi/guide/data-stream-use-case.md |
+| Data Streams: Add Formula Fields to Marketing Cloud Bundles | https://developer.salesforce.com/docs/data/connectapi/guide/data-stream-use-case1.md |
 | Supported Component Types for Data Kit Deployment | https://developer.salesforce.com/docs/data/connectapi/guide/deploy-data-kit-payloads.md |
-| Data Model Objects | https://developer.salesforce.com/docs/data/connectapi/guide/dmo-use-case.md |
+| DMOs: Map External Subscriber Data | https://developer.salesforce.com/docs/data/connectapi/guide/dmo-use-case.md |
 | Supported Validations for DBT Segments | https://developer.salesforce.com/docs/data/connectapi/guide/features_cdp_dbt_validations.md |
 | Get Started | https://developer.salesforce.com/docs/data/connectapi/guide/get-started.md |
+| Implementation Support | https://developer.salesforce.com/docs/data/connectapi/guide/implementation-support.md |
 | Postman Collection | https://developer.salesforce.com/docs/data/connectapi/guide/postman-collection.md |
-| Query | https://developer.salesforce.com/docs/data/connectapi/guide/query-use-case.md |
+| Query: Retrieve Campaign Engagement Records | https://developer.salesforce.com/docs/data/connectapi/guide/query-use-case.md |
+| Release Notes | https://developer.salesforce.com/docs/data/connectapi/guide/release-notes.md |
 | Set Up the Collection | https://developer.salesforce.com/docs/data/connectapi/guide/set-up-the-collection.md |
 | Use Case Examples | https://developer.salesforce.com/docs/data/connectapi/guide/use-cases.md |
 | Use the Collection | https://developer.salesforce.com/docs/data/connectapi/guide/use-the-collection.md |
 
-## Data 360 Developer Guide (24 pages)
+## Data 360 Developer Guide (25 pages)
 
 | Page | URL |
 |---|---|
@@ -46,9 +49,10 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Data 360 Data- and Development-Related Jobs | https://developer.salesforce.com/docs/data/data-cloud-dev/guide/dc-jobs.md |
 | Object Model in Data 360 | https://developer.salesforce.com/docs/data/data-cloud-dev/guide/dc-object-model.md |
 | Quick Start | https://developer.salesforce.com/docs/data/data-cloud-dev/guide/dc-quick-start.md |
+| DevOps Data Kit Deployment and Rollback Considerations | https://developer.salesforce.com/docs/data/data-cloud-dev/guide/devops-data-kits-undeploy-uninstall.md |
 | Packages and Data Kits | https://developer.salesforce.com/docs/data/data-cloud-dev/guide/packages-data-kits.md |
 
-## Data 360 Query Guide (332 pages)
+## Data 360 Query Guide (338 pages)
 
 | Page | URL |
 |---|---|
@@ -100,6 +104,8 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Get Metadata for all Data Graphs | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/data-cloud-query-api-reference/c360a-api-v1-data-graphs-metadata.md |
 | Get Data Graph Data by Record ID | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/data-cloud-query-api-reference/c360a-api-v1-data-graphs-name-id.md |
 | Get All Calculated Insights Metadata | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/data-cloud-query-api-reference/c360a-api-v1-insight-metadata.md |
+| Get Metadata Entities | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/data-cloud-query-api-reference/c360a-api-v1-metadata-entities.md |
+| Get Metadata | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/data-cloud-query-api-reference/c360a-api-v1-metadata.md |
 | Authenticate with the Data Cloud Rest API | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/data-cloud-query-api-reference/c360a-direct-api-connected-app.md |
 | Query Data in Data 360 | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/data-cloud-query-api-reference/dc-rest-api-overview.md |
 | Migrate to Query API V3 | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/data-cloud-query-api-reference/query-api-migration.md |
@@ -119,7 +125,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | ALTER SCHEMA | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/alter-schema.md |
 | ALTER TABLE | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/alter-table.md |
 | ANY, SOME, and ALL | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/any-some-all-array.md |
-| ANY and SOME | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/any-some.md |
+| ANY / SOME | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/any-some.md |
 | ANY_VALUE | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/any-value.md |
 | APPROX_COUNT_DISTINCT | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/approx-count-distinct.md |
 | ARRAY_AGG | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/array-agg.md |
@@ -139,9 +145,9 @@ Full link list extracted programmatically from the live source file (4322 page l
 | ARRAY_PREPEND | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/array-prepend.md |
 | ARRAY_REMOVE_AT | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/array-remove-at.md |
 | ARRAY_REMOVE | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/array-remove.md |
-| Array Slice | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/array-slice.md |
+| Array Slice ([start:end]) | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/array-slice.md |
 | ARRAY_SORT | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/array-sort.md |
-| Array Element Access | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/array-subscript.md |
+| Array Element Access ([]) | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/array-subscript.md |
 | ARRAY_TO_STRING | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/array-to-string.md |
 | ARRAY_TRANSFORM | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/array-transform.md |
 | Array Type | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/array.md |
@@ -150,7 +156,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | AVG | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/avg.md |
 | BETWEEN | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/between.md |
 | BINARY_QUANTIZE | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/binary-quantize.md |
-| Binary Type | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/binary.md |
+| Binary Data Type | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/binary.md |
 | BIT_AND | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/bit-and.md |
 | BIT_LENGTH | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/bit-length.md |
 | BIT_OR | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/bit-or.md |
@@ -167,9 +173,10 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Comparison Operators and Predicates | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/comparison-func.md |
 | Comparison Operators | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/comparison-operators.md |
 | CONCAT | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/concat.md |
-| String Concatenation Operator (\|\|) | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/concatenation-operator.md |
+| String Concatenation (\|\|) | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/concatenation-operator.md |
 | Conditional Expressions | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/conditional-func.md |
 | CONTAINS / ICONTAINS | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/contains.md |
+| CONVERT_CURRENCY and TRY_CONVERT_CURRENCY | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/convert-currency.md |
 | COPY FROM | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/copy-from.md |
 | COPY TO | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/copy-to.md |
 | CORR | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/corr.md |
@@ -186,14 +193,14 @@ Full link list extracted programmatically from the live source file (4322 page l
 | CUME_DIST | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/cume-dist.md |
 | CURRENT_DATE | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/current-date.md |
 | CURRENT_TIME | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/current-time.md |
-| CURRENT_TIMESTAMP | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/current-timestamp.md |
-| Data 360 SQL and Tableau Hyper API | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/data-cloud-sql-context.md |
+| CURRENT_TIMESTAMP, GETDATE, and NOW | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/current-timestamp.md |
+| Data 360 SQL Reference | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/data-cloud-sql-context.md |
 | Data Types | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/datatypes.md |
 | DATE_ADD | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/date-add.md |
 | DATE_TRUNC | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/date-trunc.md |
 | DATEDIFF | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/datediff.md |
 | Date/Time Functions and Operators | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/datetime-func.md |
-| Date Time Operators | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/datetime-operators.md |
+| Date/Time Operators | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/datetime-operators.md |
 | Date/Time Types | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/datetime.md |
 | DAY | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/day.md |
 | DAYNAME | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/dayname.md |
@@ -219,17 +226,18 @@ Full link list extracted programmatically from the live source file (4322 page l
 | External Formats and Options | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/external-formats.md |
 | External Locations | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/external-location.md |
 | Reading External Data in SQL | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/external-syntax.md |
-| external | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/external.md |
-| EXTRACT | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/extract.md |
+| EXTERNAL | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/external.md |
+| EXTRACT and DATE_PART | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/extract.md |
 | FILTER Clause | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/filter-clause.md |
 | FIRST_VALUE (ordered-set aggregate) | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/first-value-ordered-set.md |
 | FIRST_VALUE (window function) | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/first-value.md |
 | Fiscal Calendar Options | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/fiscal-calendar-options.md |
 | FLOOR | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/floor.md |
+| FORECAST | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/forecast.md |
 | FORMAT_NUMBER | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/format-number.md |
 | Data Type Formatting Functions | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/formatting-func.md |
-| generate_series (Time-based) | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/generate-series-time.md |
-| generate_series (Numerical) | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/generate-series.md |
+| GENERATE_SERIES (Time-based) | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/generate-series-time.md |
+| GENERATE_SERIES (Numerical) | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/generate-series.md |
 | Querying with GRAPH_TABLE and MATCH | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/graph-table-match.md |
 | GREATEST and LEAST | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/greatest-least.md |
 | GROUPING | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/grouping.md |
@@ -263,6 +271,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Localized Week Options | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/localized-week-options.md |
 | LOG | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/log.md |
 | Logical Operators | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/logical.md |
+| LOOKUP_DATAGRAPH_JSON | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/lookup-datagraph-json.md |
 | LOWER | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/lower.md |
 | LPAD | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/lpad.md |
 | LTRIM | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/ltrim.md |
@@ -311,14 +320,14 @@ Full link list extracted programmatically from the live source file (4322 page l
 | REGEXP_COUNT | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/regexp-count.md |
 | REGEXP_INSTR | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/regexp-instr.md |
 | REGEXP_LIKE | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/regexp-like.md |
-| regexp_matches | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/regexp-matches.md |
+| REGEXP_MATCHES | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/regexp-matches.md |
 | REGEXP_REPLACE | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/regexp-replace.md |
 | REGEXP_SPLIT_TO_ARRAY | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/regexp-split-to-array.md |
 | REGEXP_SUBSTR | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/regexp-substr.md |
 | REPEAT | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/repeat.md |
 | REPLACE | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/replace.md |
-| Result Modes | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/result-modes.md |
-| result_scan | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/result-scan.md |
+| GRAPH_TABLE Result Modes | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/result-modes.md |
+| RESULT_SCAN | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/result-scan.md |
 | REVERSE | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/reverse.md |
 | RIGHT | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/right.md |
 | ROUND | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/round.md |
@@ -358,7 +367,8 @@ Full link list extracted programmatically from the live source file (4322 page l
 | SUBSTR | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/substr.md |
 | SUBSTRING | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/substring.md |
 | SUM | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/sum.md |
-| Syntax | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/syntax.md |
+| Function and Operator Support Matrix | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/support-matrix.md |
+| SQL Language Elements | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/syntax.md |
 | SYSDATE | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/sysdate.md |
 | SQL Commands for Tableau Hyper API | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/tableau-sql-commands-context.md |
 | TO_BASE64 | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/to-base64.md |
@@ -373,7 +383,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | TRUNC | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/trunc.md |
 | TRUNCATE | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/truncate.md |
 | Type Conversions | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/type-conversion.md |
-| unnest | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/unnest.md |
+| UNNEST | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/unnest.md |
 | UPDATE | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/update.md |
 | UPPER | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/upper.md |
 | VALUES | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/values.md |
@@ -385,7 +395,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | YEAR | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/year.md |
 | ZEROIFNULL | https://developer.salesforce.com/docs/data/data-cloud-query-guide/references/dc-sql-reference/zeroifnull.md |
 
-## Data 360 Integration Guide (910 pages)
+## Data 360 Integration Guide (921 pages)
 
 | Page | URL |
 |---|---|
@@ -435,6 +445,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Amazon Marketplace Connector | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-amazonmarketplace-connector.md |
 | Create External Credentials for Amazon Marketplace | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-amazonmarketplace-cred.md |
 | Amazon Marketplace Connector Objects (VendorCentral Schema) | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-amazonmarketplace-objects.md |
+| Amplitude Connector | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-amplitude-connector.md |
 | Apache Integration | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-apache-integration.md |
 | Apache CouchDB Connector | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-apachecouchdb-connector.md |
 | Apache HBase Connector | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-apachehbase-connector.md |
@@ -519,6 +530,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Create an Airtable Data Stream | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-airtable-data-stream.md |
 | Create an Amazon MSK Data Stream | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-amazonkafka-data-stream.md |
 | Create an Amazon Marketplace Data Stream | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-amazonmarketplace-data-stream.md |
+| Create an Amplitude Data Stream | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-amplitude-data-stream.md |
 | Create an Apache CouchDB Data Stream | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-apachecouchdb-data-stream.md |
 | Create an Apache HBase Data Stream | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-apachehbase-data-stream.md |
 | Create an Apache Hive Data Stream | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-apachehive-data-stream.md |
@@ -577,7 +589,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Create a Google Drive Data Stream | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-googledrive-stream.md |
 | Create a Google Drive Unstructured Data Lake Object | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-googledrive-unstructured-udlo.md |
 | Create a Google Sheets Data Stream | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-googlesheet-data-stream.md |
-| Create a Google Spanner Data Stream | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-googlespanner-data-stream.md |
+| Create a Google Cloud Spanner Data Stream | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-googlespanner-data-stream.md |
 | Create a GraphQL Data Stream | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-graphql-data-stream.md |
 | Create a Greenplum Data Stream | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-greenplum-data-stream.md |
 | Create a Helpjuice Unstructured Data Lake Onject (UDLO) | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-helpjuice-udlo.md |
@@ -607,6 +619,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Create a SharePoint Unstructured (Site Pages & Site Assets) Data Lake Object | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-microsoftsharepoint-spsa-udlo.md |
 | Create a SharePoint Unstructured (Documents) Data Lake Object | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-microsoftsharepoint-udlo.md |
 | Create a Microsoft Teams Data Stream | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-microsoftteams-data-stream.md |
+| Create a Mixpanel Data Stream | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-mixpanel-data-stream.md |
 | Create a Monday Data Stream | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-monday-data-stream.md |
 | Create a MongoDB Data Stream | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-mongodb-data-stream.md |
 | Create a Neo4j Data Stream | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-neo4j-data-stream.md |
@@ -759,8 +772,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Google Sheets Connector | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-googlesheet-connector.md |
 | Create External Credentials for Google Sheets | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-googlesheet-cred.md |
 | Prepare Your Google Sheets Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-googlesheet-prerequisites.md |
-| Google Spanner Connector | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-googlespanner-connector.md |
-| Create External Credentials for Google Spanner | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-googlespanner-cred.md |
+| Google Cloud Spanner Connector | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-googlespanner-connector.md |
 | GraphQL Connector | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-graphql-connector.md |
 | Create External Credentials for the GraphQL Connector | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-graphql-cred.md |
 | Greenplum Connector | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-greenplum-connector.md |
@@ -861,6 +873,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Microsoft Teams Connector | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-microsoftteams-connector.md |
 | Create External Credentials for the Microsoft Teams Connector | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-microsoftteams-cred.md |
 | Microsoft Teams Connector Objects | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-microsoftteams-objects.md |
+| Mixpanel Connector | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-mixpanel-connector.md |
 | Mobile SDK Connector Mappings | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-mobile-connector-data-mappings.md |
 | Mobile SDK Connector Mappings for Engagement Events | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-mobile-sdk-mappings-for-engagement-events.md |
 | Delete a Website or Mobile Connector App | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-mobile-web-app-connector-delete.md |
@@ -927,14 +940,17 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Pipedrive Connector Objects (V1 Schema) | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-pipedrive-objects-v1.md |
 | Pipedrive Connector Objects (V2 Schema) | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-pipedrive-objects-v2.md |
 | Prepare Your Adobe Analytics Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-prepare-adobeanalytics-connection.md |
+| Prepare Your Amplitude Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-prepare-amplitude-connection.md |
 | Prepare Your Confluence Unstructured Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-prepare-confluence-unstructured-connection.md |
 | Prepare for a GitHub Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-prepare-fora-github-connection.md |
 | Prepare Your Google Drive Unstructured Data Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-prepare-googledrive-unstructured-connection.md |
 | Prepare Your Jira Unstructured Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-prepare-jira-unstructured-connection.md |
+| Prepare a Microsoft Dynamics 365 Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-prepare-microsoftdynamics365-connection.md |
 | Prepare Your OneNote Unstructured Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-prepare-microsoftonenote-connection.md |
 | Prepare Your SharePoint Unstructured (Documents) Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-prepare-microsoftsharepoint-unstructured-connection.md |
 | Prepare Your SharePoint Unstructured (Site Pages & Site Assets) Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-prepare-microsoftsharepoint-unstructured-spsa-connection.md |
 | Prepare Your Microsoft Teams Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-prepare-microsoftteams-connection.md |
+| Prepare Your Mixpanel Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-prepare-mixpanel-connection.md |
 | Prepare Your ServiceNow Structured Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-prepare-servicenow-structured-connection.md |
 | Prepare Your AEM Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-prepare-your-aem-connection.md |
 | Prepare Your Box Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-prepare-your-box-connection.md |
@@ -1000,6 +1016,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Set Up an Airtable Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-airtable-connection.md |
 | Set Up an Amazon MSK Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-amazonkafka-connection.md |
 | Set Up an Amazon Marketplace Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-amazonmarketplace-connection.md |
+| Set Up an Amplitude Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-amplitude-connection.md |
 | Set Up an Apache CouchDB Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-apachecouchdb-connection.md |
 | Set Up an Apache HBase Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-apachehbase-connection.md |
 | Set Up an Apache Hive Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-apachehive-connection.md |
@@ -1063,7 +1080,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Set Up a Google Drive Structured Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-googledrive-connection.md |
 | Set Up a Google Drive Unstructured Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-googledrive-unstructured-connection.md |
 | Set Up a Google Sheets Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-googlesheet-connection.md |
-| Set Up a Google Spanner Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-googlespanner-connection.md |
+| Set Up a Google Cloud Spanner Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-googlespanner-connection.md |
 | Set Up a GraphQL Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-graphql-connection.md |
 | Set Up a Greenplum Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-greenplum-connection.md |
 | Set Up a Guru Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-guru-connection.md |
@@ -1095,6 +1112,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Set Up a SharePoint Unstructured (Documents) Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-microsoftsharepoint-unstructured-connection.md |
 | Set Up a SharePoint Unstructured (Site Pages & Site Assets) Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-microsoftsharepoint-unstructured-spsa-connection.md |
 | Set Up a Microsoft Teams Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-microsoftteams-connection.md |
+| Set Up a Mixpanel Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-mixpanel-connection.md |
 | Connect a Website or Mobile App to Data 360 | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-mobile-web-connection.md |
 | Set Up a Monday Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-monday-connection.md |
 | Set Up a MongoDB Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-mongodb-connection.md |
@@ -1169,6 +1187,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Shopify Connector Objects (REST-2024-07 Schema) | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-shopify-objects-rest.md |
 | SingleStore Connector | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-singlestore-connector.md |
 | Web Content (Sitemap) Connector Troubleshooting Guide | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-sitemap-troubleshooting-guide.md |
+| Slack Audit Logs Connector | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-slack-audit-logs-connector.md |
 | Smartsheet Connector | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-smartsheet-connector.md |
 | Create External Credentials for the Smartsheet Connector | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-smartsheet-cred.md |
 | Smartsheet Connector Objects | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-smartsheet-objects.md |
@@ -1244,6 +1263,8 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Workday Connector Objects (wql Schema) | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-workday-objects-wql.md |
 | X Integration | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-x-integration.md |
 | X for MI | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-x-mi.md |
+| X Ads Activation Connector | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-xadsadaudiences-connector.md |
+| Set Up an X Ads Activation Connection | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-xadsadaudiences-setup.md |
 | X Ads for MI Connector | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-xadsemi-connector.md |
 | Field Mapping for X Ads | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-xadsemi-fieldmapping.md |
 | X Social for MI Connector | https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-xsocialmi-connector.md |
@@ -1300,7 +1321,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Validating the Signature | https://developer.salesforce.com/docs/data/data-cloud-int/references/webhook-data-action-targets/c360a-api-validating-the-signature.md |
 | Webhook Data Action Targets in Data 360 | https://developer.salesforce.com/docs/data/data-cloud-int/references/webhook-data-action-targets/c360a-api-webhook-data-action-targets-in-customer-data-platform.md |
 
-## Data 360 DMO and Mapping Guide (2830 pages)
+## Data 360 DMO and Mapping Guide (2889 pages)
 
 | Page | URL |
 |---|---|
@@ -1321,6 +1342,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Account DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-account-dmo.md |
 | AccountAccountRelation DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-accountaccountrelation_dmo_mappings.md |
 | AccountContactRelation DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-accountcontactrelation_dmo_mappings.md |
+| AccountFinancialSummary DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-accountfinancialsummary_dmo_mappings.md |
 | AccountingPeriod DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-accountingperiod_dmo_mappings.md |
 | AccountPlan DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-accountplan_dmo_mappings.md |
 | AccountPlanObjective DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-accountplanobjective_dmo_mappings.md |
@@ -1332,6 +1354,8 @@ Full link list extracted programmatically from the live source file (4322 page l
 | AccountPlanStkhldrAction DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-accountplanstkhldraction_dmo_mappings.md |
 | AccountPlanStkhldrProduct DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-accountplanstkhldrproduct_dmo_mappings.md |
 | AccountScoreAdjustment DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-accountscoreadjustment_dmo_mappings.md |
+| AccountTierAssignment DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-accounttierassignment_dmo_mappings.md |
+| AccountTierDefinition DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-accounttierdefinition_dmo_mappings.md |
 | Accreditation DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-accreditation_dmo_mappings.md |
 | AcctPlanPtcpStakeholder DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-acctplanptcpstakeholder_dmo_mappings.md |
 | ActionPlan DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-actionplan_dmo_mappings.md |
@@ -1444,6 +1468,8 @@ Full link list extracted programmatically from the live source file (4322 page l
 | BenefitAssignmentGroupMember DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-benefitassignmentgroupmember_dmo_mappings.md |
 | BenefitDisbursement DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-benefitdisbursement_dmo_mappings.md |
 | BenefitDisbursementAdj DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-benefitdisbursementadj_dmo_mappings.md |
+| BenefitEnrollmentRequest DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-benefitenrollmentrequest_dmo_mappings.md |
+| BenefitEnrollmentRequestMember DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-benefitenrollmentrequestmember_dmo_mappings.md |
 | BenefitItemCode DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-benefititemcode_dmo_mappings.md |
 | BenefitPrvdSearchableFld DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-benefitprvdsearchablefld_dmo_mappings.md |
 | BenefitSchedule DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-benefitschedule_dmo_mappings.md |
@@ -1473,6 +1499,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | BudgetPeriod DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-budgetperiod_dmo_mappings.md |
 | BulkMessage DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-bulkmessage_dmo_mappings.md |
 | BusinessHours DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-businesshours_dmo_mappings.md |
+| BusinessInsightType DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-businessinsighttype_dmo_mappings.md |
 | BusinessLicense DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-businesslicense_dmo_mappings.md |
 | BusinessLicenseApplication DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-businesslicenseapplication_dmo_mappings.md |
 | BusinessOperationsProcess DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-businessoperationsprocess_dmo_mappings.md |
@@ -1636,6 +1663,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | ComplianceAuditRegClause DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-complianceauditregclause_dmo_mappings.md |
 | ComplianceAuditRisk DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-complianceauditrisk_dmo_mappings.md |
 | ComplianceControl DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-compliancecontrol_dmo_mappings.md |
+| ComplianceControlScope DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-compliancecontrolscope_dmo_mappings.md |
 | ComplianceControlVersion DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-compliancecontrolversion_dmo_mappings.md |
 | ComplianceEvidenceArtifact DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-complianceevidenceartifact_dmo_mappings.md |
 | ComplianceEvidenceRequest DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-complianceevidencerequest_dmo_mappings.md |
@@ -1823,6 +1851,8 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Employment DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-employment_dmo_mappings.md |
 | EmploymentOffer DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-employmentoffer_dmo_mappings.md |
 | EmploymentOfferVettingEval DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-employmentoffervettingeval_dmo_mappings.md |
+| EnergyServiceAgreement DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-energyserviceagreement_dmo_mappings.md |
+| EnergyServiceAgreementItem DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-energyserviceagreementitem_dmo_mappings.md |
 | Engagement Analysis Text Direct Feedback DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-engagement-analysis-text-direct-feedback-dmo.md |
 | Engagement Analysis Text DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-engagement-analysis-text-dmo.md |
 | Engagement Analysis Text Participant DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-engagement-analysis-text-participant-dmo.md |
@@ -1921,6 +1951,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | GameParticipantReward DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-gameparticipantreward_dmo_mappings.md |
 | GameReward DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-gamereward_dmo_mappings.md |
 | GenAiFunctionDefinition DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-genaifunctiondefinition_dmo_mappings.md |
+| GenAiPlannerDefinition DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-genaiplannerdefinition_dmo_mappings.md |
 | GenAiPluginDefinition DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-genaiplugindefinition_dmo_mappings.md |
 | GenOpPlan DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-genopplan_dmo_mappings.md |
 | GenOpPlanExecution DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-genopplanexecution_dmo_mappings.md |
@@ -1979,6 +2010,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | InspectionType DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-inspectiontype_dmo_mappings.md |
 | Insurance Policy DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-insurance-policy-dmo.md |
 | InsurancePolicy DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-insurancepolicy_dmo_mappings.md |
+| Interaction DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-interaction_dmo_mappings.md |
 | InteractionAttendee DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-interactionattendee_dmo_mappings.md |
 | InteractionSummary DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-interactionsummary_dmo_mappings.md |
 | InteractionSummaryParticipant DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-interactionsummaryparticipant_dmo_mappings.md |
@@ -2042,6 +2074,8 @@ Full link list extracted programmatically from the live source file (4322 page l
 | LifeScienceEmail DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-lifescienceemail_dmo_mappings.md |
 | LifeScienceEmailFragment DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-lifescienceemailfragment_dmo_mappings.md |
 | LifeSciMarketableProduct DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-lifescimarketableproduct_dmo_mappings.md |
+| LifeSciMetadataCategory DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-lifescimetadatacategory_dmo_mappings.md |
+| LifeSciMetadataRecord DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-lifescimetadatarecord_dmo_mappings.md |
 | LinkedArticle DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-linkedarticle_dmo_mappings.md |
 | ListEmail DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-listemail_dmo_mappings.md |
 | Loan Account DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-loan-account-dmo.md |
@@ -2105,8 +2139,14 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Market Journey Activity DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-market-journey-activity-dmo.md |
 | Market Segment DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-market-segment-dmo.md |
 | MarketingForm DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-marketingform_dmo_mappings.md |
+| MarketingGoal DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-marketinggoal_dmo_mappings.md |
+| MarketingHierarchyGroupDef DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-marketinghierarchygroupdef_dmo_mappings.md |
+| MarketingHierarchyGroupNodeDef DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-marketinghierarchygroupnodedef_dmo_mappings.md |
+| MarketingHierarchyNodeDef DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-marketinghierarchynodedef_dmo_mappings.md |
 | MarketingLink DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-marketinglink_dmo_mappings.md |
+| MarketingProgram DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-marketingprogram_dmo_mappings.md |
 | MarketingStreamingAppConfig DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-marketingstreamingappconfig_dmo_mappings.md |
+| MarketingTactic DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-marketingtactic_dmo_mappings.md |
 | MarketSegment DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-marketsegment_dmo_mappings.md |
 | Marketing Cloud Personalization Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-mc-personalization.md |
 | Marketing Cloud Account Engagement: Custom URL Activity Mapping | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-mcae-custom-url-activity.md |
@@ -2130,6 +2170,9 @@ Full link list extracted programmatically from the live source file (4322 page l
 | MedicationRequest DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-medicationrequest_dmo_mappings.md |
 | MedicationStatement DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-medicationstatement_dmo_mappings.md |
 | MedicationStatementDetail DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-medicationstatementdetail_dmo_mappings.md |
+| MeetingPlaybook DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-meetingplaybook_dmo_mappings.md |
+| MeetingPlaybookDefinition DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-meetingplaybookdefinition_dmo_mappings.md |
+| MeetingPlaybookDefStage DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-meetingplaybookdefstage_dmo_mappings.md |
 | Member Benefit DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-member-benefit-dmo.md |
 | MemberBenefit DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-memberbenefit_dmo_mappings.md |
 | MemberPlan DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-memberplan_dmo_mappings.md |
@@ -2139,7 +2182,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | MessagingChannelUsage DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-messagingchannelusage_dmo_mappings.md |
 | MessagingSession DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-messagingsession_dmo_mappings.md |
 | MilestoneType DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-milestonetype_dmo_mappings.md |
-| MktExpertChannelRate DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-mktexpertchannelrate_dmo_mappings.md |
+| MktHierGrpNodeRuleDef DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-mkthiergrpnoderuledef_dmo_mappings.md |
 | MngEvent DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-mngevent_dmo_mappings.md |
 | MngEventBudget DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-mngeventbudget_dmo_mappings.md |
 | MngEventCapacityRsv DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-mngeventcapacityrsv_dmo_mappings.md |
@@ -2147,11 +2190,15 @@ Full link list extracted programmatically from the live source file (4322 page l
 | MngEventProduct DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-mngeventproduct_dmo_mappings.md |
 | MngEventResource DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-mngeventresource_dmo_mappings.md |
 | MngEventResourcePreference DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-mngeventresourcepreference_dmo_mappings.md |
+| MngEventSession DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-mngeventsession_dmo_mappings.md |
 | MngEventSessionParticipant DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-mngeventsessionparticipant_dmo_mappings.md |
 | MngEventSupplierProduct DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-mngeventsupplierproduct_dmo_mappings.md |
 | MngEventTerritory DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-mngeventterritory_dmo_mappings.md |
+| MngEventType DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-mngeventtype_dmo_mappings.md |
 | Model Data in Data 360 | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-model-data.md |
+| MtgPlbkDefStgCapability DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-mtgplbkdefstgcapability_dmo_mappings.md |
 | Network Usage DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-network-usage-dmo.md |
+| ObjectTerritory2Association DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-objectterritory2association_dmo_mappings.md |
 | Occupation DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-occupation_dmo_mappings.md |
 | OccupationGroup DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-occupationgroup_dmo_mappings.md |
 | Commerce: Location Group Product Exclusion Change Mapping | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-oci-locationgroupproductexclusionchange.md |
@@ -2170,6 +2217,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Opportunity DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-opportunity_dmo_mappings.md |
 | Opportunity DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-opportunity-dmo.md |
 | Opportunity Product DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-opportunity-product-dmo.md |
+| OpportunityBusinessInsight DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-opportunitybusinessinsight_dmo_mappings.md |
 | OpportunityContactRole DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-opportunitycontactrole_dmo_mappings.md |
 | OpportunityHistory DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-opportunityhistory_dmo_mappings.md |
 | OpportunityLineItem DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-opportunitylineitem_dmo_mappings.md |
@@ -2196,6 +2244,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | OutreachSourceCode DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-outreachsourcecode_dmo_mappings.md |
 | OutreachSummary DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-outreachsummary_dmo_mappings.md |
 | Participant DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-participant_dmo_mappings.md |
+| PartnershipAgreement DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-partnershipagreement_dmo_mappings.md |
 | Party Consent DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-party-consent-dmo.md |
 | Party DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-party-dmo.md |
 | Party Expense DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-party-expense-dmo.md |
@@ -2352,6 +2401,16 @@ Full link list extracted programmatically from the live source file (4322 page l
 | ProviderVisitProdDetailing DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-providervisitproddetailing_dmo_mappings.md |
 | ProviderVisitProdDiscussion DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-providervisitproddiscussion_dmo_mappings.md |
 | ProviderVisitRqstSample DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-providervisitrqstsample_dmo_mappings.md |
+| Publication DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-publication_dmo_mappings.md |
+| PublicationContributor DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-publicationcontributor_dmo_mappings.md |
+| PublicationCtrbAffl DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-publicationctrbaffl_dmo_mappings.md |
+| PublicationGiftCmt DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-publicationgiftcmt_dmo_mappings.md |
+| PublicationMngEvent DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-publicationmngevent_dmo_mappings.md |
+| PublicationOpportunity DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-publicationopportunity_dmo_mappings.md |
+| PublicationProduct DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-publicationproduct_dmo_mappings.md |
+| PublicationPtnrAgree DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-publicationptnragree_dmo_mappings.md |
+| PublicationRsrchStudy DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-publicationrsrchstudy_dmo_mappings.md |
+| PublicationVenue DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-publicationvenue_dmo_mappings.md |
 | PublicComplaint DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-publiccomplaint_dmo_mappings.md |
 | PurchaserPlan DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-purchaserplan_dmo_mappings.md |
 | Quote DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-quote_dmo_mappings.md |
@@ -2390,6 +2449,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | RegulatoryCodeViolation DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-regulatorycodeviolation_dmo_mappings.md |
 | RegulatoryTrxnFee DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-regulatorytrxnfee_dmo_mappings.md |
 | RegulatoryTrxnFeeItem DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-regulatorytrxnfeeitem_dmo_mappings.md |
+| RelaAnlssDismissedRela DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-relaanlssdismissedrela_dmo_mappings.md |
 | RelaAnlssNode DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-relaanlssnode_dmo_mappings.md |
 | RelaAnlssNodeRela DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-relaanlssnoderela_dmo_mappings.md |
 | RelaAnlssNodeRelaEvid DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-relaanlssnoderelaevid_dmo_mappings.md |
@@ -2414,6 +2474,8 @@ Full link list extracted programmatically from the live source file (4322 page l
 | ReturnOrderItemTax DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-returnorderitemtax_dmo_mappings.md |
 | ReturnOrderLineItem DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-returnorderlineitem_dmo_mappings.md |
 | RevenueTransactionErrorLog DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-revenuetransactionerrorlog_dmo_mappings.md |
+| Review DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-review_dmo_mappings.md |
+| ReviewExecution DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-reviewexecution_dmo_mappings.md |
 | RgltyCodeRegClauseVer DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-rgltycoderegclausever_dmo_mappings.md |
 | RgltyCodeViolRegClVer DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-rgltycodeviolregclver_dmo_mappings.md |
 | Risk DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-risk_dmo_mappings.md |
@@ -2485,6 +2547,8 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Account Relationship DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-accountrelationshipdmo-dmo.md |
 | Account Role DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-accountroledmo-dmo.md |
 | Account Score Adjustment DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-accountscoreadjustmentdmo-dmo.md |
+| Account Tier Assignment DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-accounttierassignmentdmo-dmo.md |
+| Account Tier Definition DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-accounttierdefinitiondmo-dmo.md |
 | Actionable List DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-actionablelistdmo-dmo.md |
 | Actionable List Member DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-actionablelistmemberdmo-dmo.md |
 | Action Candidate DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-actioncandidatedmo-dmo.md |
@@ -2644,6 +2708,8 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Benefit Disbursement Hold DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-benefitdisbursementholddmo-dmo.md |
 | Benefit Disbursement Period DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-benefitdisbursementperioddmo-dmo.md |
 | Benefit DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-benefitdmo-dmo.md |
+| Benefit Enrollment Request DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-benefitenrollmentrequestdmo-dmo.md |
+| Benefit Enrollment Request Member DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-benefitenrollmentrequestmemberdmo-dmo.md |
 | Benefit Item Code DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-benefititemcodedmo-dmo.md |
 | Benefit Provider Searchable Field DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-benefitprvdsearchableflddmo-dmo.md |
 | Benefit Schedule Assignment DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-benefitscheduleassignmentdmo-dmo.md |
@@ -2885,6 +2951,9 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Communication Subscription Timing DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-communicationsubscriptiontimingdmo-dmo.md |
 | Competency DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-competencydmo-dmo.md |
 | Competency Related Object DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-competencyrelatedobjectdmo-dmo.md |
+| Competitor Invoice DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-competitorinvoicedmo-dmo.md |
+| Competitor Invoice Line DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-competitorinvoicelinedmo-dmo.md |
+| Competitor Invoice Product Match DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-competitorinvoiceproductmatchdmo-dmo.md |
 | Complaint Case DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-complaintcasedmo-dmo.md |
 | Complaint DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-complaintdmo-dmo.md |
 | Complaint Participant DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-complaintparticipantdmo-dmo.md |
@@ -2994,7 +3063,6 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Business Process Definition DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-customerprocessdefinitiondmo-dmo.md |
 | Business Process Feedback DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-customerprocessfeedbackdmo-dmo.md |
 | Business Process Group DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-customerprocgroupdefdmo-dmo.md |
-| Field History DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-datamodelobjfieldvalhistdmo-dmo.md |
 | Data Use Legal Basis DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-datauselegalbasisdmo-dmo.md |
 | Data Use Purpose Consent Action DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-datausepurposeconsentactiondmo-dmo.md |
 | Data Use Purpose DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-datausepurposedmo-dmo.md |
@@ -3473,13 +3541,13 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Messaging Session DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-messagingsessiondmo-dmo.md |
 | Metadata Search Record DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-metadatasearchrecorddmo-dmo.md |
 | Managed Event Session Subject Assignment DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-mgdeventsesssubjectassignmentdmo-dmo.md |
-| Mkt Expert Channel Rate Table DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-mktexpertchannelratetabledmo-dmo.md |
 | Monthly Usage Trkg Data Gap DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-monthlyusagetrkgdatagapdmo-dmo.md |
 | Network DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-networkdmo-dmo.md |
 | Network Referenced Object DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-networkreferencedobjectdmo-dmo.md |
 | Network Usage DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-networkusagedmo-dmo.md |
 | Notebook Ai Grounding File Udmo DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-notebookaigroundingfileudmo-dmo.md |
 | Object Milestone DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-objectmilestonedmo-dmo.md |
+| Object Territory DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-objectterritorydmo-dmo.md |
 | Occupation DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-occupationdmo-dmo.md |
 | Occupation Group DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-occupationgroupdmo-dmo.md |
 | Offer DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-offerdmo-dmo.md |
@@ -3518,6 +3586,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Outcome Intent DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-outcomeintentdmo-dmo.md |
 | Outreach Source Code DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-outreachsourcecodedmo-dmo.md |
 | Outreach Summary DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-outreachsummarydmo-dmo.md |
+| Partnership Agreement DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-partnershipagreementdmo-dmo.md |
 | Party Accreditation DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-partyaccreditationdmo-dmo.md |
 | Party Award DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-partyawarddmo-dmo.md |
 | Party Board Certification DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-partyboardcertificationdmo-dmo.md |
@@ -3713,6 +3782,16 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Provider Visit Product Detailing DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-providervisitproductdetailingdmo-dmo.md |
 | Provider Visit Product Discussion DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-providervisitproductdiscussiondmo-dmo.md |
 | Provider Visit Requested Sample DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-providervisitrequestedsampledmo-dmo.md |
+| Publication Contributor DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-publicationcontributordmo-dmo.md |
+| Publication Ctrb Affl DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-publicationctrbaffldmo-dmo.md |
+| Publication DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-publicationdmo-dmo.md |
+| Publication Gift Cmt DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-publicationgiftcmtdmo-dmo.md |
+| Publication Mng Event DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-publicationmngeventdmo-dmo.md |
+| Publication Opportunity DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-publicationopportunitydmo-dmo.md |
+| Publication Product DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-publicationproductdmo-dmo.md |
+| Publication Ptnr Agree DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-publicationptnragreedmo-dmo.md |
+| Publication Rsrch Study DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-publicationrsrchstudydmo-dmo.md |
+| Publication Venue DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-publicationvenuedmo-dmo.md |
 | Purchaser Plan Association DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-purchaserplanassociationdmo-dmo.md |
 | Purchaser Plan DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-purchaserplandmo-dmo.md |
 | Quote DMO | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-si-quotedmo-dmo.md |
@@ -4128,6 +4207,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | WorkOrderLineItem DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-workorderlineitem_dmo_mappings.md |
 | WorkType DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-worktype_dmo_mappings.md |
 | WorkTypeGroupRole DLO Mappings | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-worktypegrouprole_dmo_mappings.md |
+| CMS Advanced | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/CmsAdvanced.md |
 | CMS Base | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/CmsBase.md |
 | CMS Base Search | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/CmsBaseSearch.md |
 | Standard Data Bundles | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/file-based-data-kits-introduction.md |
@@ -4135,47 +4215,12 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Messaging Consent Objects | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/MessagingConsentObjects.md |
 | Service | https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/ServiceDK.md |
 
-## Agentforce Coworker (31 pages)
-
-| Page | URL |
-|---|---|
-| About Agentforce Coworker | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-a-about-home.md |
-| Agentforce Coworker | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-a-home.md |
-| Use Agentforce Coworker | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-a-manage-experience-home.md |
-| Manage Agentforce Coworker Search Data (Optional) | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-a-manage-search-data-home.md |
-| Monitor Agentforce Coworker Metrics | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-a-monitor-home.md |
-| Set Up Agentforce Coworker | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-a-setup-home.md |
-| Give Users Access to Create and Update Records with Agentforce Coworker | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-allow-coworker-update-records.md |
-| Agentforce Coworker Benefits and Use Cases | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-benefits-and-use-cases.md |
-| Billing Considerations for Agentforce Coworker | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-billing-considerations.md |
-| Make Data 360 Objects Searchable in Agentforce Coworker | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-connect-to-existing-data-sources.md |
-| Make Slack Searchable in Agentforce Coworker | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-connect-to-new-data-sources.md |
-| Create a Quick Page with Agentforce Coworker (Beta) | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-create-quick-page.md |
-| Search Agent and Agent Delegation in Agentforce Coworker | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-customize-delegate-agent.md |
-| Customize the Agentforce Coworker Results and Layout | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-customize-results-and-layout.md |
-| Agentforce Coworker Data in Data 360 | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-data.md |
-| Einstein and Data Usage in Agentforce Coworker | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-einstein-data-usage.md |
-| Geo-Aware Routing for Agentforce Coworker | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-geo-residency.md |
-| Connect Your Google Account to Agentforce Coworker | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-google-connect-account.md |
-| Make Google Workspace Apps Searchable in Agentforce Coworker | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-google-make-searchable-fed-search.md |
-| Agentforce Coworker Limits and Guidelines | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-limits-and-guidelines.md |
-| Add or Remove User Access in Agentforce Coworker | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-manage-user-access.md |
-| Monitor Agentforce Coworker Credit Consumption in Digital Wallet | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-monitor-consumption.md |
-| Search, Ask, and Update Records with Agentforce Coworker | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-navigate-the-experience.md |
-| Review Agentforce Coworker Responses in Data 360 | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-query-audit-trail.md |
-| Query Agentforce Coworker Usage and Adoption Data in Data 360 | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-query-usage-data.md |
-| Rename a Data Source in Agentforce Coworker | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-rename-data-source.md |
-| Resume, Rename, or Delete Chats in Agentforce Coworker | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-resume-rename-delete-chats.md |
-| Review Agentforce Coworker User Mapping | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-review-user-mapping.md |
-| Set Up Agentforce Coworker in a Companion Org | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-setup-dc1-companion.md |
-| Turn Off or Remove a Data Source in Agentforce Coworker | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-turn-off-remove-source.md |
-| Turn On Agentforce Coworker | https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-turn-on-infrastructure.md |
-
-## Data 360 Code Extension Guide (38 pages)
+## Data 360 Code Extension Guide (43 pages)
 
 | Page | URL |
 |---|---|
 | Write and Validate Custom Script | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/author-custom-script.md |
+| Configure Data Lake Object Schema for DLO-DLO Transforms | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/configure-dlo-schema.md |
 | Configure Data Model Object Schema for DMO-DMO Transforms | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/configure-dmo-schema.md |
 | Considerations When Writing Code Extension | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/considerations-when-writing-custom-code.md |
 | Considerations When Writing Custom Chunking Functions | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/considerations-when-writing-custom-function.md |
@@ -4191,6 +4236,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Run Code Extension by Running a Batch Data Transform | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/invoke.md |
 | Migrate Custom Script to Production | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/migrate-code-to-prod.md |
 | Migrate Custom Function to Production | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/migrate-custom-function-to-production.md |
+| Configure Named Credentials in Production for External Callouts | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/migrate-named-credentials-to-prod.md |
 | Monitor Custom Function Deployments | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/monitor-custom-function-deployments.md |
 | Query Code Extension Logs by Using the Query API | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/query-logs-api.md |
 | Query Code Extension Logs by Using Salesforce CLI | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/query-logs-cli.md |
@@ -4198,6 +4244,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Quick Start | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/quickstart-custom-chunking.md |
 | Quick Start | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/quickstart.md |
 | Read Zero-Copy Data in Code Extension | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/read-zero-copy-sources.md |
+| Set Up External Callouts for Code Extension | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/set-up-external-callouts.md |
 | Set Up Salesforce CLI for Custom Functions | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/set-up-sdk-for-functions.md |
 | Set Up Salesforce CLI for Code Extension | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/set-up-sdk.md |
 | Execute the Code Extension Workflow by Using Agentforce Vibes | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/use-agentforce-vibes-ide-code-extension.md |
@@ -4206,6 +4253,8 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Code Extension in Data 360 | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/use-custom-code.md |
 | Use Custom Functions in Data 360 | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/use-custom-function.md |
 | Use Custom Script in Data 360 | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/use-custom-script.md |
+| Call External Services in Code Extension Functions | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/use-external-callout-in-custom-function.md |
+| Call External Services in Code Extension Scripts | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/use-external-callout-in-custom-script.md |
 | Use LLM Gateway Calls in Custom Chunking Functions | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/use-llm-gateway-in-custom-function.md |
 | Call Generative AI Models in Batch Transform Scripts | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/use-llm-gateway-in-custom-script.md |
 | Use Predictive Model Calls in Custom Chunking Functions | https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/use-predictive-model-in-custom-function.md |
@@ -4225,7 +4274,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | data-code-extension script scan | https://developer.salesforce.com/docs/data/data-cloud-code-ext-cli-reference/guide/data-code-extension-script-scan.md |
 | data-code-extension script zip | https://developer.salesforce.com/docs/data/data-cloud-code-ext-cli-reference/guide/data-code-extension-script-zip.md |
 
-## Data 360 Engagement Mobile SDK (53 pages)
+## Data 360 Engagement Mobile SDK (54 pages)
 
 | Page | URL |
 |---|---|
@@ -4242,6 +4291,7 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Cart Schema | https://developer.salesforce.com/docs/data/data-cloud-engagement-mobile-sdk/guide/c360a-api-engagement-mobile-sdk-cart-schema.md |
 | Catalog Event | https://developer.salesforce.com/docs/data/data-cloud-engagement-mobile-sdk/guide/c360a-api-engagement-mobile-sdk-catalog-event.md |
 | Catalog Schema | https://developer.salesforce.com/docs/data/data-cloud-engagement-mobile-sdk/guide/c360a-api-engagement-mobile-sdk-catalog-schema.md |
+| Use the React Native Consent API | https://developer.salesforce.com/docs/data/data-cloud-engagement-mobile-sdk/guide/c360a-api-engagement-mobile-sdk-consent-management-react-native.md |
 | Version 2.x | https://developer.salesforce.com/docs/data/data-cloud-engagement-mobile-sdk/guide/c360a-api-engagement-mobile-sdk-consent-management-v2.md |
 | Version 3.x | https://developer.salesforce.com/docs/data/data-cloud-engagement-mobile-sdk/guide/c360a-api-engagement-mobile-sdk-consent-management-v3.md |
 | Consent Management | https://developer.salesforce.com/docs/data/data-cloud-engagement-mobile-sdk/guide/c360a-api-engagement-mobile-sdk-consent-management.md |
@@ -4313,20 +4363,28 @@ Full link list extracted programmatically from the live source file (4322 page l
 | User Data | https://developer.salesforce.com/docs/data/salesforce-interactions-sdk/guide/c360a-api-user-data.md |
 | Profile Event Routing | https://developer.salesforce.com/docs/data/salesforce-interactions-sdk/guide/c360a-apit-profile-event-routing.md |
 
-## Agentic Memory & Context (34 pages)
+## Agent Memory (formerly Agent Context Engine) (56 pages)
 
 | Page | URL |
 |---|---|
-| Agentic Memory | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/agentic-memory-about.md |
+| Associate a Context Pack with an Agent | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/ace-associate-context-pack.md |
+| Context Pack Best Practices | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/ace-context-pack-best-practices.md |
+| Context Packs | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/ace-context-pack.md |
+| Create a Context Pack | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/ace-create-context-pack.md |
+| Agent Memory Data Model | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/ace-data-model.md |
+| Agent Memory Observability | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/ace-observability.md |
+| Retrieve Context from Unstructured Files | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/ace-retrieve-context-unstructured-files.md |
+| Set Up Agent Memory with the Data 360 MCP Server | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/ace-set-up-with-data-360-mcp.md |
+| Ways to Connect an Agent to Agent Memory | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/ace-ways-to-connect-agent.md |
+| Memory | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/agentic-memory-about.md |
 | Agent Registration | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/agentic-memory-agent-registration.md |
-| Agentic Context | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/agentic-memory-agentic-context.md |
-| Associate an Additional Real-Time Data Graph with an Agent | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/agentic-memory-associate-rtdg-with-agent.md |
-| Billing Considerations for Agentic Memory and Context | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/agentic-memory-billing.md |
-| Agentic Memory and Context in Data 360 | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/agentic-memory-context-home.md |
-| Agentic Memory and Context Setup | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/agentic-memory-context-set-up.md |
+| Context | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/agentic-memory-agentic-context.md |
+| Configure an Additional Real-Time Data Graph During Agent Registration | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/agentic-memory-associate-rtdg-with-agent.md |
+| Billing Considerations for Agent Memory | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/agentic-memory-billing.md |
+| Agent Memory (formerly Agent Context Engine) in Data 360 | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/agentic-memory-context-home.md |
+| Agent Memory Setup | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/agentic-memory-context-set-up.md |
 | Conversation Management | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/agentic-memory-conversation-management.md |
-| Configure an Additional Real-Time Data Graph for GetContext | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/agentic-memory-create-rtdg-for-getcontext.md |
-| Fast Mode | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/agentic-memory-fast-mode.md |
+| Custom Memory Categories | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/agentic-memory-custom-memory-categories.md |
 | Governance and Access Control | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/agentic-memory-governance.md |
 | Memory Management | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/agentic-memory-memory-management.md |
 | Profile Unification | https://developer.salesforce.com/docs/data/agentic-memory-context/guide/agentic-memory-profile-unification.md |
@@ -4340,17 +4398,50 @@ Full link list extracted programmatically from the live source file (4322 page l
 | Conversation Ingest APIs | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-conversation-ingest-apis.md |
 | Conversation Retrieval APIs | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-conversation-retrieval-apis.md |
 | Create Conversation | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-create-conversation.md |
-| Create Memories | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-create-memories.md |
+| Create or Update Memories | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-create-memories.md |
+| Create Memory Category Prompt | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-create-memory-category-prompt.md |
+| Create Memory Category | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-create-memory-category.md |
 | Create Session | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-create-session.md |
+| Delete Conversation | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-delete-conversation.md |
 | Delete Memories | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-delete-memories.md |
+| Delete Memory Category Prompt | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-delete-memory-category-prompt.md |
+| Delete Memory Category | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-delete-memory-category.md |
 | Get Context | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-get-context.md |
 | Get Conversation Data Graph | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-get-conversation-data-graph.md |
+| Get Memory Category Prompt | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-get-memory-category-prompt.md |
+| Get Memory Category | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-get-memory-category.md |
+| Get Memory | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-get-memory.md |
 | List Conversations | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-list-conversations.md |
+| List Memory Categories | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-list-memory-categories.md |
+| List Memory Category Prompts | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-list-memory-category-prompts.md |
 | List Sessions | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-list-sessions.md |
 | Memory APIs | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-memory-apis.md |
-| Read Memories | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-read-memories.md |
-| Update Memories | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-update-memories.md |
-| About the Agentic Memory & Context API | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-context-ref-home.md |
+| Memory Category APIs | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-memory-category-apis.md |
+| Memory Category Prompt APIs | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-memory-category-prompt-apis.md |
+| List Memories | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-read-memories.md |
+| Update Conversation | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-update-conversation.md |
+| Update Memory Category Prompt | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-update-memory-category-prompt.md |
+| Update Memory Category | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-api-update-memory-category.md |
+| About the Agent Memory (formerly Agent Context Engine) API | https://developer.salesforce.com/docs/data/agentic-memory-context/references/agentic-memory-context-api-ref/agentic-memory-context-ref-home.md |
+
+## Clean Rooms (14 pages)
+
+| Page | URL |
+|---|---|
+| Clean Rooms | https://developer.salesforce.com/docs/data/clean-rooms-implementation/guide/clean-rooms-home.md |
+| Build Your Data Kit in the Builder Org | https://developer.salesforce.com/docs/data/clean-rooms-implementation/guide/cr-build-your-data-kit-in-the-builder-org.md |
+| CLI Reference | https://developer.salesforce.com/docs/data/clean-rooms-implementation/guide/cr-cli-reference.md |
+| Create the Managed Package for the Data Kit | https://developer.salesforce.com/docs/data/clean-rooms-implementation/guide/cr-create-the-managed-package-for-the-data-kit.md |
+| Create the Package and Package Version | https://developer.salesforce.com/docs/data/clean-rooms-implementation/guide/cr-create-the-package-and-package-version.md |
+| Key Terms | https://developer.salesforce.com/docs/data/clean-rooms-implementation/guide/cr-key-terms.md |
+| Plan Your Collaboration Template | https://developer.salesforce.com/docs/data/clean-rooms-implementation/guide/cr-plan-your-collaboration-template.md |
+| Post a Clean Room Package to Data 360 Collaboration Network | https://developer.salesforce.com/docs/data/clean-rooms-implementation/guide/cr-post-clean-room-package.md |
+| Release Updates to the Collaboration Package | https://developer.salesforce.com/docs/data/clean-rooms-implementation/guide/cr-release-updates-to-the-collaboration-package.md |
+| Resources | https://developer.salesforce.com/docs/data/clean-rooms-implementation/guide/cr-resources.md |
+| Set Up Developer Tooling | https://developer.salesforce.com/docs/data/clean-rooms-implementation/guide/cr-set-up-developer-tooling.md |
+| Set Up Your Environments | https://developer.salesforce.com/docs/data/clean-rooms-implementation/guide/cr-set-up-your-environments.md |
+| Submit to DCN for Security Assessment | https://developer.salesforce.com/docs/data/clean-rooms-implementation/guide/cr-submit-to-dcn-for-security-assessment.md |
+| Test Your Data Kit | https://developer.salesforce.com/docs/data/clean-rooms-implementation/guide/cr-test-your-data-kit.md |
 
 ## Tableau Semantics Layer APIs (29 pages)
 

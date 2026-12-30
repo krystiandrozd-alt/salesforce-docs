@@ -2,22 +2,30 @@
 
 Source: [llms-industries-health.txt](https://developer.salesforce.com/docs/llms-industries-health.txt).
 
-Full link list extracted programmatically from the live source file (1851 page links across 2 sections). Last refreshed 2026-11-06 by `scripts/refresh_from_llms.py`.
+Full link list extracted programmatically from the live source file (1941 page links across 2 sections). Last refreshed 2026-12-30 by `scripts/refresh_from_llms.py`.
 
-## Health Cloud Developer Guide (1063 pages)
+## Health Cloud Developer Guide (1084 pages)
 
 | Page | URL |
 |---|---|
+| Schedule Home Healthcare Visits Manually Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-agent-sched-manual-visits.md |
 | Book Appointment Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-book-appointment.md |
 | Cancel Appointment Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-cancel-appointment.md |
+| Check EHR Data Integration Enabled Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-check-ehr-data-integration-enabled.md |
+| Create Content Document Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-create-content-document.md |
 | Create Quote for Home Visits Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-create-quote-for-home-visits.md |
 | Create Template of Service Appointment Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-create-template-appointment-service.md |
+| Create Templates for Manually Scheduled Recurring Visits Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-create-templates-manual-recurring-visits.md |
+| Get Care Resources for Manual Home Visit Scheduling Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-get-care-resources-manual-home-visit-scheduling.md |
 | Get Data Using Context Definition Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-get-data-using-context-definition.md |
 | Get Resources for Manual Scheduling Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-get-resources-manual-scheduling.md |
 | Get Resources Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-get-resources.md |
 | Get Slots Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-get-slots.md |
 | Get Transcript from Conversation Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-get-transcript-for-conversation.md |
 | Handle Resource Absence Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-handle-resource-absence.md |
+| Manage Appointment Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-manage-appointment.md |
+| Parse Post-Discharge Patient Summary Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-parse-discharge-patient-summary.md |
+| Preview Recurring Home Visits Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-preview-recurring-home-visits.md |
 | Process Received Document Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-process-received-document.md |
 | Reschedule Recurring Home Visits Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-reschedule-recurring-home-visits.md |
 | Schedule Group Visits Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-schedule-group-visits.md |
@@ -25,6 +33,10 @@ Full link list extracted programmatically from the live source file (1851 page l
 | Schedule Home Visits Manually Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-schedule-home-visits-manually.md |
 | Schedule Recurring Home Visit Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-schedule-recurring-home-visit.md |
 | Update Appointment Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-update-appointment.md |
+| Update Missing Referral Information Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-update-missing-referral-information.md |
+| Validate Post-Discharge Patient Summary Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-validate-discharge-patient-summary.md |
+| Verify or Find NPPES Providers Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-obj-verify-nppes-provider.md |
+| Schedule Home Health Care Visits Action | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/actions-schedule-home-healthcare-visits.md |
 | attributeName | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/apex-class-docai-attribute-attributename.md |
 | confidenceScore | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/apex-class-docai-attribute-confidencescore.md |
 | fieldApiName | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/apex-class-docai-attribute-fieldapiname.md |
@@ -68,6 +80,7 @@ Full link list extracted programmatically from the live source file (1851 page l
 | ObjectConfig Properties | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/apex-class-docai-obj-config-properties.md |
 | ObjectConfig | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/apex-class-docai-object-config.md |
 | data | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/apex-class-docai-post-save-input-data.md |
+| stepId | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/apex-class-docai-post-save-input-stepid.md |
 | PostSaveInput | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/apex-class-docai-post-save-input.md |
 | PostSaveResult | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/apex-class-docai-post-save-result.md |
 | PostTransformInput | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/apex-class-docai-post-transform-input.md |
@@ -81,6 +94,7 @@ Full link list extracted programmatically from the live source file (1851 page l
 | version | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/apex-class-docai-ps-result-version.md |
 | data | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/apex-class-docai-pt-input-data.md |
 | PostTransformInput Properties | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/apex-class-docai-pt-input-properties.md |
+| stepId | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/apex-class-docai-pt-input-stepid.md |
 | version | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/apex-class-docai-pt-input-version.md |
 | data | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/apex-class-docai-pt-result-data.md |
 | errors | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/apex-class-docai-pt-result-errors.md |
@@ -217,6 +231,7 @@ Full link list extracted programmatically from the live source file (1851 page l
 | Guest Referral Input | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-requests-guest-referral-input.md |
 | HPI Score Sync Input | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-requests-hpi-score-sync-input.md |
 | Insurance Product Comparison Input | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-requests-insurance-product-comparison-input.md |
+| Live Call Autofill Input | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-requests-live-call-autofill-input.md |
 | Med Statement Input Payload | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-requests-med-statement-input-payload.md |
 | Medical Director Input | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-requests-medical-director-input.md |
 | Medicare Product List Input | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-requests-medicare-product-list-input.md |
@@ -278,9 +293,11 @@ Full link list extracted programmatically from the live source file (1851 page l
 | Identity Verification | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-resources-identity-verification.md |
 | Insurance Product Comparison (POST) | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-resources-insurance-product-comparison.md |
 | Content Hub Items (GET) | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-resources-list-content-hub-items.md |
+| Live Call Autofill (POST) | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-resources-live-call-autofill.md |
 | Medication Statements (PUT) | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-resources-med-statement-update.md |
 | Medicare Product List (POST) | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-resources-medicare-product-list.md |
 | Medication Statements (POST) | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-resources-medication-statement.md |
+| NPPES Provider Search (GET) | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-resources-nppes-provider-search.md |
 | Post Save Operations (POST) | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-resources-post-save.md |
 | Post Transform Data Processing (POST) | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-resources-post-transform-processing.md |
 | Quotas and Allocations | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-resources-quotas-and-allocations.md |
@@ -351,10 +368,13 @@ Full link list extracted programmatically from the live source file (1851 page l
 | HPI Score Sync Output | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-responses-hpi-score-sync-output.md |
 | HPI Score Sync State Output | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-responses-hpi-score-sync-state-output.md |
 | Insurance Product Comparison Output | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-responses-insurance-product-comparison-output.md |
+| Live Call Autofill Field | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-responses-live-call-autofill-field.md |
+| Live Call Autofill | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-responses-live-call-autofill-output.md |
 | Medication Statement Output | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-responses-med-statement-output.md |
 | Medication Statement Update Output | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-responses-med-statement-update-output.md |
 | Medical Director | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-responses-medical-director-output.md |
 | Medicare Product List Result | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-responses-medicare-product-list-result.md |
+| NPPES Provider Search | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-responses-nppes-provider-search-output.md |
 | Original Denial Medical Director | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-responses-original-denial-medical-director-output.md |
 | Patient Communication Language | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-responses-patient-communication-language-output.md |
 | Patient Contact Party | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/connect-responses-patient-contact-party-output.md |
@@ -407,20 +427,20 @@ Full link list extracted programmatically from the live source file (1851 page l
 | EhrDevice__c to CareRegisteredDevice and Asset | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-ehrdevice.md |
 | EhrDosageInstruction__c to PatientMedicationDosage | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-ehrdosageinstruction.md |
 | EhrEncounter__c to ClinicalEncounter | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-ehrencounter.md |
-| EhrEncounterParticipantâ€‹__c to ClinicalEncounterProvider | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-ehrencounterparticipant__c.md |
-| EhrImmunizationâ€‹__c to PatientImmunization | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-ehrimmunization__c.md |
-| EhrImmunizationReactionâ€‹__c to PatientHealthReaction | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-ehrimmunizationreaction__c.md |
-| EhrMedicationPrescription__c to Medicationâ€‹â€‹Request | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-ehrmedicationprescription__c.md |
-| EhrMedicationStatementâ€‹__c to Medicationâ€‹Statement | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-ehrmedicationstatement__c.md |
+| EhrEncounterParticipant​__c to ClinicalEncounterProvider | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-ehrencounterparticipant__c.md |
+| EhrImmunization​__c to PatientImmunization | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-ehrimmunization__c.md |
+| EhrImmunizationReaction​__c to PatientHealthReaction | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-ehrimmunizationreaction__c.md |
+| EhrMedicationPrescription__c to Medication​​Request | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-ehrmedicationprescription__c.md |
+| EhrMedicationStatement​__c to Medication​Statement | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-ehrmedicationstatement__c.md |
 | EhrObservation__c to CareObservation | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-ehrobservation__c.md |
 | EhrPatient__c to Person Account | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-ehrpatient__c.md |
-| EhrPatientCareProvider__c to Contactâ€‹Contactâ€‹Relation__câ€‹ | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-ehrpatientcareprovider__c.md |
-| EhrPatientContact__c to Contactâ€‹Contactâ€‹Relation__c | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-ehrpatientcontact__c.md |
+| EhrPatientCareProvider__c to Contact​Contact​Relation__c​ | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-ehrpatientcareprovider__c.md |
+| EhrPatientContact__c to Contact​Contact​Relation__c | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-ehrpatientcontact__c.md |
 | EhrPractitioner__c to PersonAccount and HealthcareProvider and PersonAccount | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-ehrpractitioner__c.md |
 | EhrPractitionerQualification__c to BoardCertification | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-ehrpractitionerqualification__c.md |
 | EhrPractitionerRole__c to HealthcarePractitionerFacility | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-ehrpractitionerrole__c.md |
 | EhrProcedure__c to PatientMedicalProcedure | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-ehrprocedure__c.md |
-| EhrRelatedObservationâ€‹__c to CareOberservationComponent | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-ehrrelatedobservation__c.md |
+| EhrRelatedObservation​__c to CareOberservationComponent | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-ehrrelatedobservation__c.md |
 | EhrVaccinationProtocol__c to Patient Immunization | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-ehrvaccinationprotocol__c.md |
 | EhrProcedurePerformer__c to CarePerformer | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-procedure-performer__c.md |
 | EhrProcedureRequest__c to ClinicalServiceRequest | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/ehr-cdm-procedure-request__c.md |
@@ -661,11 +681,11 @@ Full link list extracted programmatically from the live source file (1851 page l
 | ProgramEnrollment | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/lsc-sforce-api-objects-programenrollment.md |
 | Address | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-address.md |
 | AdverseEvent | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-adverseevents.md |
-| Allergyâ€‹Intolerance | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-allergyintolerance.md |
+| Allergy​Intolerance | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-allergyintolerance.md |
 | Annotation | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-annotation.md |
 | Attachment | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-attachment.md |
-| Careâ€‹Plan | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-careplan.md |
-| Codeableâ€‹Concept | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-codeableconcept.md |
+| Care​Plan | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-careplan.md |
+| Codeable​Concept | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-codeableconcept.md |
 | Coding | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-coding.md |
 | CommunicationRequest | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-communicationrequest.md |
 | Condition | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-condition.md |
@@ -674,24 +694,24 @@ Full link list extracted programmatically from the live source file (1851 page l
 | CRDMetricData | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-crdmetricdata.md |
 | Device | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-device.md |
 | DiagnosticReport | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-diagnosticreport.md |
-| Documentâ€‹Reference | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-documentreference.md |
+| Document​Reference | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-documentreference.md |
 | Dosage | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-dosage.md |
 | DTRMetricData | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-dtrmetricdata.md |
 | DTRQuestionnaireResponse | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-dtrquestionnaireresponse.md |
 | DTRStdQuestionnaire | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-dtrstdquestionnaire.md |
 | Encounter | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-encounter.md |
 | EpisodeOfCare | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-episodeofcare.md |
-| â€‹Flag | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-flag.md |
+| ​Flag | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-flag.md |
 | Goal | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-goal.md |
-| Humanâ€‹Name | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-humanname.md |
+| Human​Name | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-humanname.md |
 | Identifier | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-identifier.md |
-| â€‹Immunization | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-immunization.md |
+| ​Immunization | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-immunization.md |
 | InformationOrigin | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-informationorigin.md |
 | Location | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-location.md |
-| â€‹Medication | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-medication.md |
-| â€‹Medicationâ€‹â€‹Request | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-medicationrequest.md |
-| Medicationâ€‹Statement | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-medicationstatement.md |
-| â€‹Observation | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-observation.md |
+| ​Medication | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-medication.md |
+| ​Medication​​Request | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-medicationrequest.md |
+| Medication​Statement | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-medicationstatement.md |
+| ​Observation | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-observation.md |
 | Organization | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-organization.md |
 | Mapping FHIR v4.0 to Salesforce Standard Objects | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-overview.md |
 | PASClaim | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-pasclaim.md |
@@ -700,10 +720,10 @@ Full link list extracted programmatically from the live source file (1851 page l
 | Patient | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-patient.md |
 | Practitioner | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-practitioner.md |
 | PractitionerRole | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-practitionerrole.md |
-| â€‹Procedure | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-procedure.md |
+| ​Procedure | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-procedure.md |
 | RelatedPerson | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-related-person.md |
 | ResearchStudy | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-researchstudy.md |
-| Serviceâ€‹Request | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-servicerequest.md |
+| Service​Request | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-servicerequest.md |
 | Subscription | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-subscription.md |
 | SubscriptionTopic | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-subscriptiontopic.md |
 | Timing | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-fhir-timing.md |
@@ -727,6 +747,7 @@ Full link list extracted programmatically from the live source file (1851 page l
 | XPN - Extended Person Name | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-hl7-xpn.md |
 | XTN - Extended Telecommunication Number | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/map-hl7-xtn.md |
 | Medication Statements | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/med-statement-api-intro.md |
+| ApptBookingConfig | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/meta-apptbookingconfig.md |
 | DocumentExtractionDef | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/meta-documentextractiondef.md |
 | IndustriesSettings | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/meta-industriessettings.md |
 | ScoreCategory | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/meta-scorecategory.md |
@@ -1072,7 +1093,7 @@ Full link list extracted programmatically from the live source file (1851 page l
 | TimelineObjectDefinition | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/tooling-api-objects-timelineobjectdefinition.md |
 | Unified Health Scoring | https://developer.salesforce.com/docs/industries/health-cloud-dev-guide/guide/unified-health-scoring-developer-overview.md |
 
-## Life Sciences Cloud Developer Guide (788 pages)
+## Life Sciences Cloud Developer Guide (857 pages)
 
 | Page | URL |
 |---|---|
@@ -1093,6 +1114,9 @@ Full link list extracted programmatically from the live source file (1851 page l
 | createPresPageProductGuidance(pageProductInput) | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/apex-connect-api-lifesciprespageguidance-createproductguidance.md |
 | deletePresPageProductGuidance(pageProductInput) | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/apex-connect-api-lifesciprespageguidance-deleteproductguidance.md |
 | ConnectApi.GenericResponseOutputRepresentation | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/apex-connect-api-output-generic-response-output.md |
+| download | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/apex-externalcustomsearchcalloutservice-download.md |
+| search | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/apex-externalcustomsearchcalloutservice-search.md |
+| ExternalCustomSearchCalloutService | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/apex-externalcustomsearchcalloutservice.md |
 | ActivityPlanToTerritories Properties | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/apex-input-activity-plan-to-territories.md |
 | LifeSciEmailTemplate Methods | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/apex-lifesciemailtemplate-methods.md |
 | LifeSciPresentation Methods | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/apex-lifescipresentation-methods.md |
@@ -1121,6 +1145,7 @@ Full link list extracted programmatically from the live source file (1851 page l
 | Care Request Item Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-care-request-item-input.md |
 | Care Request Reviewer Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-care-request-reviewer-input.md |
 | Care Requests List Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-care-requests-list-input.md |
+| Close Managed Event Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-close-managed-event-input.md |
 | Content Document Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-content-document-input.md |
 | Create Visit Request Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-create-visit-request.md |
 | Custom Field Value Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-custom-field-value.md |
@@ -1130,6 +1155,8 @@ Full link list extracted programmatically from the live source file (1851 page l
 | Document Management Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-document-management-input.md |
 | Download Provider Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-download-provider-input.md |
 | Enrollee Product Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-enrollee-product-input.md |
+| Expense Funding Source Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-expense-funding-source-input.md |
+| Expense Funding Sources Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-expense-funding-sources-input.md |
 | FHIR Address Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-fhir-address.md |
 | FHIR Codeable Concept Or ID Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-fhir-codeable-concept-or-id.md |
 | FHIR Codeable Concept Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-fhir-codeable-concept.md |
@@ -1149,8 +1176,12 @@ Full link list extracted programmatically from the live source file (1851 page l
 | FHIR Request | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-fhir-request.md |
 | FHIR Unit Of Measure | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-fhir-unit-of-measur.md |
 | FHIR Unit Of Measure Or ID | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-fhir-unit-of-measure-or-i.md |
+| Filtered Qualified Products Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-filtered-qualified-products-input.md |
+| Filtered Qualified Products User Context Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-filtered-qualified-products-user-context-input.md |
 | First Reviewer Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-first-reviewer-input.md |
 | General Practitioner Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-general-practitioner-input.md |
+| Managed Event Budget Allocation Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-managed-event-budget-allocation-input.md |
+| Managed Event Budget Allocation Item Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-managed-event-budget-allocation-item-input.md |
 | Medical Director Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-medical-director-input.md |
 | Merge Customers Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-merge-customers-input-representation.md |
 | Original Denial Medical Director Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-original-denial-medical-director-input.md |
@@ -1162,6 +1193,9 @@ Full link list extracted programmatically from the live source file (1851 page l
 | Patient Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-patient-input.md |
 | Product Required Attributes Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-product-required-attribute.md |
 | Program Enrollment Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-program-enrollment-input.md |
+| Qualified Products Filter Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-qualified-products-filter-input.md |
+| Qualified Products Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-qualified-products-input.md |
+| Qualified Products User Context Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-qualified-products-user-context-input.md |
 | Reopened By Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-reopened-by-input.md |
 | Requesting Practitioner Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-requesting-practitioner-input.md |
 | Sample Limits Request Data Input | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-requests-sample-limits-request-data-input.md |
@@ -1186,15 +1220,24 @@ Full link list extracted programmatically from the live source file (1851 page l
 | Email Template (POST) | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-resources-bulk-email-template.md |
 | Bulk Presentation (PATCH) | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-resources-bulk-presentation-patch.md |
 | Bulk Presentation (POST) | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-resources-bulk-presentation.md |
+| Close Managed Event (POST) | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-resources-close-managed-event.md |
 | Patients (GET, POST, PUT) | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-resources-create-get-update-patients.md |
 | Visits (POST) | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-resources-create-visit.md |
 | Account Manual Alignment | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-resources-customer-manual-alignment.md |
 | Digital Verification (POST) | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-resources-digital-verification.md |
 | Download Provider (POST) | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-resources-download-provider.md |
+| Eligible Budgets (GET) | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-resources-eligible-budgets.md |
+| Expense Funding Source (DELETE) | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-resources-expense-funding-source.md |
+| Expense Funding Sources (POST) | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-resources-expense-funding-sources.md |
+| Expense Managed Event Budgets (GET) | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-resources-expense-managed-event-budgets.md |
+| Filtered Qualified Products (POST) | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-resources-filtered-qualified-products.md |
 | Provider Search | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-resources-ls-provider-search.md |
+| Managed Event Budget (DELETE) | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-resources-managed-event-budget.md |
+| Managed Event Budgets (POST) | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-resources-managed-event-budgets.md |
 | Merge Customer Account with Status (POST) | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-resources-merge-customer-accounts-with-status.md |
 | Merge Customer Account (POST) | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-resources-merge-customer-accounts.md |
 | Presentation Page Product (POST, PATCH) | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-resources-page-products.md |
+| Qualified Products (POST) | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-resources-qualified-products.md |
 | Sample Limits Validation (POST) | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-resources-sample-limits-validation.md |
 | Split Documents | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-resources-split-documents.md |
 | Benefits Verification (POST) | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-resources-verify-benefits.md |
@@ -1228,10 +1271,17 @@ Full link list extracted programmatically from the live source file (1851 page l
 | Dispenser Address | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-dispenser-address-output.md |
 | Document Management Result | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-document-management-result.md |
 | Download Provider Output | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-download-provider-output.md |
+| Eligible Budget Field Definition | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-eligible-budget-field-definition.md |
+| Eligible Budget | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-eligible-budget.md |
+| Eligible Budgets | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-eligible-budgets.md |
 | Enrollee Product Result | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-enrollee-product-result.md |
 | Enrollment Card Result | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-enrollment-card-result.md |
 | Error Message | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-error-output.md |
 | Error Response Output | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-errors-response.md |
+| Expense Funding Source | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-expense-funding-source.md |
+| Expense Funding Sources | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-expense-funding-sources.md |
+| Expense Managed Event Budget Funding | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-expense-managed-event-budget-funding.md |
+| Expense Managed Event Budget | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-expense-managed-event-budget.md |
 | FHIR Address | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-fhir-address-output.md |
 | FHIR Codeable Concept | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-fhir-codeable-concept-output.md |
 | FHIR Coding | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-fhir-coding-output.md |
@@ -1241,8 +1291,11 @@ Full link list extracted programmatically from the live source file (1851 page l
 | FHIR Patient | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-fhir-patient-output.md |
 | FHIR Reference | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-fhir-reference-output.md |
 | Field Value Output | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-field-value-output.md |
+| Filtered Qualified Products Output | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-filtered-qualified-products-output.md |
 | First Reviewer | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-first-reviewer-output.md |
 | General Practitioner | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-general-practitioner-output.md |
+| Managed Event Budget | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-managed-event-budget.md |
+| Managed Event Budgets | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-managed-event-budgets.md |
 | Medical Director | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-medical-director-output.md |
 | Customer Account Merge Output | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-merge-customer-account-output.md |
 | Merge Customer Account with Status Output | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-merge-customer-account-with-status-output.md |
@@ -1256,6 +1309,8 @@ Full link list extracted programmatically from the live source file (1851 page l
 | Presentation Page Product Output | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-presentation-page-products-output.md |
 | Program Enrollment Result | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-program-enrollment-result.md |
 | Search Results Output | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-provider-search.md |
+| Qualified Account Products Output | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-qualified-account-products-output.md |
+| Qualified Products Output | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-qualified-products-output.md |
 | Reopened By Output | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-reopened-by-output.md |
 | Requesting Practitioner | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-requesting-practitioner-output.md |
 | Sample Limits Validation Response Output | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/connect-responses-sample-limits-validation-response-output.md |
@@ -1363,6 +1418,7 @@ Full link list extracted programmatically from the live source file (1851 page l
 | Intelligent Content | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/life-sciences-intelligent-content.md |
 | Key Account Management | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/life-sciences-key-account-management.md |
 | Lists and Filters | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/life-sciences-lists-and-filters.md |
+| Managed Event Budgets | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/life-sciences-managed-event-budgets-intro.md |
 | Medical Inquiries | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/life-sciences-medical-inquiries.md |
 | Medical Insights | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/life-sciences-medical-insights.md |
 | MedTech Commercial Engagement | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/life-sciences-medtec-commercial-engagement.md |
@@ -1376,10 +1432,12 @@ Full link list extracted programmatically from the live source file (1851 page l
 | Patient Engagement | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/life-sciences-patient-engagement-data-model.md |
 | Life Sciences Cloud Platform Events | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/life-sciences-platform-events-parent.md |
 | Product Management | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/life-sciences-product-management.md |
+| Product Qualification | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/life-sciences-product-qualification-intro.md |
 | Product Transfer | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/life-sciences-product-transfer-custom-fields.md |
 | Product Request | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/life-sciences-productrequest-custom-fields.md |
 | Product Request Line Item | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/life-sciences-productrequestlineitem-fields.md |
 | Visit Management | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/life-sciences-provider-visit-management.md |
+| Publications | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/life-sciences-publications.md |
 | Quote | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/life-sciences-quote-custom-fields.md |
 | Quote Line Item | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/life-sciences-quotelineitem-custom-fields.md |
 | Remote Engagement | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/life-sciences-remote-engagement.md |
@@ -1467,11 +1525,11 @@ Full link list extracted programmatically from the live source file (1851 page l
 | SearchResultActionConfig | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/lsc-tooling-api-objects-searchresultactionconfig.md |
 | Address | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-address.md |
 | AdverseEvent | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-adverseevents.md |
-| Allergyâ€‹Intolerance | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-allergyintolerance.md |
+| Allergy​Intolerance | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-allergyintolerance.md |
 | Annotation | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-annotation.md |
 | Attachment | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-attachment.md |
-| Careâ€‹Plan | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-careplan.md |
-| Codeableâ€‹Concept | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-codeableconcept.md |
+| Care​Plan | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-careplan.md |
+| Codeable​Concept | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-codeableconcept.md |
 | Coding | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-coding.md |
 | CommunicationRequest | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-communicationrequest.md |
 | Condition | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-condition.md |
@@ -1479,30 +1537,30 @@ Full link list extracted programmatically from the live source file (1851 page l
 | ContactPoint | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-contactpoint.md |
 | Device | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-device.md |
 | DiagnosticReport | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-diagnosticreport.md |
-| Documentâ€‹Reference | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-documentreference.md |
+| Document​Reference | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-documentreference.md |
 | Dosage | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-dosage.md |
 | Encounter | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-encounter.md |
 | EpisodeOfCare | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-episodeofcare.md |
-| â€‹Flag | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-flag.md |
+| ​Flag | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-flag.md |
 | Goal | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-goal.md |
-| Humanâ€‹Name | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-humanname.md |
+| Human​Name | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-humanname.md |
 | Identifier | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-identifier.md |
-| â€‹Immunization | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-immunization.md |
+| ​Immunization | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-immunization.md |
 | InformationOrigin | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-informationorigin.md |
 | Location | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-location.md |
-| â€‹Medication | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-medication.md |
-| â€‹Medicationâ€‹â€‹Request | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-medicationrequest.md |
-| Medicationâ€‹Statement | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-medicationstatement.md |
-| â€‹Observation | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-observation.md |
+| ​Medication | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-medication.md |
+| ​Medication​​Request | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-medicationrequest.md |
+| Medication​Statement | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-medicationstatement.md |
+| ​Observation | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-observation.md |
 | Organization | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-organization.md |
 | Mapping FHIR v4.0 to Salesforce Standard Objects | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-overview.md |
 | Patient | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-patient.md |
 | Practitioner | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-practitioner.md |
 | PractitionerRole | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-practitionerrole.md |
-| â€‹Procedure | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-procedure.md |
+| ​Procedure | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-procedure.md |
 | RelatedPerson | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-related-person.md |
 | ResearchStudy | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-researchstudy.md |
-| Serviceâ€‹Request | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-servicerequest.md |
+| Service​Request | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-servicerequest.md |
 | Timing | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-fhir-timing.md |
 | AL1 - Patient Allergy Information | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-hl7-al1.md |
 | CE - Coded Element | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-hl7-ce.md |
@@ -1525,13 +1583,16 @@ Full link list extracted programmatically from the live source file (1851 page l
 | XTN - Extended Telecommunication Number | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/map-hl7-xtn.md |
 | IndustriesSettings | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/meta-life-sciences-industriessettings.md |
 | LifeSciConfigCategory | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/meta-lifesciconfigcategory.md |
+| LifeSciConfigCategoryTranslation | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/meta-lifesciconfigcategorytranslation.md |
 | LifeSciConfigRecord | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/meta-lifesciconfigrecord.md |
+| LifeSciConfigRecordTranslation | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/meta-lifesciconfigrecordtranslation.md |
 | ProviderSampleLimitTemplate | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/meta-providersamplelimittemplate.md |
 | StandardObjectNameChangeEvent | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-associated-objects-change-event.md |
 | StandardObjectNameFeed | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-associated-objects-feed.md |
 | StandardObjectNameHistory | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-associated-objects-history.md |
 | StandardObjectNameOwnerSharingRule | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-associated-objects-ownersharingrule.md |
 | StandardObjectNameShare | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-associated-objects-share.md |
+| AccountPlanObjectiveVisit | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-accountplanobjectivevisit.md |
 | AccountPlanParticipant | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-accountplanparticipant.md |
 | AccountPlanProduct | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-accountplanproduct.md |
 | AccountPlanRelaObjAnalysis | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-accountplanrelaobjanalysis.md |
@@ -1544,8 +1605,12 @@ Full link list extracted programmatically from the live source file (1851 page l
 | ActionPlanStatusPeriod | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-actionplanstatusperiod.md |
 | ActionPlanTemplate | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-actionplantemplate.md |
 | ActionPlanTemplateAssignment | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-actionplantemplateassignment.md |
+| ActionPlanVisit | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-actionplanvisit.md |
 | ActivityPlan | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-activityplan.md |
 | ActivityPlanTerritory | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-activityplanterritory.md |
+| ActnPlanTmplAdptnMeasure | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-actnplantmpladptnmeasure.md |
+| ActnPlanTmplItmAdptnMeas | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-actnplantmplitmadptnmeas.md |
+| ActvPlnPrvdActvMeasTyp | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-actvplnprvdactvmeastyp.md |
 | AdverseEventAction | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-adverseeventaction.md |
 | AdverseEventCause | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-adverseeventcause.md |
 | AdverseEventContribFactor | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-adverseeventcontribfactor.md |
@@ -1563,6 +1628,9 @@ Full link list extracted programmatically from the live source file (1851 page l
 | AssessmentEnvelope | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-assessmentenvelope.md |
 | AssessmentEnvelopeItem | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-assessmentenvelopeitem.md |
 | AssessmentTask | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-assessmenttask.md |
+| AssessmentTaskVisit | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-assessmenttaskvisit.md |
+| AuthorizationForm | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-authorizationform.md |
+| AuthorizationFormConsent | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-authorizationformconsent.md |
 | Award | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-award-hc.md |
 | BoardCertification | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-boardcertification.md |
 | BudgetMngEventType | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-budgetmngeventtype.md |
@@ -1611,6 +1679,7 @@ Full link list extracted programmatically from the live source file (1851 page l
 | CareSpecialtyTaxonomy | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-carespecialtytaxonomy.md |
 | CareSystemFieldMapping | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-caresystemfieldmapping.md |
 | CareTaxonomy | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-caretaxonomy.md |
+| CaseProductQualityComplaint | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-caseproductqualitycomplaint.md |
 | CommSubConsentCmplSnpsht | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-commsubconsentcmplsnpsht.md |
 | ComplianceStatementDef | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-compliancestatementdef.md |
 | ContactPointBestContactTime | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-contactpointbestcontacttime.md |
@@ -1636,6 +1705,8 @@ Full link list extracted programmatically from the live source file (1851 page l
 | EnrollmentEligibilityCriteria | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-enrollmenteligibilitycriteria.md |
 | EstimatedExpense | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-estimatedexpense.md |
 | EstimatedExpensePtcpAlloc | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-estimatedexpenseptcpalloc.md |
+| EstmtExpenseFundingSource | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-estmtexpensefundingsource.md |
+| EventMgmtFairMarketValue | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-eventmgmtfairmarketvalue.md |
 | EventMgmtParticipantRole | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-eventmgmtparticipantrole.md |
 | EventMgmtParticipantType | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-eventmgmtparticipanttype.md |
 | EventMgmtPtcpTypeRoleMap | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-eventmgmtptcptyperolemap.md |
@@ -1647,13 +1718,16 @@ Full link list extracted programmatically from the live source file (1851 page l
 | EventPlanSubject | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-eventplansubject.md |
 | EventPlanSvcSpclzn | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-eventplansvcspclzn.md |
 | EventPlanTerritory | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-eventplanterritory.md |
+| ExpenseFundingSource | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-expensefundingsource.md |
 | ExpenseParticipant | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-expenseparticipant.md |
 | ExpenseType | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-expensetype.md |
 | Expert | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-expert.md |
+| ExpertEventMgmtSvcSpclzn | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-experteventmgmtsvcspclzn.md |
 | ExpertSubject | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-expertsubject.md |
 | Formulary | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-formulary.md |
 | FormularyItem | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-formularyitem.md |
 | GoalAssignment | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-goalassignment.md |
+| GoalDefAdoptionMeasure | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-goaldefadoptionmeasure.md |
 | GoalDefinition | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-goaldefinition.md |
 | GoalDefinitionProduct | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-goaldefinitionproduct.md |
 | Pricebook2 | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-hc-pricebook2.md |
@@ -1688,6 +1762,7 @@ Full link list extracted programmatically from the live source file (1851 page l
 | LifeSciAccountListMember | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-lifesciaccountlistmember.md |
 | LifeSciAcctGrpAssignment | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-lifesciacctgrpassignment.md |
 | LifeSciAcctListFilterCrit | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-lifesciacctlistfiltercrit.md |
+| LifeSciConvMsgTmpl | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-lifesciconvmsgtmpl.md |
 | LifeSciDataChangeDef | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-lifescidatachangedef.md |
 | LifeSciDataChangeRequest | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-lifescidatachangerequest.md |
 | LifeSciDataChgDefMngFld | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-lifescidatachgdefmngfld.md |
@@ -1713,6 +1788,7 @@ Full link list extracted programmatically from the live source file (1851 page l
 | LifeSciMetadataFieldValue | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-lifescimetadatafieldvalue.md |
 | LifeSciMetadataRecord | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-lifescimetadatarecord.md |
 | LifeSciMktProdtCodeSet | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-lifescimktprodtcodeset.md |
+| LifeSciMktProdtRela | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-lifescimktprodtrela.md |
 | LifeSciMobileMetadataRecord | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-lifescimobilemetadatarecord.md |
 | LifeSciProductAcctRstrc | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-lifesciproductacctrstrc.md |
 | LifeSciStageAction | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-lifescistageaction.md |
@@ -1722,6 +1798,8 @@ Full link list extracted programmatically from the live source file (1851 page l
 | LifeSciStageOperationCondn | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-lifescistageoperationcondn.md |
 | LifeSciStagePath | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-lifescistagepath.md |
 | LifeSciStageValue | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-lifescistagevalue.md |
+| LifeSciStageValueCond | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-lifescistagevaluecond.md |
+| LifeSciViolationMonitoringLog | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-lifesciviolationmonitoringlog.md |
 | MedicalInsight | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-medicalinsight.md |
 | MedicalInsightAccount | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-medicalinsightaccount.md |
 | MedicalInsightGoalDef | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-medicalinsightgoaldef.md |
@@ -1733,6 +1811,7 @@ Full link list extracted programmatically from the live source file (1851 page l
 | MngEventParticipant | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-mngeventparticipant.md |
 | MngEventParticipantDiscrepancy | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-mngeventparticipantdiscrepancy.md |
 | MngEventProduct | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-mngeventproduct.md |
+| MngEventPtcpSpclzSvc | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-mngeventptcpspclzsvc.md |
 | MngEventResource | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-mngeventresource.md |
 | MngEventResourcePreference | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-mngeventresourcepreference.md |
 | MngEventTerritory | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-mngeventterritory.md |
@@ -1774,6 +1853,7 @@ Full link list extracted programmatically from the live source file (1851 page l
 | ProviderActvtyPlanAdjusment | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-provideractvtyplanadjusment.md |
 | ProviderAffiliation | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-provideraffiliation.md |
 | ProviderAffiliationProduct | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-provideraffiliationproduct.md |
+| ProviderMessagingSession | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-providermessagingsession.md |
 | ProviderSampleLimit | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-providersamplelimit.md |
 | ProviderSampleLimitTemplate | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-providersamplelimittemplate.md |
 | ProviderSearchSyncLog | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-providersearchsynclog.md |
@@ -1788,6 +1868,7 @@ Full link list extracted programmatically from the live source file (1851 page l
 | PrstCntntDefAssignment | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-prstcntntdefassignment.md |
 | PrstCntntUsageSummary | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-prstcntntusagesummary.md |
 | PrstContentDefinition | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-prstcontentdefinition.md |
+| PrstPartyAccessChannel | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-prstpartyaccesschannel.md |
 | PrvdAccountTerritorySummary | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-prvdaccountterritorysummary.md |
 | PrvdAccountUserGroupInfo | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-prvdaccountusergroupinfo.md |
 | PrvdActvtyGoalMeasureProdt | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-prvdactvtygoalmeasureprodt.md |
@@ -1799,6 +1880,7 @@ Full link list extracted programmatically from the live source file (1851 page l
 | PurchaserPlan | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-purchaserplan-bv.md |
 | PurchaserPlanAssn | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-purchaserplanassn.md |
 | QuoteDocumentCreationEvent | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-quotedocumentcreationevent.md |
+| QuoteLineGroup | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-quotelinegroup.md |
 | ReceivedDocument | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-receiveddocument.md |
 | ReceivedDocumentType | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-receiveddocumenttype.md |
 | ResearchStdyCmprGroupCndt | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-researchstdycmprgroupcndt.md |
@@ -1816,13 +1898,21 @@ Full link list extracted programmatically from the live source file (1851 page l
 | RsrchStdyRandomizationCrit | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-rsrchstdyrandomizationcrit.md |
 | ServiceAppointmentGroup | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-serviceappointmentgroup.md |
 | ServiceTerritoryRelationship | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-serviceterritoryrelationship.md |
+| SpecializationTierType | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-specializationtiertype.md |
+| SpecializedServiceSpec | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-specializedservicespec.md |
 | Sprint | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-sprint.md |
 | Subject | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-subject.md |
 | SubjectAssignment | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-subjectassignment.md |
 | SubjectMaterialTemplate | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-subjectmaterialtemplate.md |
 | SubjectProduct | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-subjectproduct.md |
 | SurveyQstnResponseOffline | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-surveyqstnresponseoffline.md |
+| SurveyQuestion | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-surveyquestion.md |
+| SurveyQuestionChoice | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-surveyquestionchoice.md |
+| SurveyResponseCategoryScore | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-surveyresponsecategoryscore.md |
 | SurveyResponseOffline | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-surveyresponseoffline.md |
+| SurveyScoreCategory | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-surveyscorecategory.md |
+| SurveyScoreCategoryQuestion | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-surveyscorecategoryquestion.md |
+| SurveyScoreCategoryRange | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-surveyscorecategoryrange.md |
 | Team | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-team.md |
 | TeamMember | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-teammember.md |
 | TerrGeoAssignmentRule | https://developer.salesforce.com/docs/industries/life-sciences-dev-guide/guide/sforce-api-objects-terrgeoassignmentrule.md |

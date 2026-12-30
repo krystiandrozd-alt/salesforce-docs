@@ -2,7 +2,7 @@
 
 Source: [llms-sales-cloud.txt](https://developer.salesforce.com/docs/llms-sales-cloud.txt).
 
-Full link list extracted programmatically from the live source file (127 page links across 5 sections). Last refreshed 2026-11-06 by `scripts/refresh_from_llms.py`.
+Full link list extracted programmatically from the live source file (128 page links across 5 sections). Last refreshed 2026-12-30 by `scripts/refresh_from_llms.py`.
 
 ## Sales Engagement (6 pages)
 
@@ -46,7 +46,7 @@ Full link list extracted programmatically from the live source file (127 page li
 | Sandbox Limitations for Webhook API | https://developer.salesforce.com/docs/sales/spiff/guide/webhook-api-sandbox.md |
 | Troubleshoot Webhook Requests | https://developer.salesforce.com/docs/sales/spiff/guide/webhook-api-troubleshoot.md |
 
-## Channel Revenue Management Developer Guide (83 pages)
+## Channel Revenue Management Developer Guide (84 pages)
 
 | Page | URL |
 |---|---|
@@ -60,6 +60,7 @@ Full link list extracted programmatically from the live source file (127 page li
 | Channel Revenue Management Business APIs | https://developer.salesforce.com/docs/sales/channel-revenue-management/guide/chrm-business-apis.md |
 | Flow for Channel Revenue Management | https://developer.salesforce.com/docs/sales/channel-revenue-management/guide/chrm-meta-flow-api.md |
 | IndustriesChannelPartnerInventorySettings | https://developer.salesforce.com/docs/sales/channel-revenue-management/guide/chrm-meta-industrieschannelpartnerinventorysettings-api.md |
+| StockRotationSettings | https://developer.salesforce.com/docs/sales/channel-revenue-management/guide/chrm-meta-stockrotationsettings-api.md |
 | Settings | https://developer.salesforce.com/docs/sales/channel-revenue-management/guide/chrm-metadata-api-settings.md |
 | Channel Revenue Management Metadata API Types | https://developer.salesforce.com/docs/sales/channel-revenue-management/guide/chrm-metadata-api-types.md |
 | Channel Revenue Management Developer Guide | https://developer.salesforce.com/docs/sales/channel-revenue-management/guide/chrm-overview.md |

@@ -54,6 +54,10 @@ Use VERIFIED / INFERRED / UNKNOWN / CONFLICTED on material claims, with URL/sect
 
 This project skill owns end-to-end process-to-solution orchestration, **not** all specialist tools. For an exclusively commercial question route directly to the canonical `sf-pricing-intelligence` (GitHub-first in ChatGPT; project-scope Claude equivalent in Claude Code). The separate `sf-pricing-intelligence-spq-pilot` is for explicitly approved A/B testing only, never routine quotation research. Salesforce upstream skills can assist only if their actual plugin/CLI/MCP prerequisites and target org are verified. `platform-capability-search` requires the complete Salesforce Development plugin and is not a generic orchestrator; `platform-metadata-discovery-get` requires authorized org context; `agentforce-architecture-analyze` is for a specific Agentforce agent. No skill registry entry is proof of availability, org rights or licensing.
 
+## Sourced feature lookup
+
+For a covered Salesforce feature, run `python pricing-intelligence/feature_license_resolver.py --feature "<name>"`. It returns official sources and separates "not in this edition" from "no evidence". Coverage is small; a missing feature is UNKNOWN.
+
 ## Structural resolver pilot (opt-in, not factual source)
 
 For a **structural demonstration** with explicit graph JSON, run `python solution-intelligence/resolver.py --graph <file> --resolve <process-or-capability-id>` or `--impact <node-id>`. The checked-in fixture is **SYNTHETIC** and cannot substantiate Salesforce licenses, offers or prices. Its outputs only demonstrate joins, `ALL_OF`/`ANY_OF`, claim IDs and reverse impact; `commercial_total` stays null and `calculation_status` stays NOT_RUN. Never treat these as results for a customer's real environment. Use source-based research for real product/license questions; defer numerical calculation to the separate pricing skill and supported CLI. Full commercial graph and MCP/API adapter are not built.

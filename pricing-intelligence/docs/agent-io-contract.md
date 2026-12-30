@@ -55,7 +55,7 @@ Recommended response shape:
 {
   "status": "ESTIMATE_NOT_QUOTE",
   "source_status": "VERIFIED_OR_UNKNOWN",
-  "rate_card_version": "2026-11-03",
+  "rate_card_version": "2026-11-30",
   "credits": "100040",
   "evidence": [{"url": "https://www.salesforce.com/eu/agentforce/pricing/", "section": "Flex Credits"}],
   "assumptions": ["Customer applicability unverified"],
@@ -74,7 +74,7 @@ The solution layer supplies a separate envelope: `request_id`, capability and im
 
 **This does not change the calculator's v1 JSON schema.** Keep graph/reference fields outside its scenario input. Discover meter IDs with `--list-meters`, retain an explicit graph-to-calculator mapping and project only supported quantities/models into a validated scenario. Do not automatically pass unknown allowances as zero or combine incompatible buying models. The current calculator interface does not resolve offer eligibility, shared multi-pool allowances or full solution TCO; unresolved allocation is a blocker or an explicitly scoped scenario assumption.
 
-The relationship resolver is a planned component. If it or the calculator did not run, report `NOT_RUN`; do not imply that reading the prompt executed a tool. Preserve priced subtotals, unpriceable usage and commercial gaps separately.
+The relationship resolver (`solution-intelligence/resolver.py`) exists only as a structural pilot on synthetic data; a verified commercial resolver is not implemented. If a resolver or the calculator did not run, report `NOT_RUN`; do not imply that reading the prompt executed a tool. Preserve priced subtotals, unpriceable usage and commercial gaps separately.
 
 ## Org-dependent extension gate (Agentforce Labs alignment)
 
@@ -83,4 +83,3 @@ Only if asked to build or deploy an Agentforce agent in a Salesforce org: follow
 ## Tests
 
 From repository root: `python -m unittest discover -s pricing-intelligence/tests -v`. CI provides independent runtime evidence for fixture compatibility, not actual Salesforce financial billing equivalence.
-

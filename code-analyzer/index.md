@@ -2,9 +2,9 @@
 
 Source: [llms-code-analyzer.txt](https://developer.salesforce.com/docs/llms-code-analyzer.txt).
 
-Full link list extracted programmatically from the live source file (74 page links across 1 sections). Last refreshed 2026-11-06 by `scripts/refresh_from_llms.py`.
+Full link list extracted programmatically from the live source file (75 page links across 1 sections). Last refreshed 2026-12-30 by `scripts/refresh_from_llms.py`.
 
-## Salesforce Code Analyzer (74 pages)
+## Salesforce Code Analyzer (75 pages)
 
 | Page | URL |
 |---|---|
@@ -42,6 +42,7 @@ Full link list extracted programmatically from the live source file (74 page lin
 | Work with Salesforce Graph Engine | https://developer.salesforce.com/docs/platform/salesforce-code-analyzer/guide/engine-sfge-work-with.md |
 | Write Graph Engine Friendly Code | https://developer.salesforce.com/docs/platform/salesforce-code-analyzer/guide/engine-sfge-write-friendly-code.md |
 | Salesforce Graph Engine (Developer Preview) | https://developer.salesforce.com/docs/platform/salesforce-code-analyzer/guide/engine-sfge.md |
+| UIBundle (Developer Preview) | https://developer.salesforce.com/docs/platform/salesforce-code-analyzer/guide/engine-uibundle.md |
 | Engines (Retired) | https://developer.salesforce.com/docs/platform/salesforce-code-analyzer/guide/engines-intro.md |
 | Engines | https://developer.salesforce.com/docs/platform/salesforce-code-analyzer/guide/engines.md |
 | ESLint Customization (Retired) | https://developer.salesforce.com/docs/platform/salesforce-code-analyzer/guide/eslint-config.md |

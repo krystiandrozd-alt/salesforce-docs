@@ -2,7 +2,7 @@
 
 Source: [llms-industries-integrations.txt](https://developer.salesforce.com/docs/llms-industries-integrations.txt).
 
-Full link list extracted programmatically from the live source file (284 page links across 10 sections). Last refreshed 2026-11-06 by `scripts/refresh_from_llms.py`.
+Full link list extracted programmatically from the live source file (284 page links across 10 sections). Last refreshed 2026-12-30 by `scripts/refresh_from_llms.py`.
 
 ## Automotive Cloud Integrations API (16 pages)
 
@@ -263,7 +263,7 @@ Full link list extracted programmatically from the live source file (284 page li
 | MuleSoft Direct Integrations | https://developer.salesforce.com/docs/industries/energy/guide/Industry_integrations.md |
 | Industry APIs | https://developer.salesforce.com/docs/industries/energy/guide/Industry-APIs.md |
 
-## Agentforce Financial Services (2 pages)
+## Financial Services Cloud Integrations API (2 pages)
 
 | Page | URL |
 |---|---|

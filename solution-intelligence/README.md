@@ -12,7 +12,7 @@ Three independent, source-owned layers:
 | --- | --- | --- | --- |
 | TECHNICAL | [salesforce-docs](https://github.com/krystiandrozd-alt/salesforce-docs) (master, 54 product sections; `index.md` and `content.md`) | Salesforce product documentation and direct official source references | Customer's actual org configuration, licensing contracts |
 | SOLUTION | [headless-toolkit](https://github.com/krystiandrozd-alt/headless-toolkit) (master) | HXL (Beta), Hosted MCP Servers, Multi-Framework, Microfrontend, headless patterns | Production-ready runtime or guaranteed suitability for every surface |
-| COMMERCIAL | [pricing-intelligence](https://github.com/krystiandrozd-alt/salesforce-docs/tree/feature/pricing-licensing-knowledge-graph-20261122/pricing-intelligence) (feature branch) | Public-price research, entitlements research, deterministic limited Flex Credit estimation, independent audit | Complete SKU catalog, contract price, complete implementation TCO |
+| COMMERCIAL | [pricing-intelligence](https://github.com/krystiandrozd-alt/salesforce-docs/tree/master/pricing-intelligence) (master) | Public-price research, entitlements research, deterministic limited Flex Credit estimation, independent audit | Complete SKU catalog, contract price, complete implementation TCO |
 
 Do not replicate source files or create unmaintained price lists. Store resolvable pointers, dated evidence and explicit assumptions. The headless catalog is already designated as the primary deeper source for headless/HXL/MCP by salesforce-docs README.
 
@@ -43,6 +43,8 @@ The target production resolver must support forward search and reverse impact lo
 
 **Implementation status:** the contract, source routing and prompts are present. A **synthetic-data structural resolver with 24 automated synthetic resolver tests plus six benchmark-harness contract tests** is now available at [resolver.py](resolver.py); see [quickstart](RESOLVER-QUICKSTART.md). A verified/ingested commercial graph, complete licensing/allowance logic, cross-repository runtime adapters and an MCP/API endpoint are **not** implemented. The existing limited Flex Credit CLI is a separate working component.
 
+**Which resolver to use:** for a sourced answer about a covered Salesforce feature, use [feature_license_resolver.py](../pricing-intelligence/feature_license_resolver.py) (5 features, official public pages). The [resolver.py](resolver.py) in this folder only demonstrates graph structure on fictional data. They do not share data or call each other.
+
 ## Typical workflow
 
 1. **Scope:** current process, personas, channels, existing Salesforce clouds/org, volumes, NFRs, region, constraints.
@@ -72,6 +74,5 @@ See [source-manifest.yaml](source-manifest.yaml) for ownership and update discip
 - Salesforce technical documents are a curated catalog, not a live org discovery service; last refreshed in that repo on 2026-11-06.
 - Headless repo documents capabilities; deployment tooling, sandbox validation and actual target-surface behavior need separate proofs.
 - HXL is Beta in captured docs; confirm current support and release status.
-- Pricing feature branch is draft. Flex Credit CLI covers a limited set of meter scenarios; Headless Platform Interaction pricing may be TBA. A rate-card unit test is not proof of live billing parity.
+- Pricing Intelligence is on master with limited coverage. Flex Credit CLI covers a limited set of meter scenarios; Headless Platform Interaction pricing may be TBA. A rate-card unit test is not proof of live billing parity.
 - No GitHub/Claude/ChatGPT installation or MCP runtime connection is provided by this repository file alone.
-

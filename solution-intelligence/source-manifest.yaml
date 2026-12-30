@@ -40,7 +40,7 @@ layers:
     verify_live_for: ["beta status", "supported surfaces", "API and MCP security", "licensing implications"]
   commercial:
     repo: "krystiandrozd-alt/salesforce-docs"
-    ref: "feature/pricing-licensing-knowledge-graph-20261122"
+    ref: "master"
     root: "pricing-intelligence"
     entrypoints:
       - "AGENTS.md"
@@ -48,6 +48,7 @@ layers:
       - "schema/scenario.schema.json"
     agent_skill: "sf-pricing-intelligence"
     calculator: "credit_calculator.py"
+    feature_resolver: "feature_license_resolver.py"  # sourced facts; not the synthetic resolver.py pilot above
     priority_for: ["commercial public list observations", "entitlement analysis", "supported Flex Credit calculation"]
     verify_live_for: ["price", "units", "buying model", "rate-card validity"]
 evidence_statuses: ["VERIFIED", "INFERRED", "UNKNOWN", "CONFLICTED"]
@@ -69,4 +70,3 @@ relationship_resolution:
 unverified_never_zero: true
 contracts_private: true
 default_external_actions: "read-only"
-

@@ -139,7 +139,8 @@ def _edition_status(paths):
 
 def _status(all_paths, shown, holdings, inventory_supplied):
     """Customer status. Holdings are checked against every path, not only those the edition filter shows."""
-    if any(p["verification"] == "CONFLICTED" and (p in shown or p["offer_id"] in holdings) for p in all_paths):
+    relevant = [p for p in all_paths if {p["offer_id"], *p.get("eligible_offer_ids", [])} & set(holdings)]
+    if any(p["verification"] == "CONFLICTED" for p in relevant):
         return "CONFLICTED"
     verified = [p for p in all_paths if p["verification"] == "SOURCE_VERIFIED"]
     # Contract evidence always outranks a self-reported holding.
@@ -157,6 +158,8 @@ def _status(all_paths, shown, holdings, inventory_supplied):
         return "PURCHASE_OPTION_NOT_CONFIRMED"
     if absent & set(holdings):
         return "NOT_AVAILABLE_IN_HELD_EDITION_PER_PUBLIC_SOURCE"
+    if relevant:
+        shown = all_paths  # the edition filter must not change an answer about held offers
     status = _edition_status(shown)
     if status == "INCLUDED_IN_EDITION_NOT_CUSTOMER_VERIFIED" and inventory_supplied:
         if any(p["relation"] == "AVAILABLE_AS_ADDON" and p["verification"] == "SOURCE_VERIFIED" for p in shown):

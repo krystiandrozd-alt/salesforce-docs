@@ -112,6 +112,34 @@ class FeatureLicensingTests(unittest.TestCase):
                     checked += 1
         self.assertGreater(checked, 1000)
 
+    def test_edition_filter_is_ignored_for_holdings_with_conflicted_or_unverified_paths(self):
+        editions = [o["id"] for o in DATA["offers"] if o["type"] == "EDITION"]
+        for index, original in enumerate(DATA["feature_entitlement_paths"]):
+            feature = original["feature_id"]
+            relevant = {o for p in DATA["feature_entitlement_paths"] if p["feature_id"] == feature
+                        for o in (p["offer_id"], *p.get("eligible_offer_ids", []))}
+            for verification in ("CONFLICTED", "UNVERIFIED"):
+                d = copy.deepcopy(DATA)
+                d["feature_entitlement_paths"][index]["verification"] = verification
+                for offer in sorted(relevant):
+                    inv = {"holdings": [{"offer_id": offer, "verification": "CONTRACT_VERIFIED", "evidence_ref": "private:test"}]}
+                    answers = {mod.resolve(d, feature, edition=e, inventory=inv)["results"][0]["decision_status"]
+                               for e in [None, *editions]}
+                    self.assertEqual(len(answers), 1, (original["id"], verification, offer, answers))
+
+    def test_conflict_counts_only_when_it_concerns_the_holding(self):
+        d = copy.deepcopy(DATA)
+        for path in d["feature_entitlement_paths"]:
+            if path["id"] in ("path-web-services-api-addon", "path-b2b-catalog-bss-addon"):
+                path["verification"] = "CONFLICTED"
+        def held(feature, offer):
+            inv = {"holdings": [{"offer_id": offer, "verification": "CONTRACT_VERIFIED", "evidence_ref": "private:test"}]}
+            return mod.resolve(d, feature, inventory=inv)["results"][0]["decision_status"]
+        self.assertEqual(held("Web Services API", "offer-enterprise"), "COMMERCIAL_PATH_INCLUDED_TECHNICAL_CHECK_REQUIRED")
+        self.assertEqual(held("Web Services API", "offer-professional"), "CONFLICTED")
+        self.assertEqual(held("B2B EPC", "offer-comms-advanced"), "CONFLICTED")
+        self.assertEqual(mod.resolve(d, "Web Services API")["results"][0]["decision_status"], "CONFLICTED")
+
     def test_edition_status_is_separate_from_customer_status(self):
         inv = {"holdings": [{"offer_id": "offer-comms-growth", "verification": "SELF_REPORTED"}]}
         item = mod.resolve(DATA, "Industries CPQ", edition="Communications Cloud Advanced", inventory=inv)["results"][0]

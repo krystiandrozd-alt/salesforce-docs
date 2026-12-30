@@ -6,6 +6,8 @@ Do not read oversized indexes whole. Search for page titles or object names and 
 
 For telco / Communications Cloud questions, open `views/communications.md` first. For Agent Script and Agentforce DX, open `views/agent-script.md` for current authoring, syntax, metadata version and testing references. A link catalog is not proof of syntax, feature gates, entitlements, deployment readiness or runtime behavior.
 
+If the `salesforce-docs` MCP server is connected (tools named `sfdocs_...`, see `mcp/README.md`), use `sfdocs_search_pages` and skip the steps below.
+
 If you can run commands, search the whole catalog in one step instead of opening an index: `python3 scripts/find.py TMF622` or `python3 scripts/find.py place order --area revenue-cloud`. Each result line is: area | section | page title | URL. Use `--include-archived` only for intentional historical research.
 
 Without commands, find one page like this:

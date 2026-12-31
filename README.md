@@ -16,11 +16,15 @@ Every currently listed product-specific `llms-*.txt` section has its own folder 
 
 ## Curated views
 
-Hand-written entry pages that bring together several catalog areas for one job. Every link (catalog pages, files in this repo, sections on the page) is checked by [`scripts/check_views.py`](scripts/check_views.py).
+Hand-written entry pages that bring together several catalog areas for one job. [`scripts/check_views.py`](scripts/check_views.py) performs offline checks of catalog membership, Help article IDs in [`views/help-links.tsv`](views/help-links.tsv), relative files and same-page anchors. It does not retrieve the live articles, confirm GA, verify licenses, or prove customer-specific availability.
 
 | View | For |
 |---|---|
 | [Communications Cloud — Telco Entry Page](views/communications.md) | Telco engagements: managed-package vs core track, CME APIs, TM Forum API availability, Revenue Management, Agentforce/MCP |
+| [Communications Cloud — Setup, Licences and Permissions](views/communications-help.md) | Selected Salesforce Help articles: editions, licences, permission sets, DRO setup |
+| [Winter '27 — Changes that Matter for Telco](views/release-notes-winter-27.md) | Communications, Revenue Cloud and AIforce release notes, with deadlines |
+| [Spring '27 — Dates and Integration Deadlines](views/deadlines-spring-27.md) | Release calendar, login and OAuth retirements that can break integrations |
+| [Dreamforce 2026 — Announced versus Available](views/dreamforce-2026-status.md) | What was promised, what is GA, beta or late |
 | [Agent Script and Agentforce DX](views/agent-script.md) | Agent authoring, control flow, action contracts, metadata versions, testing and deployment references |
 | [Revenue Management](views/revenue-management.md) | Revenue Management capabilities (catalog, pricing, configurator, transactions, orchestration, usage, billing) by kind of reference: objects, APIs, actions, metadata, Apex; plus the other Revenue Cloud guides |
 

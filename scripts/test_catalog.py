@@ -116,6 +116,13 @@ class CatalogTests(unittest.TestCase):
             (views / "test.md").write_text(f"[New]({PAGE})\n", encoding="utf-8")
             self.assertEqual(check_views.main(), 0)
 
+    def test_help_links_must_be_listed(self):
+        good = "https://help.salesforce.com/s/articleView?id=ind.known.htm&type=5"
+        bad = "https://help.salesforce.com/s/articleView?id=ind.unknown.htm&type=5"
+        text = f"[a]({good}) [b]({bad}) [c](https://help.salesforce.com/s/)"
+        self.assertEqual(check_views.unlisted_help_links(text, {"ind.known.htm"}),
+                         ["https://help.salesforce.com/s/", bad])
+
     def test_reject_invalid_aggregate(self):
         for text in ["<html>error</html>", area("current") * 2,
                      "- [bad](https://example.com/docs/llms-bad.txt)"]:

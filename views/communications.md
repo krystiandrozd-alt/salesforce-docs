@@ -7,8 +7,9 @@ Curated view for Enxoo telco engagements. It sits on top of the generated link c
 | Audience | Enxoo consultants, solution architects, developers, AI agents |
 | Built from | [`industries/`](../industries/index.md), [`industries-integrations/`](../industries-integrations/index.md), [`revenue-cloud/`](../revenue-cloud/index.md), [`diagrams/`](../diagrams/index.md), [`data-cloud/`](../data-cloud/index.md), [`genai/`](../genai/index.md), [`hosted-mcp-servers/`](../hosted-mcp-servers/index.md), [`event-bus/`](../event-bus/index.md) |
 | Source | Official `developer.salesforce.com` pages only. Every URL below appears in a generated `index.md` (checked by [`scripts/check_views.py`](../scripts/check_views.py)). |
-| Verified | 2026-11-27. The TMF availability tables were read from the live pages that day. |
-| Not covered | Setup, licensing and edition availability (help.salesforce.com), architecture guidance (architect.salesforce.com), release notes. See [Gaps](#gaps-and-next-steps). |
+| Verified | 2026-11-27. The TMF availability tables were read from the live pages that day. Winter '27 notes added 2026-12-30; the tables were not re-read. |
+| Related pages | [Setup, licences and permissions](communications-help.md) · [Winter '27 changes](release-notes-winter-27.md) · [Spring '27 deadlines](deadlines-spring-27.md) · [Dreamforce 2026 status](dreamforce-2026-status.md) |
+| Not covered | Architecture guidance (architect.salesforce.com). See [Gaps](#gaps-and-next-steps). |
 
 Markers used: **[Doc]** means stated on the linked official page. **[Inference]** means Enxoo interpretation drawn from page titles or structure; check it before using it with a customer.
 
@@ -71,6 +72,10 @@ Start with: [Get Started with Industry API](https://developer.salesforce.com/doc
 
 ### Inbound APIs (Salesforce exposes)
 
+> **Access method changed in Winter '27. [Doc]** Only Direct Access through Connect/Apex REST endpoints is supported for inbound APIs, and the MuleSoft gateway option is deprecated ([Industry API - Inbound](https://developer.salesforce.com/docs/industries/communications/guide/Industry_API.md)). For TMF629, support is also limited to the extensible version ([TMF629](https://developer.salesforce.com/docs/industries/communications/guide/TMF629.md)). This note is about inbound APIs; the MuleSoft Direct integrations are outbound.
+>
+> **Extensibility. [Doc]** The framework now covers TMF622 v5, TMF632 v5 and TMF666 v5. See [Winter '27 changes](release-notes-winter-27.md#communications).
+
 **[Doc]** From [Deployment Availability of TMF Inbound APIs](https://developer.salesforce.com/docs/industries/communications/guide/inbound_deployment_availability.md), read 2026-11-27. "TMF certified" comes from [TM Forum Conformance and Availability](https://developer.salesforce.com/docs/industries/communications/guide/TMF_compliance.md).
 
 | API | Managed package | Salesforce Platform | TMF certified | Spec page |
@@ -124,7 +129,7 @@ Source section: *Revenue Management Developer Guide* (1,410 pages) and related g
 | Product Configurator | [Configurator](https://developer.salesforce.com/docs/revenue/revenue-management/guide/prod-config-overview.md) · [Business APIs](https://developer.salesforce.com/docs/revenue/revenue-management/guide/product-configurator-business-api-overview.md) | Bundle rules, attribute validation |
 | Salesforce Pricing | [Pricing](https://developer.salesforce.com/docs/revenue/revenue-management/guide/pricing-overview.md) | Price books, attribute pricing, discounts |
 | Transaction Management | [Quote & order capture](https://developer.salesforce.com/docs/revenue/revenue-management/guide/qoc-overview.md) | Quote → order, amendments, renewals |
-| Dynamic Revenue Orchestrator | [DRO](https://developer.salesforce.com/docs/revenue/revenue-management/guide/dynamic-revenue-orchestrator-overview.md) | Order decomposition and fulfilment |
+| Dynamic Revenue Orchestrator | [DRO](https://developer.salesforce.com/docs/revenue/revenue-management/guide/dynamic-revenue-orchestrator-overview.md) | Order decomposition and fulfilment. [Read-only access](release-notes-winter-27.md#revenue-cloud) has separate licence and permission-set prerequisites; no-cost or customer entitlement is not assumed |
 | Usage Management | [Usage](https://developer.salesforce.com/docs/revenue/revenue-management/guide/usage-management-overview.md) | Usage-based and consumption offers |
 | Rate Management | [Rating](https://developer.salesforce.com/docs/revenue/revenue-management/guide/rate-management-overview.md) | Rating usage |
 | Billing | [Billing](https://developer.salesforce.com/docs/revenue/revenue-management/guide/billing-overview.md) · [Billing Business APIs](https://developer.salesforce.com/docs/revenue/revenue-management/guide/billing-business-api-overview.md) | Invoicing, billing schedules |
@@ -140,7 +145,7 @@ Related sections in the same index: *Salesforce Contracts* (199 pages), *Place O
 | Need | Pages |
 |---|---|
 | Build agents | [Agentforce Developer Guide – Get Started](https://developer.salesforce.com/docs/ai/agentforce/guide/get-started.md) · [Agent API](https://developer.salesforce.com/docs/ai/agentforce/guide/agent-api-get-started.md) · [Testing API](https://developer.salesforce.com/docs/ai/agentforce/guide/testing-api-get-started.md) |
-| Expose Salesforce to external AI clients | [Hosted MCP Servers](https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/hosted-mcp-servers-overview.md) · [Headless Experience Layer](https://developer.salesforce.com/docs/platform/hxl/guide/get-started.md). The companion repo [headless-toolkit](https://github.com/krystiandrozd-alt/headless-toolkit) covers these in depth. |
+| Expose Salesforce to external AI clients | [Hosted MCP Servers](https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/hosted-mcp-servers-overview.md) · [Headless Experience Layer](https://developer.salesforce.com/docs/platform/hxl/guide/get-started.md). New GA Salesforce MCP Server requires agent registration; see [Winter '27 lifecycle and prerequisites](release-notes-winter-27.md#dates-and-deadlines). The companion repo [headless-toolkit](https://github.com/krystiandrozd-alt/headless-toolkit) covers these in depth. |
 | Stream order and asset events to OSS | [Pub/Sub API](https://developer.salesforce.com/docs/platform/pub-sub-api/guide/intro.md) |
 | Subscriber consent data in Data 360 | Communication Subscription DMOs, for example [Communication Subscription DMO](https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-communication-subscription-dmo.md) and [Consent DMO](https://developer.salesforce.com/docs/data/data-cloud-dmo-mapping/guide/c360dm-communication-subscription-consent-dmo.md) |
 
@@ -158,8 +163,8 @@ These sections sit next to Communications content in [`industries/index.md`](../
 
 | Gap | Why it matters | Proposed fix |
 |---|---|---|
-| No help.salesforce.com content | Setup, permission sets, licensing and edition availability can't be answered from this repo | Add a `help-communications` catalog |
-| No release-notes tracking | Track B coverage changes each release (e.g. new v5 TMF APIs) | Add a per-release diff of this page |
+| Help coverage is selective | [communications-help.md](communications-help.md) holds chosen articles, not the full Help catalogue | Add articles as projects need them |
+| Release notes are updated by hand | Track B coverage changes each release (e.g. new v5 TMF APIs) | Add one `release-notes-*.md` page per release |
 | TMF tables are a snapshot | Availability changes between releases | Re-read the three TMF availability pages at each refresh; the check script only verifies URLs still exist |
 | TMF632 v5 source conflict | Managed-package support unclear | Verify in an org and record the result here |
 | No Enxoo patterns | This page shows where docs live, not how Enxoo delivers | Link from the private Enxoo knowledge layer (KB-1 segments, PDD templates) |

@@ -1,0 +1,15 @@
+{
+  "name": "salesforce-docs",
+  "description": "Find official Salesforce developer documentation pages, with curated entry pages for telco and Revenue Cloud work.",
+  "author": { "name": "Krystian Drozd" },
+  "homepage": "https://github.com/krystiandrozd-alt/salesforce-docs",
+  "repository": "https://github.com/krystiandrozd-alt/salesforce-docs",
+  "keywords": ["salesforce", "documentation", "communications-cloud", "revenue-cloud", "tm-forum", "agentforce"],
+  "mcpServers": {
+    "salesforce-docs": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/mcp/bundle/server.mjs"],
+      "env": { "TRANSPORT": "stdio" }
+    }
+  }
+}

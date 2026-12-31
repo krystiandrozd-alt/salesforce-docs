@@ -1,0 +1,48 @@
+name: Plugin installation
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    name: ${{ matrix.os }} / ${{ matrix.host }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        host: [claude, codex]
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install pinned host CLI
+        env:
+          TEST_HOST: ${{ matrix.host }}
+        run: |
+          if ($env:TEST_HOST -eq 'claude') {
+            npm install --global @anthropic-ai/claude-code@2.1.358
+          } else {
+            npm install --global @openai/codex@0.180.0
+          }
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Install, discover, query, refresh
+        env:
+          TEST_HOST: ${{ matrix.host }}
+        run: ./scripts/test-plugin-install.ps1 -HostName $env:TEST_HOST

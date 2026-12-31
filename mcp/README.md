@@ -49,6 +49,10 @@ claude mcp add salesforce-docs -- node /path/to/salesforce-docs/mcp/dist/index.j
 
 On Windows use the full path with forward slashes or doubled backslashes, for example `C:/code/salesforce-docs/mcp/dist/index.js`.
 
+## Run from the plugin
+
+The Claude Code and Codex plugins start `bundle/server.mjs`, a single file that contains the server and its dependencies, so users do not install or build anything. After a change in `src/` or in the dependencies, run `npm run bundle` and commit the result. CI fails when the file is out of date.
+
 ## Run as an HTTP server
 
 ```bash

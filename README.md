@@ -28,6 +28,74 @@ Hand-written entry pages that bring together several catalog areas for one job. 
 
 [`mcp/`](mcp/README.md) holds a small read-only MCP server so an AI assistant can search the catalog through tools (`sfdocs_search_pages`, `sfdocs_list_areas`, `sfdocs_get_area`, `sfdocs_get_view`) instead of opening the index files. It runs locally from a clone or as an HTTP server.
 
+## Use it as a plugin (Claude Code and Codex)
+
+The repo is also a plugin with one skill and the read-only search server from [`mcp/`](mcp/). It needs Node.js 20.3 or newer and no build step.
+
+Claude Code:
+
+```
+/plugin marketplace add krystiandrozd-alt/salesforce-docs
+/plugin install salesforce-docs@salesforce-docs
+```
+
+Codex:
+
+```bash
+codex plugin marketplace add krystiandrozd-alt/salesforce-docs
+codex plugin add salesforce-docs@salesforce-docs
+```
+
+| File | Used by |
+|---|---|
+| `skills/` | Both. Edit skills only here |
+| `.claude-plugin/` | Claude Code |
+| `.codex-plugin/`, `.agents/plugins/marketplace.json` | Codex |
+| `mcp/bundle/server.mjs` | Both. Generated from `mcp/src`; run `npm run bundle` in `mcp/` after a change there |
+
+The Claude manifest has no `version`, because a fixed version would keep users on an old catalog. The Codex manifest has one: raise it in `.codex-plugin/plugin.json` when you publish a catalog refresh.
+
+### Test the installation before publishing
+
+From a committed checkout (the tests install the files tracked at `HEAD`), with Python 3.12, Git, Node.js and the two host CLIs on PATH:
+
+```bash
+python3 scripts/test_plugin.py
+python3 scripts/plugin_install_smoke.py --host both
+```
+
+PowerShell 7 (native Windows or Linux):
+
+```powershell
+./scripts/test-plugin-install.ps1 -HostName both
+```
+
+Use `-HostName claude` or `-HostName codex` (Python: `--host`) to test just one installed CLI. The CI matrix installs the host versions pinned in `.github/workflows/plugin-install.yml` and runs all four OS/host combinations. On Windows Claude Code needs its supported shell setup (Git Bash on standard runners).
+
+The tests use disposable profiles and a local Git marketplace via a reserved test URL. They do not use your tokens or modify your real plugin configuration. They require a real install (not just validating JSON), verify the installed skill, its Python fallback, and a live stdio MCP handshake, call all four tools including TMF622, and test the refresh of both catalog and skill. The source, installation directories and working directory contain spaces. A pre-existing `TRANSPORT=http` must not override the plugin's stdio configuration. No npm build is needed for the plugin. The test refresh is synthetic and is never published.
+
+### Refresh an installed plugin
+
+Claude Code:
+
+```bash
+claude plugin marketplace update salesforce-docs
+claude plugin update salesforce-docs@salesforce-docs
+```
+
+Codex:
+
+```bash
+codex plugin marketplace upgrade salesforce-docs
+```
+
+Restart the host (or reload plugins in Claude Code) after refresh to avoid using an old in-memory catalog. For final acceptance, in a real authenticated session:
+
+- Claude Code: confirm `/salesforce-docs:salesforce-docs` is available and invoke it with a TMF622 question; confirm the MCP call in the transcript.
+- Codex: select/invoke the installed `salesforce-docs` skill and ask for TMF622, then inspect the MCP tool call.
+
+Both hosts must return an official Salesforce documentation link, including the TMF622 v5 Product Ordering page. Check the actual tool call rather than accepting an answer from model memory. The automated test verifies Codex skill discovery through app-server and Claude skill installation plus MCP health; it does not assert a live model's skill selection or answer. Catalog links alone do not prove availability or licensing.
+
 ## Format per product folder
 
 - `index.md` — every page link from that product's `llms-{product}.txt`, extracted programmatically (not hand-copied) to make even the largest indexes tractable and accurate.
